@@ -9,3 +9,6 @@ watchdog.log
 com.artaquest.grants-watchdog.plist
 SESSION_LOOP.md
 store.json.bak-*
+
+# Runtime throttle state for the watch cycle — mutates every round, same class as LOG.md.
+watch_state.json
