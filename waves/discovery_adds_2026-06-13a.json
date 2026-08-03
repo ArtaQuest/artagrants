@@ -1,0 +1,38 @@
+[
+ {
+  "program": "UNESCO-Japan Prize on Education for Sustainable Development (ESD)",
+  "funder": "UNESCO (United Nations Educational, Scientific and Cultural Organization), funded by the Government of Japan",
+  "official_url": "https://www.unesco.org/en/prizes/education-sustainable-development",
+  "country": "France (UNESCO HQ, Paris); global/international scope; funded by Japan",
+  "eligibility_canadian_charity": "via_equivalency_or_sponsor",
+  "eligibility_international": "yes",
+  "funds_education": true,
+  "allows_bursaries_regranting": "unclear",
+  "deadline_type": "annual_recurring",
+  "next_deadline": "approx. 18 April 2027 (estimated biennial roll-forward; 2025 cycle deadline was 18 April 2025, extended to 16 May 2025 — both past; the prize has been biennial since October 2019 — editions 2023 and 2025 confirmed — so the next edition is expected ~2027 with no official dates published yet)",
+  "deadline_confidence": "medium",
+  "amount_currency": "USD",
+  "amount_min": "50000",
+  "amount_max": "50000",
+  "amount_notes": "US$50,000 per laureate; three laureates per edition (so US$150,000 total across 3 winners). Confirmed on the official UNESCO prize page ('three annual awards of USD 50,000 for each recipient' — the cadence is now biennial but the per-laureate amount is unchanged through the 2025 edition). The prize is a recognition award for an already-proven ESD project/programme — it is not a grant amount an applicant can request or scale.",
+  "who_can_apply": "Institutions, organizations or other entities (and individuals, per the prize's Wikipedia history; laureates in practice are overwhelmingly NGOs, foundations, schools and city programmes) running OUTSTANDING, established projects or programmes in Education for Sustainable Development, from any UNESCO Member State (Canada is one). Past organisational laureates span every region: rootAbility (Germany), Asociación SERES (Guatemala/El Salvador), Jayagiri Centre (Indonesia), Centre for Community Regeneration and Development (Cameroon), Zikra for Popular Learning (Jordan), Hard Rain Project (UK), Let's Do It! World (Estonia), Sustainable Amazon Foundation (Brazil), City of Hamburg (Germany). Selection criteria (per the prize's published framework): TRANSFORMATION (education that drives sustainable development), INTEGRATION (addresses the economic, social and environmental dimensions together), and INNOVATION (innovative educational approaches). CRITICAL: self-nominations are NOT accepted — each candidate must be nominated by the government of a UNESCO Member State (via its Permanent Delegation to UNESCO) or by an NGO/foundation in official partnership with UNESCO; each nominator may make up to three nominations per edition.",
+  "application_process": "Endorsement-gated nomination via UNESCO's online platform (no direct application). (1) The candidate entity prepares its project/programme dossier and secures a nominator: either its country's Permanent Delegation to UNESCO (for a Canadian charity: via the Canadian Commission for UNESCO / Canada's Permanent Delegation) or an NGO/foundation in official partnership with UNESCO. (2) The nominator submits the nomination in UNESCO's online system by the cycle deadline (2025 cycle: 18 April 2025, midnight UTC+1 Paris, extended to 16 May 2025; up to 3 nominations per nominator). (3) An International Jury appointed by the UNESCO Director-General selects three laureates; the award is presented at a ceremony at UNESCO (first awarded November 2015 within the Global Action Programme on ESD, now aligned to the ESD for 2030 framework).",
+  "acceptance_rate": "not published",
+  "acceptance_rate_source": "",
+  "fit_score": 3,
+  "overall_confidence": "high",
+  "red_flags": "(1) This is a recognition PRIZE, not a grant/funding programme — it honours an already-proven ESD programme and cannot be applied for as project or seed funding. (2) ENDORSEMENT-GATED: self-nominations are not accepted; ArtaQuest would need nomination by Canada's Permanent Delegation to UNESCO (Canadian Commission for UNESCO) or by an NGO/foundation in official partnership with UNESCO, and each nominator is capped at 3 nominations. (3) BIENNIAL since October 2019 (editions 2023, 2025) — the next edition is expected ~2027 and after that ~2029; do NOT auto-roll the deadline +1 year. (4) The 2025 cycle is CLOSED (18 April 2025, extended to 16 May 2025); 2027 dates are an estimate, not yet published. (5) Honours established programmes with demonstrated impact — ArtaQuest is early-stage and would need a mature sustainability-education course line and measurable engagement before nomination is realistic.",
+  "verification_notes": "Verified 2026-06-13 on (a) the official UNESCO prize page (unesco.org/en/prizes/education-sustainable-development: 'three annual awards of USD 50,000 for each recipient', funded by the Government of Japan, first awarded November 2015, with a January 2023 news item confirming the 2023 call), (b) the prize's Wikipedia article (individuals AND organizations nominable; nominations by UNESCO Member States or NGOs in official partnership with UNESCO; biennial 'as of October 2019'; selection criteria Transformation/Integration/Innovation; full organisational laureate list 2015–2019), and (c) the MEdIES reproduction of the official 2025 call plus 2025 call aggregators (deadline 18 April 2025 midnight UTC+1 Paris, extended to 16 May 2025; 'Self-nominations are not accepted'; 'Each Permanent Delegation, NGO or foundation can make up to three nominations'; nominees = 'institutions or organizations for outstanding projects and programmes' / 'an institution, an organization or another entity engaged in ESD'). COMPLETES the UNESCO prize family in the catalogue alongside Confucius (China), King Sejong (Korea) and King Hamad ICT (Bahrain) — different funder government (Japan), different theme (sustainability education). FIT: ArtaQuest's angle = build a sustainability/climate course line and global awareness campaign on the free, 133-language platform; the INNOVATION criterion hooks the question-first pedagogy directly, and INTEGRATION hooks the cross-disciplinary topic graph — but structural prize caveats (recognition-only, endorsement gate, proven-programme bar) cap fit at 3. ELIGIBILITY (Canadian charity): nominable but only via an endorsing nominator — hence via_equivalency_or_sponsor, mirroring the sibling UNESCO prize entries. DEADLINE: 2025 cycle confirmed and past; ~18 April 2027 is an estimated biennial roll-forward (deadline_confidence medium, estimated).",
+  "sources": [
+   "https://www.unesco.org/en/prizes/education-sustainable-development",
+   "https://en.wikipedia.org/wiki/UNESCO-Japan_Prize_on_Education_for_Sustainable_Development",
+   "https://medies.net/unesco-japan-prize-on-esd-2025/",
+   "https://opportunitydesk.org/2025/03/28/unesco-japan-prize-on-education-for-sustainable-development-2025/"
+  ],
+  "verified": true,
+  "final_confidence": "high",
+  "_date_source": "https://medies.net/unesco-japan-prize-on-esd-2025/",
+  "_date_note": "2025 cycle deadline 18 April 2025 (extended to 16 May 2025), confirmed and past; ~18 April 2027 is an estimated biennial roll-forward (editions 2023/2025 → 2027), no 2027 dates published yet.",
+  "_date_checked": "2026-06-13"
+ }
+]

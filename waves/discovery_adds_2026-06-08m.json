@@ -1,0 +1,32 @@
+[
+  {
+    "program": "AWS Imagine Grant for Nonprofits (Canada round)",
+    "funder": "Amazon Web Services (AWS) — Canada",
+    "official_url": "https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/aws-imagine-grant-canada/",
+    "country": "Canada (AWS Imagine — dedicated Canada round)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "2026-09-04",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "75000",
+    "amount_notes": "Up to US$75,000 in UNRESTRICTED CASH for project implementation, PLUS up to US$25,000 in AWS promotional credits and technical support. 2026-2027 cycle: opened 19 Mar; Round One closed 5 Jun 2026; ROUND TWO closes 4 Sep 2026; winners late Sep/early Oct. Annual programme.",
+    "who_can_apply": "Nonprofit organisations based in Canada with a CRA-registered charitable organisation number (ArtaQuest qualifies). All mission areas welcome; the award favours highly innovative projects that leverage the cloud (AI/ML, HPC, IoT) with potential to scale. Using AWS is NOT required to apply, but the grant is designed for orgs planning to use AWS technology. EDUCATIONAL INSTITUTIONS (accredited schools/universities) are excluded — a charity running an education platform should still qualify as a nonprofit.",
+    "application_process": "Apply via the AWS Imagine Grant Canada page during an open round (Round Two closes 4 Sep 2026); present a cloud-leveraging, scalable project with measurable impact.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Cloud-leveraging framing expected (AI/ML/HPC/IoT) — ArtaQuest should foreground its tech/platform/scale; 'educational institutions' are excluded, so frame as a nonprofit/charity (not a school); part of the award is in-kind AWS credits, though the headline US$75k is unrestricted cash. Distinct from the AWS Imagine US round (separate entry; different eligibility/amount).",
+    "verification_notes": "Verified 2026-06-08 via aws.amazon.com/.../aws-imagine-grant-canada: open to Canada CRA-registered charities; up to US$75,000 UNRESTRICTED CASH + up to US$25,000 AWS credits; 2026-27 cycle Round One closed 5 Jun, ROUND TWO closes 4 Sep 2026. CORRECTS an earlier round-86 mis-triage ('AWS = US-only') — AWS Imagine is available to US/UK/Canada/Australia/NZ. The existing store entry covers only the US round (Canada=no); this is the dedicated Canada round (distinct slug).",
+    "sources": [
+      "https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/aws-imagine-grant-canada/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "program": "Mohammed bin Rashid Al Maktoum Knowledge Award (MBRKA)",
+    "funder": "Mohammed bin Rashid Al Maktoum Knowledge Foundation (MBRF), Dubai, UAE",
+    "official_url": "https://mbrf.ae/knowledgeaward/",
+    "country": "United Arab Emirates",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": true,
+    "allows_bursaries_regranting": "unclear",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "approx. 31 March 2028 (estimated — 9th-edition nominations ran Feb–31 Mar 2026; recent cadence is biennial: 2022, 2024, 2026 editions; 10th-edition window unannounced)",
+    "deadline_confidence": "medium",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_corrected": "US$1,000,000 prize value per edition",
+    "amount_notes": "MBRF press materials and Wikipedia state the prize value reaches US$1 million, 'granted to institutions and individuals from inside and outside the UAE'. Per-winner distribution / number of laureates per edition is not published on the pages verified; treat as up to US$1M. Award money is a prize (not a project grant); use restrictions are not published.",
+    "who_can_apply": "Any qualified individual or organisation worldwide: 'Any organization or individual may be nominated for MBRKA, regardless of gender, nationality, race' (official site); the nominations-open release lists 'governmental entities, organizations, institutions, and associations' 'both in the UAE and globally'. No geographic restriction — a Canadian charity is an eligible nominee. IMPORTANT: self-nominations are NOT permitted — a third party must submit the nomination (public nomination forms for individuals and for organisations on the award website), so ArtaQuest would need a partner organisation or peer to nominate it.",
+    "application_process": "Public third-party nomination via the official award website during the nomination window (9th edition: opened February 2026, closed 31 March 2026). Nominations are reviewed by the award's Board of Trustees and jury against 'established scientific and methodological criteria'; winners are announced and honoured at the annual Knowledge Summit in Dubai (9th-edition winners at Knowledge Summit 2026). Focus spans knowledge creation and dissemination — 'innovate and create new ways to spread knowledge around the world' — across sectors including advanced technology, sustainability, scientific research, education, development and entrepreneurship; the 2026 edition especially welcomed nominations in medical applications of AI, sustainability/energy-transition initiatives, AI governance, and multidisciplinary teams.",
+    "fit_score": 3,
+    "overall_confidence": "medium",
+    "red_flags": [
+      "Self-nominations are not permitted — requires a third-party nominator (open public form, but ArtaQuest must arrange a nominator)",
+      "US$1M prize value confirmed, but per-winner distribution / number of laureates per edition not published on verified pages",
+      "Recent cadence is biennial (2022, 2024, 2026) although some sources describe the award as annual — next (10th) edition assumed ~2028, window unannounced",
+      "Thematic emphasis shifts per edition (2026: medical AI, sustainability, AI governance) — education/knowledge-dissemination remains the core mission",
+      "knowledgeaward.com refused connection and the terms-and-conditions page did not render during verification — regranting/prize-use rules unverified"
+    ],
+    "verification_notes": "Verified 2026-06-12 on the official MBRF award page mbrf.ae/knowledgeaward ('Any organization or individual may be nominated for MBRKA, regardless of gender, nationality, race'; nomination deadline 31 March 2026; editions documented 2014–2019, 2022, 2024 + current 2026 = ninth edition → biennial since 2019) and MBRF's own press releases (via Zawya): nominations-open release (window opened February 2026, deadline 31 March 2026; 'self-nominations are not permitted'; eligible nominees 'both in the UAE and globally, as well as governmental entities, organizations, institutions, and associations'; 2026 emphasis on medical AI, sustainability, AI governance) and nominations-closed release ('ninth edition'; 'a large number of nominations from around the world'; winners announced at Knowledge Summit 2026 after a 'rigorous review process based on established scientific and methodological criteria'; key sectors 'advanced technology, sustainability, scientific research, and education'). Prize value US$1 million per MBRF press materials and Wikipedia ('the prize value reaches one million dollars… granted to institutions and individuals from inside and outside the UAE'; past laureates include Sir Tim Berners-Lee). ArtaQuest angle: a free, 133-language question-first learning platform is a direct match for the award's stated purpose of finding 'new ways to spread knowledge around the world', with education a named sector. Queued as a future-add candidate by the 2026-06-12 c6 round (2026 nominations confirmed closed 31 Mar).",
+    "sources": [
+      "https://mbrf.ae/knowledgeaward/",
+      "https://www.zawya.com/en/press-release/government-news/nomination-is-open-for-mohammed-bin-rashid-al-maktoum-knowledge-award-2026-jdwl965c",
+      "https://www.zawya.com/en/press-release/events-and-conferences/mohammed-bin-rashid-al-maktoum-knowledge-award-closes-nominations-for-2026-edition-n3kkh7aj",
+      "https://en.wikipedia.org/wiki/Mohammed_Bin_Rashid_Knowledge_Award"
+    ],
+    "final_confidence": "medium",
+    "verified": true
+  }
+]

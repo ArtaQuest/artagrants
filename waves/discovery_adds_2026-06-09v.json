@@ -1,0 +1,32 @@
+[
+  {
+    "program": "Grants — Letter of Intent (year-round)",
+    "funder": "The Counselling Foundation of Canada",
+    "official_url": "https://counselling.foundation/apply-for-funding/",
+    "country": "Canada (The Counselling Foundation of Canada; national)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "amount_currency": "CAD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_corrected": "Varies — not published",
+    "amount_notes": "Grant size NOT published as a fixed range; multi-year requests (up to 3 years) possible. Letters of Intent (LOIs) accepted YEAR-ROUND; if invited, a full Application is submitted ahead of a board meeting (boards meet 3-4x/year).",
+    "who_can_apply": "Registered Canadian charities (national). Mission: enrich COUNSELLING programs, improve counsellor skills, support CAREER counselling/development, and charitable/educational activities, plus healthy child development. Evaluated on mission-fit, reach (multi-community benefit), community voice/inclusion, and partnerships. ArtaQuest's angle: a CAREER-DEVELOPMENT / career-readiness education programme (career-pathway courses, employability/skills guidance) delivered at scale on its platform.",
+    "application_process": "Submit an LOI year-round at counselling.foundation/apply-for-funding (online or via a conversation); if invited, submit a full Application ≥1 month before a board meeting. Contact: ben@counselling.net.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 1,
+    "overall_confidence": "high",
+    "red_flags": "Mission is CAREER COUNSELLING / career-development (and counsellor capacity + healthy child development) — ArtaQuest must frame a career-development / career-readiness education programme, NOT generic education; two-stage (LOI → INVITED full application), competitive and mission-fit-driven; grant amount not published.",
+    "verification_notes": "Verified 2026-06-09 via counselling.foundation/apply-for-funding: national Canadian charities, LOIs accepted YEAR-ROUND (→ invited full Application; boards 3-4x/yr), funds career counselling/development + charitable/educational activities, philanthropic (non-gov). NOT in `seen`. Added under expanded objective (career-development education angle); fit 1 (career-specific + two-stage). Amount/deadline not published (not fabricated); amount_corrected set.",
+    "sources": [
+      "https://counselling.foundation/apply-for-funding/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

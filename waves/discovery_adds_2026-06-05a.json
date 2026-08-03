@@ -1,0 +1,34 @@
+[
+  {
+    "program": "NGI Zero Commons Fund",
+    "funder": "NLnet Foundation",
+    "official_url": "https://nlnet.nl/commonsfund/",
+    "country": "Netherlands (funds globally)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_fixed",
+    "next_deadline": "2026-08-01",
+    "deadline_confidence": "high",
+    "amount_currency": "EUR",
+    "amount_min": "5000",
+    "amount_max": "50000",
+    "amount_notes": "Grants of EUR 5,000-50,000 (scalable beyond with proven potential; lifetime cap EUR 500k per third party). Calls close at noon CEST on the 1st of every even month (next 2026-08-01, then 2026-10-01, 2026-12-01).",
+    "who_can_apply": "Individuals, nonprofits, research organisations, companies or institutions building free/libre/open-source software, hardware or open content under open licences and open standards. ArtaQuest's open-education platform, open i18n/translation mesh and OER infrastructure fit the 'commons' remit (the next generation internet / digital commons).",
+    "application_process": "Short open-call proposal via the NLnet site; rolling bi-monthly deadlines. Requires releasing outputs under open licences.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 4,
+    "overall_confidence": "high",
+    "red_flags": "Funds open-source/open-content development specifically; the proposal must commit ArtaQuest outputs to open licences. Not for cash bursary re-granting.",
+    "verification_notes": "Verified 2026-06-05 via nlnet.nl/commonsfund — 13th call opened 2026-04-01, closed 2026-06-01 noon CEST; calls run on the 1st of every even month, so the next open deadline is 2026-08-01. EUR 21.6M to be awarded 2025-2027. Sources: NLnet Commons Fund guide for applicants + funding page.",
+    "sources": [
+      "https://nlnet.nl/commonsfund/",
+      "https://nlnet.nl/commonsfund/guideforapplicants/",
+      "https://nlnet.nl/funding.html"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

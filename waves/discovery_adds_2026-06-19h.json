@@ -1,0 +1,34 @@
+[
+  {
+    "program": "FEL Grants Programme — the Foundation for Endangered Languages' annual language-support grant. FEL awards up to US$1,000 per successful proposal (smaller requests are encouraged and stand a better chance of being funded) for projects that support, enable or assist the use of one or more endangered languages; priority is given to projects that revitalise an endangered language and/or support its use within its own community. The call recurs annually — successive rounds (most recently Grants Round 2025-26) have closed on 31 December with results announced by the end of February. ArtaQuest's fit: as a free, question-first learning platform with a 133-language translation mesh, ArtaQuest can run a project that produces free open courses in, and an awareness campaign about, an endangered language — using its i18n mesh to support that language's everyday use and revitalisation in its community, exactly the activity FEL funds. ArtaQuest would apply as an FEL organisational member (membership is open to all individuals and organisations) and earmark any award to the endangered-language community served.",
+    "funder": "Foundation for Endangered Languages (FEL) — an international non-profit founded in 1996 and registered as a charity in England and Wales (charity no. 1070616), also registered in the United States. FEL exists to support, enable and assist the documentation, protection and promotion of endangered languages worldwide; it publishes the quarterly newsletter Ogmios, holds an annual conference, and runs a small annual grants programme funded from membership fees and donations. Membership is open to all individuals and organisations internationally. (Distinct from the United States' Endangered Language Fund / ELF and from the SOAS-run Endangered Languages Documentation Programme / ELDP.)",
+    "official_url": "https://www.ogmios.org/grants/",
+    "country": "United Kingdom (international scope; registered in England & Wales and the United States)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_fixed",
+    "next_deadline": "2026-12-31",
+    "deadline_confidence": "estimated",
+    "estimated": true,
+    "amount_currency": "USD",
+    "amount_min": null,
+    "amount_max": 1000,
+    "amount_notes": "Up to US$1,000 per successful proposal; smaller requests are encouraged and have a better chance of being funded (for scale, the 2022-23 round awarded 7 grants totalling US$6,831). Funded from FEL membership fees and donations.",
+    "who_can_apply": "FEL members. Membership is open to all individuals and organisations internationally (verified on ogmios.org/membership), so ArtaQuest can join as an organisational member and become eligible to apply — only the free 'Solidarity' tier is restricted to residents outside wealthy countries; ordinary paid membership is open to everyone, including Canada. ArtaQuest's angle: produce free open courses in/about an endangered language and run an awareness/translation campaign through its 133-language i18n mesh that supports the language's use and revitalisation in its community, earmarking any award to that community.",
+    "application_process": "Join or renew FEL membership (the membership / conference registration form is hosted for FEL by Utrecht University), then download the Call for Proposals, Guidance Notes, Application Form and Case for Support from ogmios.org/grants and submit by the annual deadline (end of December). Only FEL members whose membership is valid to the end of the grant year may apply; results are announced by the end of February.",
+    "fit_score": 4,
+    "overall_confidence": "high",
+    "red_flags": "(1) Small maximum award (US$1,000). (2) Membership is required before applying — open to organisations internationally, so the access path is real but adds a step and a small membership fee. (3) The next-round (2026-27) call page is not yet posted; the 2025-26 round closed 31 Dec 2025, and the programme provisions membership 'until the end of 2026' to apply, so the 2026-12-31 next deadline is an estimate from the firm annual pattern (marked estimated). (4) Scope is limited to endangered-language documentation/revitalisation/community-use projects — ArtaQuest qualifies via a dedicated language-revitalisation course + awareness project, not its general operations.",
+    "verification_notes": "Verified 2026-06-19 via WebFetch of ogmios.org/grants ('Grants Round 2025-26 is now closed'; up to US$1,000 per proposal, smaller amounts encouraged; priority to revitalisation and supporting an endangered language's use in its community; 2025-26 deadline 31 Dec 2025, results 28 Feb 2026; 'Members of FEL with a membership of any type valid until the end of 2026 or later may apply', 'If you sign up now your membership will automatically run until the end of 2026') and ogmios.org/membership ('a registered charity with membership open to all individuals and organisations' — only the free Solidarity tier is restricted to residents outside wealthy countries; ordinary paid membership is open to everyone, including Canada). Access path confirmed: ArtaQuest joins as an organisational member → eligible to apply. Resolves the prior EXCLUDED.md WATCH note (2026-06-18) whose only concern was apparent dormancy (last seen deadline 31 Dec 2022): the programme has since run consecutive annual rounds (2024-25, 2025-26) and is provisioned into 2026, so it is active and recurring, not dormant. Charity registration 1070616 (England & Wales) corroborated on en.wikipedia.org/wiki/Foundation_for_Endangered_Languages.",
+    "category": "Language revitalisation / endangered-language education",
+    "sources": [
+      "https://www.ogmios.org/grants/",
+      "https://www.ogmios.org/membership/",
+      "https://en.wikipedia.org/wiki/Foundation_for_Endangered_Languages"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

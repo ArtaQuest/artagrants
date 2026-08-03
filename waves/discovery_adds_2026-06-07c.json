@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Catalyst Fund",
+    "funder": "The Roddenberry Foundation",
+    "official_url": "https://roddenberryfoundation.org/our-work/catalyst-fund/",
+    "country": "United States (Roddenberry Foundation; funds applicants anywhere in the world)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "2500",
+    "amount_max": "15000",
+    "amount_notes": "US$2,500-15,000 catalyst grants for BOLD ideas that depart from the status quo with high potential impact across a community, city or country. ROLLING — no deadline, applications accepted year-round.",
+    "who_can_apply": "Anyone, anywhere in the world — individuals, teams, NON-PROFITS or social enterprises (Canada eligible). The proposal must be for charitable purposes. Cannot fund government agencies, lobbying groups, or entities in US-trade-sanctioned countries. ArtaQuest can pitch a specific BOLD initiative (e.g. its question-first/truth-seeking pedagogy or its ~133-language access mesh).",
+    "application_process": "Rolling — apply in English at apply.roddenberryfoundation.org/app/catalyst with clear goals + measurable metrics.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Small catalyst grant ($2.5-15k); funds a specific BOLD idea (not general operations) with clear metrics; rolling + competitive.",
+    "verification_notes": "Verified 2026-06-07 via roddenberryfoundation.org/our-work/catalyst-fund + /eligibility: $2,500-15,000, open to anyone worldwide incl. Canadian non-profits, rolling/year-round, charitable bold ideas. (EIFL skipped same round — developing/transition-country public libraries only.)",
+    "sources": [
+      "https://roddenberryfoundation.org/our-work/catalyst-fund/",
+      "https://roddenberryfoundation.org/our-work/catalyst-fund/eligibility/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "program": "Osmosis from Elsevier medical-education sponsorship & institutional-partnership channel — recorded here as an INDUSTRY-SPONSOR prospect for ArtaQuest's Medicine house. Osmosis is Elsevier's visual medical-education platform: a library of 2,100+ expert-reviewed videos covering pathology, physiology, pharmacology and clinical practice, more than two million YouTube subscribers, and 150+ institutional partnerships across 195 countries. ArtaQuest's fit: Osmosis sponsors the Medicine competition — funding the prize pool for the top questers across ArtaQuest's twelve live medicine courses (Health & the Human Body, The Heart & Circulation, The Science of the Cell, DNA & Genetics Explained, The Science of Pain, The Science of Aging, The Science of Addiction, and more) in exchange for a 'Sponsored by Osmosis from Elsevier' attribution on the medicine topic. It maps 1:1 to the 'medical-specialty' topic ('Medical field that fascinates you' — heart & circulation, brain & nervous system, surgery, mental health, children's health, cancer, immunity & infection, genetics & genomics) and the 'medical-field' topic ('Healthcare field'). Partnership path: institutional plans and Contact Sales at elsevier.com/products/osmosis (contact-sales page verified live). A natural variant for a learning company: Osmosis contributes free platform licences as prizes for the top medicine questers.",
+    "funder": "Osmosis from Elsevier — the visual medical-education platform founded in 2015 by Johns Hopkins University medical students Shiv Gaglani and Ryan Haynes, acquired by Elsevier (announced 29 November 2021) and now operated as 'Osmosis from Elsevier' with co-founder Shiv Gaglani as CEO. Elsevier is the global medical, scientific and health-information company (Elsevier B.V., headquartered in Amsterdam, Netherlands), part of RELX plc. Osmosis reaches healthcare learners in 195 countries with 2,100+ videos and more than two million YouTube subscribers.",
+    "official_url": "https://www.elsevier.com/products/osmosis",
+    "country": "United States / Netherlands / global. Osmosis is a US-founded platform; its parent Elsevier (Elsevier B.V.) is headquartered in Amsterdam, Netherlands, part of RELX plc, and serves healthcare educators and students in 195 countries.",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": null,
+    "deadline_confidence": "low",
+    "estimated": false,
+    "amount_currency": "USD",
+    "amount_min": null,
+    "amount_max": null,
+    "amount_notes": "NEGOTIATED; no fixed figure invented. Osmosis/Elsevier publishes no set amount for a topic or competition sponsorship; the value of a topic sponsorship (or a contribution of Osmosis content/licences as prizes for top questers) would be negotiated directly. 'USD' reflects the platform's primary commercial currency, not a quoted sponsorship sum.",
+    "who_can_apply": "ArtaQuest Foundation itself, as the RECIPIENT of the sponsorship, on behalf of its Medicine competition. TOPIC IT MAPS TO (industry-sponsor map): ArtaQuest's Medicine house — specifically the 'medical-specialty' topic ('Medical field that fascinates you': heart & circulation, brain & nervous system, surgery, mental health, children's health, cancer, immunity & infection, genetics & genomics) and the 'medical-field' topic ('Healthcare field') — which together back twelve live ArtaQuest medicine-house courses (Health & the Human Body, The Heart & Circulation, The Science of the Cell, DNA & Genetics Explained, The Science of Pain, The Science of Aging, The Science of Addiction, The Science of Parasites, Evolution & Natural Selection, Sport & Fitness Science, Why We're Left- or Right-Handed, Bedtime Procrastination). Osmosis funds that topic's course prize pools in exchange for a 'Sponsored by Osmosis from Elsevier' attribution on the medicine topic. As ArtaQuest is the recipient, Canadian-charity / international eligibility is not a barrier.",
+    "application_process": "Not a grant application. ArtaQuest Foundation would approach Osmosis/Elsevier through the company's official channels — the institutional plans and Contact Sales pathway on the Elsevier Osmosis product page (elsevier.com/products/osmosis, with the Contact Sales form at elsevier.com/products/osmosis/contact-sales, verified live) — proposing a topic sponsorship of ArtaQuest's Medicine competition with attribution, or a contribution of Osmosis platform licences as prizes for the top medicine questers. Osmosis already maintains 150+ institutional partnerships, so an established partnership channel for education organisations exists.",
+    "fit_score": 5,
+    "overall_confidence": "high",
+    "red_flags": "NEGOTIATED — Osmosis/Elsevier publishes no fixed amount, currency or form for a topic sponsorship, so amount_currency 'USD' describes the platform's commercial currency, not a committed sponsorship sum. This is a PROSPECT (a verified, real partnership/contact path), not an executed sponsorship; no claim is made that Osmosis has agreed to sponsor ArtaQuest. The medicine topic and its twelve linked courses (including the topic-linked 'health-and-the-human-body') are confirmed live in ArtaQuest's catalogue.",
+    "verification_notes": "Verified 21 June 2026 against primary and authoritative sources. Company facts — Osmosis founded 2015 by Johns Hopkins University medical students Shiv Gaglani and Ryan Haynes; acquired by Elsevier, announced 29 November 2021; operated as 'Osmosis from Elsevier' with co-founder Shiv Gaglani as CEO; Elsevier is part of RELX (NISO, niso.org/niso-io/2021/11/elsevier-acquires-osmosis; founding year corroborated by the company About page osmosis.org/whoweare). Platform scale — 2,100+ videos covering pathology, physiology, pharmacology and clinical practice; more than two million YouTube subscribers; 150+ institutional partnerships; operating in 195 countries; over a quarter-billion content views (NISO, ibid.). The official Elsevier product page (elsevier.com/products/osmosis) confirms institutional plans and a Contact Sales pathway; the contact-sales URL returns HTTP 200 (verified live 21 June 2026). Mapping verified against ArtaQuest's live /topics API: 'medical-specialty' and 'medical-field' are live medicine-house topics, and the live catalogue holds twelve medicine-house courses. Access path: ArtaQuest is the RECIPIENT of the sponsorship, so eligibility is not a barrier. First medical-education-platform sponsor and first sponsor of ArtaQuest's Medicine house.",
+    "category": "industry-sponsor",
+    "sources": [
+      "https://www.elsevier.com/products/osmosis",
+      "https://www.elsevier.com/products/osmosis/contact-sales",
+      "https://www.niso.org/niso-io/2021/11/elsevier-acquires-osmosis",
+      "https://www.osmosis.org/whoweare"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

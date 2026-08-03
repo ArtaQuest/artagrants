@@ -1,0 +1,35 @@
+[
+ {
+  "program": "Global Pluralism Award (2027 edition)",
+  "funder": "Global Centre for Pluralism",
+  "official_url": "https://award.pluralism.ca/",
+  "country": "Canada (global applicants)",
+  "eligibility_canadian_charity": "yes",
+  "eligibility_international": "yes",
+  "funds_education": "yes",
+  "allows_bursaries_regranting": "no",
+  "deadline_type": "fixed_date",
+  "next_deadline": "2026-07-10",
+  "deadline_confidence": "medium",
+  "amount_currency": "CAD",
+  "amount_min": 50000,
+  "amount_max": 50000,
+  "amount_notes": "CAD $150,000 total prize pool; three winners each receive CAD $50,000 (unrestricted) + up to seven non-monetary honourable mentions; winners also get in-kind support (communications, a residency, engagement with the Centre's educational initiatives)",
+  "who_can_apply": "Any country incl. Canada. Individuals AND organisations — civil society organisations, NGOs, community-based organisations, educational/research institutions, social enterprises, corporations, governments and public institutions. Must demonstrate significant contributions to advancing pluralism; not a previous winner or honourable-mention; max one prior application.",
+  "application_process": "Self-applications accepted directly OR third-party nominations via the online Submittable portal at award.pluralism.ca. 2027 cycle: applications opened ~1 June 2026; submission + initial screening June–September 2026; winners announced/honoured in 2027.",
+  "fit_score": 4,
+  "overall_confidence": "high",
+  "red_flags": "Biennial (every two years), NOT annual — after the 2026-07-10 close the next cycle is ~2028 (for the 2029 Award); do not auto-roll the date +1yr. Competitive recognition award (only three winners worldwide + <=7 honourable mentions), not a project grant — applicants must already show significant pluralism impact. Official award.pluralism.ca is Cloudflare/JS-walled; the 2026-07-10 deadline is taken from reputable secondary listings (Instrumentl meta, aggregators) consistent with o4af's 1-Jun-2026 open + Jun–Sep 2026 screening timeline, so deadline_confidence is medium.",
+  "verification_notes": "Verified 2026-06-12 across multiple sources (official page Cloudflare-blocked to fetch directly): Global Centre for Pluralism (Ottawa; independent charity co-founded by the Aga Khan in partnership with the Government of Canada, operates independently/philanthropically). 2027 Award nominations OPEN (globalsouthopportunities, 2026-06-09: 'Open Now'); CAD $150,000 pool, three winners x CAD $50,000 each (structure confirmed against an official-aligned fundsforNGOs listing) + up to seven non-monetary honourable mentions. Eligibility: individuals AND organisations (civil society, NGOs, educational/research institutions, social enterprises, corporations, governments) from any country incl. Canada; self-applications accepted directly (not nomination-only). Theme: pluralism, inclusion, diversity, social cohesion, human rights, peacebuilding. ArtaQuest angle: a free, 133-language, question-first global learning commons that advances pluralism by opening knowledge across cultures and languages and filtering hate/fear (ArtaMod), plus courses + awareness campaigns on pluralism and intercultural understanding; unrestricted CAD $50k winnings could seed Outreach bursaries.",
+  "sources": [
+   "https://award.pluralism.ca/",
+   "https://www.globalsouthopportunities.com/2026/06/09/pluralism/",
+   "https://www2.fundsforngos.org/individuals/nominations-open-for-2027-global-pluralism-award/",
+   "https://www.instrumentl.com/grants/global-pluralism-award",
+   "https://o4af.com/opportunity/global-pluralism-award/",
+   "https://www2.fundsforngos.org/disability/call-for-nominations-global-pluralism-award/"
+  ],
+  "final_confidence": "high",
+  "verified": true
+ }
+]

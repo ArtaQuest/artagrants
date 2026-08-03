@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Sweden and International project support",
+    "funder": "Svenska Postkodlotteriets Stiftelse (Swedish Postcode Lottery Foundation; until 2025 known as the Swedish Postcode Foundation / Svenska Postkodstiftelsen)",
+    "official_url": "https://postkodlotterietsstiftelse.se/en/our-support/sweden-and-international/",
+    "country": "Sweden",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "Rolling — 'send us your application at any time throughout the year. We generally respond within 4-6 weeks.' Submit the initial application at least 4 months before the intended project start date; funding decisions are made continuously.",
+    "deadline_confidence": "high",
+    "amount_currency": "SEK",
+    "amount_min": 700000,
+    "amount_max": null,
+    "amount_notes": "The foundation 'rarely approve[s] funding of less than 700,000 SEK' (≈ CAD $90k); average grant ≈ 2,000,000 SEK (≈ CAD $260k). Distributes ~200 million SEK/year from Swedish Postcode Lottery surplus; 2.6 billion SEK to 1,600 projects in 80 countries to date. Projects typically run 12–24 months.",
+    "who_can_apply": "Registered non-profit organisations, non-profit associations or public-benefit foundations ('non governmental or non profit organization that operates for the purpose of a public benefit') running projects in Sweden or internationally — the foundation has funded projects in 80 countries. Only the separate small-grants Neighborhood Initiative stream requires a Swedish organisation number, so a Canadian registered charity applies directly to the Sweden and International stream; the foundation's FAQ guidance for organisations working outside Sweden is that the work should be framed as relevant to the Swedish public (lottery-legislation requirement).",
+    "application_process": "Direct self-application, rolling: single online application form ('Sweden and International') on the foundation's site; response in ~4–6 weeks; apply ≥4 months before project start. No nomination or invitation required.",
+    "fit_score": 3,
+    "overall_confidence": "medium",
+    "red_flags": "Education is not a named pillar — projects must address democracy, human rights, climate, culture or sports-for-development and contribute to at least one UN SDG, so ArtaQuest would frame a discrete project under Human Rights & Democracy / SDG 4 (e.g. free multilingual critical-thinking & democracy-education course series with public-awareness campaign). PROJECT support only — must differ from the organisation's regular operations (no core/operating funding). Swedish lottery legislation expects a defined Swedish relevance / public-interest framing for international work — confirm direct eligibility with the foundation (info@postkodlotterietsstiftelse.se) before investing in an application. Large minimum ask (~700,000 SEK). Excluded: political-party-affiliated or religious initiatives, public-sector activities, private individuals, student exchanges/scholarships, one-off events, and organisations currently receiving other project funding from the foundation.",
+    "verification_notes": "Verified 2026-06-12 on the official foundation site postkodlotterietsstiftelse.se (rebranded from postkodstiftelsen.se, which now 301-redirects; old FAQ paths 404). Criteria page (our-support/sweden-and-international): applicant = 'non governmental or non profit organization that operates for the purpose of a public benefit'; themes 'democracy, human rights, climate, culture, and sports for development' + ≥1 UN SDG; 'rarely approve funding of less than 700,000 SEK', average 2 million SEK; rolling 'at any time throughout the year', response 4–6 weeks; projects 12–24 months; exclusions incl. scholarships and religious/political initiatives. Q&A page: Neighborhood Initiative stream (20,000–60,000 SEK) explicitly requires a Swedish organisation number, while the Sweden and International stream does not — corroborating direct international eligibility, as does the homepage (1,600 projects, 80 countries) and the pre-rebrand FAQ ('If you are an international organization working outside of Sweden, there may still be a Swedish relevance if the work can be seen as relevant for the Swedish public'). Canadian-charity eligibility is therefore 'yes' (direct application, no Swedish registration), with the Swedish-relevance framing noted as a red flag since the new site no longer spells it out.",
+    "sources": [
+      "https://postkodlotterietsstiftelse.se/en/our-support/sweden-and-international/",
+      "https://postkodlotterietsstiftelse.se/en/apply-for-support/qa/",
+      "https://postkodlotterietsstiftelse.se/en/apply-for-support/application-guide/",
+      "https://postkodlotterietsstiftelse.se/en/"
+    ],
+    "final_confidence": "medium",
+    "verified": true
+  }
+]

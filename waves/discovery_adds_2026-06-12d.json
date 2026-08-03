@@ -1,0 +1,37 @@
+[
+ {
+  "program": "UNESCO King Sejong Literacy Prize (part of the UNESCO International Literacy Prizes)",
+  "funder": "UNESCO (United Nations Educational, Scientific and Cultural Organization), funded by the Government of the Republic of Korea",
+  "official_url": "https://www.unesco.org/en/prizes/literacy",
+  "country": "France (UNESCO HQ, Paris); global/international scope",
+  "eligibility_canadian_charity": "via_equivalency_or_sponsor",
+  "eligibility_international": "yes",
+  "funds_education": true,
+  "allows_bursaries_regranting": "unclear",
+  "deadline_type": "annual_recurring",
+  "next_deadline": "approx. 18 May 2027 (candidate deadline; 2026 cycle: candidates 18 May 2026, nominating entities 1 June 2026; via National Commission or UNESCO-partnered NGO)",
+  "deadline_confidence": "medium",
+  "amount_currency": "USD",
+  "amount_min": "30000",
+  "amount_max": "30000",
+  "amount_notes": "US$30,000 per laureate, plus a medal and a diploma. Three (3) King Sejong awards are given each year (so up to US$90,000 total across 3 winners). Confirmed on the official UNESCO 2026 call-for-nominations article AND the official UNESCO literacy-prizes page (both state US$30,000, 3 awards). The prize is a recognition award for a winning programme — it is not a grant amount an applicant can request or scale.",
+  "who_can_apply": "Open to individuals, governments/governmental agencies, and non-governmental organizations (NGOs) running effective literacy programmes, with SPECIAL CONSIDERATION for mother-language-based literacy development — the Sejong prize specifically honours mother-tongue and multilingual literacy efforts (vs the sibling Confucius prize's rural functional-literacy/technology focus). Programmes should demonstrate measurable impact and align with the annual theme (2026: 'Literacy for people, the planet and prosperity'). Under the shared UNESCO International Literacy Prizes rules (verified on the umbrella process page for the sibling entry), the programme must have been in operation for 2+ years and the entity must not have won a UNESCO International Literacy Prize in the prior 5 years. CRITICAL: candidates cannot purely self-nominate — each candidate applies via UNESCO's online platform and must be endorsed/nominated by either (a) a National Commission for UNESCO (e.g. the Canadian Commission for UNESCO) or (b) an NGO in official partnership with UNESCO.",
+  "application_process": "Two-step, endorsement-gated process via UNESCO's online platform. (1) The candidate (individual/NGO/government body) submits its application to an eligible nominating entity by the candidate deadline (~mid-May; 18 May 2026, midnight GMT+2, for the 2026 cycle). (2) The nominating entity — a National Commission for UNESCO OR an NGO in official partnership with UNESCO — submits the formal nomination to UNESCO by the entity deadline (~1 June; 1 June 2026, midnight GMT+2, for the 2026 cycle). An International Jury appointed by the Director-General recommends laureates; winners are announced on International Literacy Day (8 September). Secretariat contact: literacyprizes@unesco.org.",
+  "acceptance_rate": "not published",
+  "acceptance_rate_source": "",
+  "fit_score": 3,
+  "overall_confidence": "high",
+  "red_flags": "(1) This is a recognition PRIZE, not a grant/funding programme — it cannot be applied for as project or seed funding; the award honours an already-proven programme. (2) ENDORSEMENT-GATED: ArtaQuest cannot self-nominate; it must be endorsed by the Canadian Commission for UNESCO or an NGO in official partnership with UNESCO. (3) Honours established programmes with a proven (2+ year) track record — ArtaQuest is early-stage, weakening near-term odds. (4) The 2026 cycle is CLOSED (candidates 18 May 2026 / nominators 1 June 2026); the next opportunity is the 2027 cycle and its dates are not yet published — the May 2027 date is an estimated roll-forward from the consistent annual pattern. (5) The annual theme varies; the application must align with the year's theme.",
+  "verification_notes": "Verified 2026-06-12 on the official UNESCO 2026 call-for-nominations article (unesco.org/en/articles/unesco-calls-nominations-2026-international-literacy-prizes: deadlines 18 May 2026 candidates / 1 June 2026 nominating entities, both midnight GMT+2; 3 laureates x US$30,000 + medal + diploma; open to individuals, NGOs and government bodies; endorsement by a National Commission for UNESCO or an NGO in official partnership with UNESCO; funded by the Republic of Korea since 1989; winners announced 8 September 2026) AND the official UNESCO literacy-prizes page (unesco.org/en/prizes/literacy: 'special consideration to mother language-based literacy development', 3 awards, US$30,000 each, 2026 call marked closed). DISTINCT from the already-catalogued sibling UNESCO Confucius Prize for Literacy: same umbrella (International Literacy Prizes) and same application cycle, but a different prize with a different focus (mother-tongue/multilingual vs rural functional literacy), different funder government (Korea vs China), and its own 3-laureate slate — an organisation chooses the prize matching its programme. FIT: ArtaQuest's 133-language translation mesh delivers learning in members' mother tongues, a direct hook for the Sejong focus; structural prize caveats cap fit at 3. ELIGIBILITY (Canadian charity): open to Canadian NGOs but only via a nominating entity (Canadian Commission for UNESCO or UNESCO-partnered NGO) — hence via_equivalency_or_sponsor, mirroring the sibling entry. DEADLINE: 2026 dates confirmed and past; next_deadline is the ~18 May 2027 roll-forward (deadline_confidence medium, estimated).",
+  "sources": [
+   "https://www.unesco.org/en/articles/unesco-calls-nominations-2026-international-literacy-prizes",
+   "https://www.unesco.org/en/prizes/literacy",
+   "https://en.wikipedia.org/wiki/UNESCO_King_Sejong_Literacy_Prize"
+  ],
+  "verified": true,
+  "final_confidence": "high",
+  "_date_source": "https://www.unesco.org/en/articles/unesco-calls-nominations-2026-international-literacy-prizes",
+  "_date_note": "2026 cycle confirmed (18 May candidates / 1 June nominators) and past; ~18 May 2027 is an estimated annual roll-forward, no 2027 dates published yet.",
+  "_date_checked": "2026-06-12"
+ }
+]

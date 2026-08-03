@@ -1,0 +1,35 @@
+[
+  {
+    "program": "Kyndryl Foundation Grants (Cybersecurity & AI Skills)",
+    "funder": "Kyndryl Foundation",
+    "official_url": "https://www.kyndryl.org/us/en/grant-request",
+    "country": "United States (Kyndryl Foundation; funds nonprofits across ~12 countries incl. Canada)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "approx. 2026-10-15 (annual cycle; submit the Grant Request Form / EOI, then invited to submit an RFP; date third-party-sourced; estimated)",
+    "deadline_confidence": "estimated",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_notes": "Multi-year programme grants funding hands-on cybersecurity & AI SKILLS training, mentoring and job-readiness (3rd-year global recipients announced Apr 2026; reaching 100k+ people). Exact grant size not publicly fixed.",
+    "amount_corrected": "Varies — skills-training programme grant",
+    "who_can_apply": "Nonprofits in eligible countries — USA, CANADA, Brazil, Costa Rica, Czech Republic, Hungary, India, Japan, Poland, Portugal, Spain, UK — delivering practical cybersecurity/AI skills training, mentoring and job-readiness. Prefers orgs LED BY people with lived experience from the communities served, that measure results. ArtaQuest fits via AI/digital-skills education leading to economic opportunity.",
+    "application_process": "Open: submit the Grant Request Form (EOI) at kyndryl.org/grant-request; eligible orgs are emailed the RFP.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Focus is cybersecurity/AI SKILLS + job-readiness (frame ArtaQuest's tech-skills education accordingly), and it prefers community-led / lived-experience orgs. Only ~12 countries eligible (Canada is one). Exact amount + deadline not officially published — date is third-party-sourced (estimated).",
+    "verification_notes": "Verified 2026-06-07 via kyndryl.org/grant-request + /grant-criteria + Kyndryl news (Apr 2026): OPEN grant-request form (EOI -> RFP); eligible countries incl. CANADA; focus cybersecurity/AI skills + job-readiness; deadline ~15 Oct 2026 third-party-sourced (estimated).",
+    "sources": [
+      "https://www.kyndryl.org/us/en/grant-request",
+      "https://www.kyndryl.org/us/en/grant-criteria",
+      "https://www.kyndryl.com/us/en/about-us/news/2026/04/kyndryl-foundation-global-grants"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

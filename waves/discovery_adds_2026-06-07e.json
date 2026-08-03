@@ -1,0 +1,32 @@
+[
+  {
+    "program": "Global Micro-Grants",
+    "funder": "American Women for International Understanding (AWIU)",
+    "official_url": "https://awiu.org/global-micro-grants/",
+    "country": "United States (AWIU; funds non-profits worldwide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "approx. 2027-04-16 (annual; closes ~16 Apr OR at 200 applications, whichever first; 2026 cycle closed; estimated)",
+    "deadline_confidence": "estimated",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "3000",
+    "amount_notes": "Up to US$3,000 micro-grants. Annual cycle closes ~16 April (or once 200 applications are received). Three categories: Entrepreneurship, EDUCATION & TRAINING, Health & Welfare.",
+    "who_can_apply": "Non-profit organisations anywhere in the world (Canada eligible). Projects must be concrete, time-limited, with quantifiable outcomes, multiplier potential, and 2 verifiable references. PREFERENCE for women-led projects. ArtaQuest can pitch a small Education & Training project (ideally women/girls-led or -benefiting).",
+    "application_process": "Apply during the annual cycle (closes ~16 Apr, or at 200 applications) at awiu.org/global-micro-grants. No off-cycle requests.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Small (US$3k); WOMEN-LED preference; must be a concrete, time-limited project (not general operations); the cycle caps at 200 applications, so apply early. Date estimated (annual ~Apr; 2026 cycle closed).",
+    "verification_notes": "Verified 2026-06-07 via awiu.org/global-micro-grants: up to US$3,000, non-profits worldwide, Education & Training category, annual close ~16 Apr (or 200 apps); women-led preference. 2026 closed -> next ~Apr 2027 (estimated). Same round: Sparkplug skipped (US-only); civic-ed options skipped (CIF=Europe-partner-required, CIVICUS=restricted-civic-environments-only, NED=US-gov/excludes established democracies).",
+    "sources": [
+      "https://awiu.org/global-micro-grants/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

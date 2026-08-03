@@ -1,0 +1,28 @@
+[
+ {
+  "program": "Imminent Research Grants",
+  "funder": "Imminent — Translated's Research Center (Translated srl)",
+  "official_url": "https://imminent.translated.com/apply-for-your-grants",
+  "country": "Italy (global applicants)",
+  "eligibility_canadian_charity": "yes",
+  "eligibility_international": "yes",
+  "funds_education": "yes",
+  "allows_bursaries_regranting": "no",
+  "deadline_type": "annual_recurring",
+  "next_deadline": "approx. 2026-10-31 (official page states deadline 'October 2026'; exact day not published)",
+  "deadline_confidence": "medium",
+  "amount_currency": "USD",
+  "amount_min": 20000,
+  "amount_max": 20000,
+  "amount_notes": "$100,000/year total as five $20,000 grants for one-year projects; 50% on signing, 50% on final report",
+  "who_can_apply": "Global, no geographic restriction: researchers, startups, university labs, organizations, companies — org-applicant OK",
+  "application_process": "250-word pitch + team qualifications + concrete deliverables; 20 semifinalists submit detail + 2-min video; possible 10-min interview; must publish an article on Imminent within the year",
+  "fit_score": 3,
+  "overall_confidence": "high",
+  "red_flags": "Research-project grant (not core platform funding); exact October day unpublished; funder is a commercial company's research arm",
+  "verification_notes": "Official page fetched 2026-06-11: amounts/process/eligibility confirmed; focus topics language economics/language data/MT algorithms/HCI/neuroscience of language + open field. ArtaQuest angle: the 133-language content-addressed translation mesh as a language-data/HCI research project with published findings.",
+  "sources": ["https://imminent.translated.com/apply-for-your-grants"],
+  "final_confidence": "high",
+  "verified": true
+ }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Awesome Foundation Micro-Grants",
+    "funder": "The Awesome Foundation",
+    "official_url": "https://www.awesomefoundation.org/en/faq",
+    "country": "International (chapter network; 8 chapters in Canada)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "1000",
+    "amount_notes": "US$1,000 (or local equivalent) NO-STRINGS grant, awarded MONTHLY by each local chapter. Rolling/ongoing — chapters meet monthly to review applications; no repayment, no ownership taken.",
+    "who_can_apply": "Anyone — individuals, groups AND organisations alike. Apply to a chapter near you (Canada has 8: Toronto, Ottawa, Kingston, Kitchener-Waterloo, Amherstburg, Newmarket, New Glasgow, South Shore) or select the 'Any'/thematic chapter. ArtaQuest can pitch a concrete, community-oriented education project that $1,000 would bring to life.",
+    "application_process": "Light, rolling online form at awesomefoundation.org/en/submissions/new — pick a Canadian chapter (or 'Any'); chapters review monthly. No deadline.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Very small (US$1,000); chapters PREFER projects that benefit their own local community, so frame a concrete local/Canadian angle; one grant per chapter per month (competitive). Amount is local-currency equivalent (~CA$1,000 at Canadian chapters).",
+    "verification_notes": "Verified 2026-06-07 via awesomefoundation.org/en/faq: US$1,000 no-strings, MONTHLY, anyone incl. organisations eligible, rolling, 8 active Canadian chapters + 'Any'. Same round: DOEN Foundation skipped (international creative grants only in East Africa + SWANA region; Canada not eligible).",
+    "sources": [
+      "https://www.awesomefoundation.org/en/faq",
+      "https://www.awesomefoundation.org/en/chapters/toronto"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

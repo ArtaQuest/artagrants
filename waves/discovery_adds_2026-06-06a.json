@@ -1,0 +1,34 @@
+[
+  {
+    "program": "Learning Engineering Tools Competition",
+    "funder": "The Tools Competition (The Learning Agency, with Schmidt Sciences / Gates Foundation and partners)",
+    "official_url": "https://tools-competition.org/",
+    "country": "United States (open to entrants worldwide on two of its tracks)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_fixed",
+    "next_deadline": "2026-10-15",
+    "deadline_confidence": "estimated",
+    "amount_currency": "USD",
+    "amount_min": "50000",
+    "amount_max": "300000",
+    "amount_notes": "Up to US$500k in prizes per cycle across tiers: Catalyst US$50k (early stage), Growth US$150k (existing user base), Transform US$300k (10k+ users); plus a US$100k Datasets for Education Innovation track. The 2026 cycle's abstracts were due 15 Oct 2025; it runs annually, so the next abstract deadline is ~mid-Oct 2026 (estimated).",
+    "who_can_apply": "Individuals and entities from all countries — students, teachers, researchers, companies and not-for-profit foundations. The 'Accelerating K-12 Learning' and 'Datasets for Education Innovation' tracks are open to entrants WORLDWIDE (the Postsecondary track is US-only). ArtaQuest's free question-first learning platform + multilingual i18n/dataset assets fit the worldwide tracks well.",
+    "application_process": "Online proposal/abstract via tools-competition.org, then full submissions for shortlisted tools. Choose the worldwide-eligible K-12 Learning or Datasets track (NOT the US-only Postsecondary track).",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 4,
+    "overall_confidence": "high",
+    "red_flags": "The Postsecondary track is US-only — ArtaQuest must enter via the worldwide-eligible K-12 Learning or Datasets track. Competitive (a contest, not a guaranteed grant). Next-cycle date estimated from the annual ~mid-October abstract deadline.",
+    "verification_notes": "Verified 2026-06-06 via tools-competition.org (official rules + FAQ) and Opportunity Desk: up to US$500k prizes, tiered $50k/$150k/$300k + $100k datasets; entrants worldwide eligible on the K-12 Learning and Datasets tracks (Postsecondary = US-only); 2026 abstracts due 15 Oct 2025 → annual, next ~Oct 2026.",
+    "sources": [
+      "https://tools-competition.org/",
+      "https://tools-competition.org/26-official-rules/",
+      "https://tools-competition.org/faq/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

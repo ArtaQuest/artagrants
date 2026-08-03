@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Creativity Pioneers Fund",
+    "funder": "Moleskine Foundation",
+    "official_url": "https://creativitypioneersfund.org/opencall",
+    "country": "Italy (Moleskine Foundation; funds non-profits worldwide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "approx. 2027-04-24 (annual open call ~late Mar - late Apr; 2026 closed 24 Apr 2026; estimated)",
+    "deadline_confidence": "estimated",
+    "amount_currency": "EUR",
+    "amount_min": "",
+    "amount_max": "5000",
+    "amount_notes": "EUR 5,000 micro-grant PLUS mentorship, learning, peer exchange and access to a global network of creative practitioners. Annual open call (~late Mar - late Apr; 2026 closed 24 Apr; selections Sept, disbursed Dec).",
+    "who_can_apply": "Legally-registered NON-PROFITS worldwide where CREATIVITY is central to the mission, using it to drive social change for disadvantaged/marginalised groups (esp. youth 16-27). ArtaQuest must frame its question-first / creative-inquiry pedagogy (learners write their own questions; no right/wrong answers) as creativity-driven social change.",
+    "application_process": "Apply via the Idea360 platform during the annual open call (~late Mar - 24 Apr); selections announced Sept.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Targets CULTURAL/CREATIVE organisations (creativity central to mission) — ArtaQuest is education-tech, so the creative-pedagogy framing must be strong. Small (EUR 5k); youth-16-27 priority. Date estimated (annual ~Apr; 2026 cycle closed).",
+    "verification_notes": "Verified 2026-06-07 via creativitypioneersfund.org + moleskinefoundation.org: EUR 5k, non-profits WORLDWIDE, creativity-for-social-change, youth 16-27 priority; 2026 open call 30 Mar-24 Apr (closed) -> next ~Apr 2027 (estimated). Sparkplug skipped same round (US-only).",
+    "sources": [
+      "https://creativitypioneersfund.org/opencall",
+      "https://moleskinefoundation.org/creativity-pioneers-fund-2026/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

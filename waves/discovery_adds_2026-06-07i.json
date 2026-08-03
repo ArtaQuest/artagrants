@@ -1,0 +1,34 @@
+[
+  {
+    "program": "WISE Prize for Education 2026-2027",
+    "funder": "WISE - World Innovation Summit for Education (Qatar Foundation)",
+    "official_url": "https://www.wise-qatar.org/innovation/wise-prize-for-education",
+    "country": "Qatar (Qatar Foundation; open to organisations worldwide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "fixed",
+    "next_deadline": "2026-06-27",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "100000",
+    "amount_max": "125000",
+    "amount_notes": "Each finalist receives US$100,000-125,000 in development funding plus a 12-month structured programme (mentorship, technical support). A further US$1,000,000 prize pool is split across the top three winners at the WISE 13 Summit (Doha, 2027). Applications OPEN 10 May 2026, HARD deadline 27 June 2026.",
+    "who_can_apply": "Legally-registered ORGANISATIONS working in education, anywhere in the world (Canada eligible): NGOs/nonprofits, social enterprises, edtech startups, universities, schools/networks, public agencies, community-based orgs. Individuals are NOT eligible. Must present an MVP of an already-successful approach with evidence of impact (evidence-first selection). ArtaQuest (a registered education charity with a live platform) fits squarely.",
+    "application_process": "Register and apply via the official portal wise-qatar.awardsplatform.com before the 27 June 2026 hard deadline; demonstrate the education problem, originality, evidence of impact/early implementation, learner outcomes, scalability and a 12-month development plan. Queries: wiseprize@wise.org.qa.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Highly competitive global education prize; evidence-first — must show real proof of impact/measurable learner outcomes, not just narrative; tied to the WISE summit cycle (this is the 2026-2027 cycle culminating at WISE 13 in 2027, so it recurs roughly per summit, not strictly annually). Hard deadline 27 Jun 2026 — no late submissions.",
+    "verification_notes": "Verified 2026-06-07 via wise-qatar.org/innovation/wise-prize-for-education (official): finalist funding US$100-125k + US$1M pool for top 3, opens 10 May 2026, HARD deadline 27 Jun 2026. Org-only + worldwide eligibility corroborated across al-fanarmedia, opportunitydesk, opportunitiesforyouth and the official prize brief (individuals excluded; all countries). Same round: HundrED Global Collection skipped (recognition only, NO cash grant).",
+    "sources": [
+      "https://www.wise-qatar.org/innovation/wise-prize-for-education",
+      "https://opportunitiesforyouth.org/2026/05/13/wise-prize-for-education-2026-2027-apply-for-up-to-125000-funding-and-a-share-of-1-million-prize-pool/",
+      "https://al-fanarmedia.org/2026/05/qatars-world-innovation-summit-for-education-opens-prize-applications/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "program": "UNESCO-Madanjeet Singh Prize for the Promotion of Tolerance and Non-Violence",
+    "funder": "UNESCO (United Nations Educational, Scientific and Cultural Organization), endowed by Madanjeet Singh — Indian artist, writer and diplomat, UNESCO Goodwill Ambassador and founder of the South Asia Foundation",
+    "official_url": "https://www.unesco.org/en/prizes/madanjeet-singh",
+    "country": "France (UNESCO HQ, Paris) — awarded worldwide; nominees from any country eligible",
+    "eligibility_canadian_charity": "via_equivalency_or_sponsor",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "fixed_date",
+    "next_deadline": "2026-06-19",
+    "deadline_confidence": "high",
+    "estimated": false,
+    "amount_currency": "USD",
+    "amount_min": null,
+    "amount_max": 100000,
+    "amount_notes": "US$100,000 awarded to a single winner each edition (≈ CAD 137,000). Awarded biennially (every two years) and presented on the International Day for Tolerance, 16 November — the 2026 award ceremony is scheduled for 16 November 2026. The prize is a cash award plus UNESCO recognition; it is not an operating or project grant.",
+    "who_can_apply": "Open to individuals, institutions, other entities and non-governmental organisations from ANY country (no country-based restriction; recent laureates include civil-society ORGANISATIONS — the Network of Interpreters and Intercultural Promoters / REDIN of Mexico in 2024 and the Centre for Resolution of Conflicts / CRC of the Democratic Republic of the Congo in 2020 — as well as individuals). It rewards significant activity in the scientific, artistic, cultural and COMMUNICATION fields aimed at promoting a spirit of tolerance and non-violence. Nominations are conventionally put forward by governments of Member States (in consultation with their National Commissions for UNESCO) and by international NGOs in official partnership with UNESCO, so a Canadian organisation would normally be nominated via the Canadian Commission for UNESCO or a UNESCO-partner NGO (hence eligibility marked via_equivalency_or_sponsor); the public 2026 call, however, lists nominations being submitted directly to UNESCO's Social and Human Sciences Sector. ArtaQuest angle: ArtaQuest is a free global learning + social platform built on a question-first pedagogy whose 'ArtaMod' content line specifically detects and defuses hate-and-fear speech on its discussion boards (consoling members not to be afraid rather than deleting them), and whose ~133-language translation mesh and peer discussion foster intercultural understanding and social cohesion — a communication-field initiative directly promoting tolerance and non-violence.",
+    "application_process": "Biennial cycle. A completed nomination form (available in English or French) together with the candidate's supporting dossier is submitted to UNESCO's Social and Human Sciences Sector (attn. Ms Anna Maria Majlöf, UNESCO HQ, Paris) by regular mail or e-mail before the deadline. For the 2026 edition submissions are accepted until 19 June 2026 at midnight (GMT+2). Nominations are typically channelled through a Member State government / National Commission for UNESCO or a UNESCO-partner international NGO. An international jury appointed by the Director-General evaluates the nominations; the laureate is announced and the prize presented on the International Day for Tolerance (16 November 2026).",
+    "fit_score": 4,
+    "overall_confidence": "high",
+    "red_flags": "This is a PRIZE (US$100,000 cash + UNESCO recognition), not an operating or project grant — it rewards a track record of work promoting tolerance and non-violence rather than funding a future project. It is BIENNIAL: after the 19 June 2026 deadline the next edition is roughly two years later (deadline ~June 2028, ceremony 16 Nov 2028) — do NOT auto-roll the date forward by only one year to 2027. Nomination is conventionally via a Member State government / National Commission for UNESCO or a UNESCO-partner international NGO (a Canadian organisation would normally need such a nominator rather than applying entirely on its own), although the public 2026 call lists submissions going directly to UNESCO's Social and Human Sciences Sector. The 2026 deadline (19 June 2026) is imminent — only days away from this entry's creation. Theme is specifically tolerance / non-violence / social cohesion in the scientific, artistic, cultural and communication fields, so a credible nomination must foreground that mission rather than general education.",
+    "verification_notes": "Verified 2026-06-13 against UNESCO's official pages. The official 2026 call article (unesco.org/en/articles/unesco-seeks-nominations-2026-unesco-madanjeet-singh-prize) states: 'Submissions are accepted until 19 June 2026, at midnight (GMT +2)'; 'the winner is presented with the sum of US$ 100,000'; the prize recognises 'individuals, institutions, various entities, or non-governmental organizations' driving initiatives that 'foster peace, promote tolerance, and strengthen social cohesion'; nominations are sent to UNESCO's Social and Human Sciences Sector (attn. Ms Anna Maria Majlöf) by mail or e-mail with a nomination form in English or French; no country-based restriction is stated. The official prize page (unesco.org/en/prizes/madanjeet-singh) confirms the purpose ('significant activities in the scientific, artistic, cultural and communication fields aimed at the promotion of a spirit of tolerance and non-violence'), the US$100,000 amount, the biennial frequency and presentation on the International Day for Tolerance (16 November), and that the 2024 laureate (REDIN) was a civil-society organisation. The 16 November 2026 award ceremony is independently listed on Indico.UN (indico.un.org event 1023298), and the Government of India's Ministry of Education has published a parallel 'Call for nominations' page confirming the biennial nomination route via the national authority/National Commission. Past laureates (REDIN, Mexico 2024; Franca Ma-ih Sulem Yong, Cameroon 2022; CRC, DR Congo 2020) confirm both organisations and individuals from any country are eligible. Not present in the ArtaQuest store (grants.py seen) or EXCLUDED.md; it is a distinct, uncatalogued member of the UNESCO prize family (the store already holds the Confucius, King Sejong, UNESCO-Japan ESD and King Hamad ICT prizes, but not this one).",
+    "sources": [
+      "https://www.unesco.org/en/prizes/madanjeet-singh",
+      "https://www.unesco.org/en/articles/unesco-seeks-nominations-2026-unesco-madanjeet-singh-prize",
+      "https://www.unesco.org/en/about-madanjeet-singh-prize",
+      "https://indico.un.org/event/1023298/sessions/155329/",
+      "https://www.education.gov.in/en/unesco-madanjeet-singh-prize-promotion-tolerance-and-non-violence-call-nominations",
+      "https://en.wikipedia.org/wiki/UNESCO-Madanjeet_Singh_Prize"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

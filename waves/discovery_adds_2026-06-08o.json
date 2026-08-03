@@ -1,0 +1,33 @@
+[
+  {
+    "program": "BMO Gives — Community Giving Grants",
+    "funder": "BMO Financial Group (Bank of Montreal)",
+    "official_url": "https://www.bmo.com/en-ca/main/about-bmo/our-impact/communities/bmo-gives/",
+    "country": "Canada (BMO Financial Group; Canada + US charities)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "deadline_confidence": "estimated",
+    "amount_currency": "CAD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_notes": "Grant size is NOT published as a fixed range (BMO community grants typically run from a few thousand to tens of thousands CAD). Applications are accepted ONLINE on a rolling basis; a Canada-wide community-grant cycle with a ~30 September deadline has been cited by third parties — confirm the current cycle/deadline on the BMO portal before applying.",
+    "who_can_apply": "Registered Canadian OR US charities / non-profits (qualified donees per CRA); programming must occur in Canada or the US. ArtaQuest (a Canadian registered charity) qualifies. Focus areas: (1) Community & economic resilience — financial literacy, skills development, social services, EDUCATION, health equity, accessible arts; (2) Environmental resilience — conservation, clean energy in low-income areas, PUBLIC AWARENESS & EDUCATION CAMPAIGNS. ArtaQuest's angle: a financial-literacy / skills / climate-awareness course + public-education campaign.",
+    "application_process": "Apply via the online BMO community-giving portal (bmo.com → BMO Gives); align the project to a focus area and include latest audited financials / annual report.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Programming must occur in Canada/US (ArtaQuest is Canadian — fine for a Canada-facing course); grant amount not published (varies); exact deadline/cycle not confirmed (a ~Sep 30 community-grant deadline is cited by third parties — verify on the BMO portal); corporate giving is competitive and priority-area-driven.",
+    "verification_notes": "Verified 2026-06-08 via BMO community-giving info: registered Canadian/US charities eligible (CRA qualified donee), programming in Canada/US, applications accepted ONLINE, focus areas explicitly include financial literacy / education / public-awareness & education campaigns. NOT in `seen` (RBC, Scotiabank, TD already catalogued — BMO fills the missing big-bank). Amount + exact deadline left unspecified (not officially published; not fabricated); amount_corrected set for a clean display. Added under the expanded objective (education/awareness angle).",
+    "sources": [
+      "https://www.bmo.com/en-ca/main/about-bmo/our-impact/communities/bmo-gives/",
+      "https://grantstation.com/grantmakers/bmo-financial-group-community-giving"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

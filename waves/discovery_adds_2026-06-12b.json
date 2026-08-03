@@ -1,0 +1,35 @@
+[
+  {
+    "program": "Global Seed Grants",
+    "funder": "Lisle International (continuation of The Lisle Fellowship)",
+    "official_url": "https://lisleinternational.org/global-seed-grants/",
+    "country": "United States (applicants/projects worldwide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "fixed_date",
+    "next_deadline": "2026-06-30",
+    "deadline_confidence": "high",
+    "amount_currency": "USD",
+    "amount_min": 500,
+    "amount_max": 5000,
+    "amount_notes": "USD $500–$5,000 per grant; Lisle awards between three and eight Global Seed Grants each year (across the Americas, Europe, Asia and Africa). Seed funding for a NEW intercultural project with growth potential — not general operating support and not for ongoing or already-well-funded programs. 2026 cycle is a two-step application: (1) Request to Apply (RTA) window 5–30 June 2026 — the binding entry gate, may close early if volume is high; (2) invited applicants submit a full proposal by 1 September 2026 (11:59pm US Eastern); recipients announced 30 November 2026; project implementation 1 Jan–31 Dec 2027.",
+    "who_can_apply": "Organisations anywhere in the world (Lisle prefers funding organisations over individuals; an individual applying should affiliate with an organisation for project implementation). US 501(c)(3) status is NOT required — local organisational certification is welcomed, so a Canadian registered charity is eligible to apply directly. The project must make intercultural communication and shared learning a CORE objective rather than a secondary outcome.",
+    "application_process": "Direct self-application via Lisle's online portal in two steps: submit a Request to Apply (RTA) during the 5–30 June 2026 window; if invited (notifications end of July 2026), submit a full proposal by 1 September 2026. Recipients announced 30 November 2026.",
+    "fit_score": 4,
+    "overall_confidence": "high",
+    "red_flags": "Small grant (USD $500–$5,000) and only 3–8 awarded per year. Funds a SPECIFIC NEW intercultural project with growth potential — not general operating support and not for ongoing/well-funded programs — so ArtaQuest would apply for a discrete new intercultural initiative (e.g. a cross-cultural dialogue or language-exchange course programme) rather than platform-wide funding. Two-step deadline: the RTA window (5–30 June 2026) is the real entry gate and may close early if applications spike; missing it means waiting for the 2027 cycle. Recurs annually (RTA ~June, full proposal ~1 Sep) — re-confirm next year's exact dates on the official page.",
+    "verification_notes": "Verified 2026-06-12 on the official Lisle International site (lisleinternational.org). Eligibility page: 'Projects worldwide are eligible; US nonprofit status (501c3) not required, but local organizational certification is welcomed' and Lisle 'prefers funding organizations over individuals' — so a Canadian registered charity can apply directly. Grants page: 'Grants of $500 to $5,000 are available' and 'Lisle awards between three and eight grants each year' across the Americas, Europe, Asia and Africa. Apply page confirms the 2026 timeline — Request to Apply open 5–30 June 2026, RTA notifications end of July 2026, full proposals due 1 September 2026, recipients announced 30 November 2026, implementation Jan–Dec 2027. Lisle International continues The Lisle Fellowship (founded 1936), a US-based intercultural-education nonprofit; grants are philanthropic (non-governmental). ArtaQuest angle: a free, 133-language, question-first global learning commons whose mission is intercultural understanding and mutual learning across cultures — a strong direct fit for a 'new intercultural project' (e.g. a cross-cultural dialogue / language-exchange course series with peer questions across languages). Cross-checked against secondary listings (Center for Intercultural Dialogue 2026-05-26, Global South Opportunities 2026-06-11, fundsforNGOs, Instrumentl) — all consistent.",
+    "sources": [
+      "https://lisleinternational.org/global-seed-grants/",
+      "https://lisleinternational.org/global-seed-grants/eligibility/",
+      "https://lisleinternational.org/global-seed-grants/apply/",
+      "https://centerforinterculturaldialogue.org/2026/05/26/lisle-international-global-seed-grant-program-2026/",
+      "https://www.globalsouthopportunities.com/2026/06/11/lisle/",
+      "https://www.instrumentl.com/grants/lisle-global-seed-grant"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

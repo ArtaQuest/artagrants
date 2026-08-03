@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Rogers Youth Grants",
+    "funder": "Rogers Communications (Rogers Foundation)",
+    "official_url": "https://about.rogers.com/our-impact/rogers-youth-grants/",
+    "country": "Canada (Rogers Communications; national — 4 regional pools)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "approx. 2026 spring intake (annual; 2025 intake closed — confirm 2026 window on the Rogers portal; estimated)",
+    "deadline_confidence": "estimated",
+    "amount_currency": "CAD",
+    "amount_min": "10000",
+    "amount_max": "25000",
+    "amount_notes": "Regional grants of CA$10,000-25,000 (four pools: Western Canada, Ontario, Quebec, Atlantic). Annual national program; 2025 intake closed, 2026 intake expected ~spring 2026 (confirm on the Rogers portal). Amount corroborated across GrantCompass / Opportunity Desk / fundsforNGOs for the 2025 cycle.",
+    "who_can_apply": "Canadian community organisations (registered Canadian charities / qualifying non-profits) delivering EDUCATION and employment programs to YOUTH ages 12-29, prioritising youth facing socioeconomic/other barriers (equity-deserving communities) and integrating education, mentorship and workforce development. DIGITAL LITERACY / technology-skills components are especially valued (Rogers' telecom focus). ArtaQuest's angle: a youth digital-literacy / online-learning programme for equity-deserving youth.",
+    "application_process": "Apply via the Rogers Youth Grants portal (about.rogers.com/our-impact/rogers-youth-grants) when the annual intake opens (~spring); sign up for Rogers updates to be notified. Alignment with a national delivery partner (BGC Canada, Big Brothers Big Sisters, NPower Canada, YMCA) strengthens applications.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Youth 12-29 EDUCATION/EMPLOYMENT focus with an equity-deserving priority and mentorship/workforce-development integration — ArtaQuest must frame a concrete youth digital-skills programme (not generic all-ages education); regional pools; alignment with Rogers' national delivery partners is favoured; exact 2026 intake window not yet confirmed (annual ~spring). Amount/deadline from corroborating third-party sources + official overview page (deadline estimated).",
+    "verification_notes": "Verified 2026-06-08 via about.rogers.com/our-impact/rogers-youth-grants (official: Canadian community orgs, youth 12-29 education+employment, national 4 regions) + GrantCompass/Opportunity Desk/fundsforNGOs (registered Canadian charity/nonprofit, CA$10-25k, annual, 2026 intake ~spring). NOT in `seen`. National non-operations-tied Canadian corporate giver with an EDUCATION pillar (fits the productive bank/telecom-foundation vein). Same round: Sun Life skipped (Canadian philanthropy is HEALTH-only — diabetes prevention + youth mental health).",
+    "sources": [
+      "https://about.rogers.com/our-impact/rogers-youth-grants/",
+      "https://grantcompass.ca/grants/rogers-youth-grants"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

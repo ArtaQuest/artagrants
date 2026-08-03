@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Premios Sociales Fundación MAPFRE / Social Outreach Awards (org categories: Best Entity for its Social Track Record; Best Project or Initiative for its Social Impact)",
+    "funder": "Fundación MAPFRE (non-profit foundation created by the MAPFRE insurance group; Madrid, Spain — 'la institución no lucrativa creada por Mapfre')",
+    "official_url": "https://www.fundacionmapfre.org/en/awards-aids/awards/awards-fundacion-mapfre/",
+    "country": "Spain (international scope — 'de ámbito internacional')",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no restriction stated — recognition prize paid gross ('40.000 € brutos'); the bases impose no condition on how the money is used, so treat as unrestricted prize money but confirm with funder before earmarking",
+    "deadline_type": "annual_fixed",
+    "next_deadline": "2027-05-25",
+    "deadline_confidence": "medium",
+    "estimated": true,
+    "amount_currency": "EUR",
+    "amount_min": 40000,
+    "amount_max": 40000,
+    "amount_notes": "€40,000 gross per category ('Cada categoría tiene una dotación económica de 40.000 € brutos, sujetos a la normativa fiscal vigente en España') plus an exclusive sculpture by Rafael Muyor. Two org-eligible categories within the annual €120,000 social-prizes pool (a 4th, biennial €40,000 agricultural-sector prize and a nomination-gated individual lifetime award make up the rest; 2026 total €160,000). One winner per category.",
+    "who_can_apply": "Institutions and organisations from any country — the awards are 'de ámbito internacional, periodicidad anual'. SELF-CANDIDATURE explicitly allowed for both org categories: 'Podrán presentar candidaturas a esta categoría tanto los propios candidatos como otras personas o instituciones que conozcan su labor.' Best Entity = a track record of 'actuaciones relevantes y efectivas en materia social, cultural, de seguridad vial y prevención de lesiones no intencionadas, o de salud y promoción de hábitos saludables' (judged on measured results/KPIs, social relevance, synergies); Best Project/Initiative = a completed high-impact project in the same fields (judged also on innovation and replicability — 'efecto multiplicador'). Candidatures accepted in Spanish, English, or Portuguese. ArtaQuest angle: a free, 133-language question-first learning platform improving 'las condiciones económicas, sociales y culturales de las personas y sectores menos favorecidos' fits the social/cultural remit — present with hard KPIs (learners, courses, languages, bursaries).",
+    "application_process": "Direct self-submission via web form on fundacionmapfre.org during the annual window — 2026 edition: 25 March 2026 (00:00 Spain, UTC+1) to 25 May 2026 (14:00 Spain, UTC+2). Documentation: max-8-slide .pptx summary (one slide of impact KPIs) + detailed memoria of the last two years' work (≤10MB) + ID and tax code (CIF) of the entity. Jury of 5–10 per category names one winner + one alternate; decisions final, may be declared void. Awards ceremony in Q4 — the entity's top representative must attend in person to acquire winner status; before payment, Spanish anti-money-laundering documentation is required (for foreign entities: incorporation deed + public-registry inscription, tax ID, statutes, notarised beneficial-ownership declaration, bank-account ownership certificate, power of representation).",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "2026 window CLOSED 25 May 2026 — next cycle est. ~25 May 2027 (annual pattern; 2027 dates unpublished, date estimated). Competitive recognition prize: one winner per category, jury may declare it void. Winner's top representative MUST attend the Madrid ceremony (Q4) in person or winner status passes to the alternate; pre-payment Spanish AML paperwork is heavy for foreign entities (notarised beneficial-ownership et al.); €40,000 is gross under Spanish tax law. Entity category bars entities awarded in the three previous editions. Education is not a named category label — apply under the social/cultural remit. The individual lifetime-achievement category is nomination-gated (proposers restricted to past laureates/juries/patrons/invitees) — not a path for ArtaQuest.",
+    "verification_notes": "Verified 2026-06-13 on the OFFICIAL 2026 bases PDF (fundacionmapfre.org/media/premios-ayudas/premios/premios-fundacion-mapfre/bases-convocatoria-premios-sociales-es.pdf, read in full): international + annual ('de ámbito internacional, periodicidad anual'); €40,000 gross per category; self-candidature explicit for Best Entity ('tanto los propios candidatos como otras personas o instituciones que conozcan su labor') and Best Project ('tanto los propios candidatos como otras personas o instituciones conocedoras del mismo'); direct web inscription for both org categories; languages ES/EN/PT; 2026 window 25 Mar–25 May 2026 (lifetime category until 15 Jun 2026); ceremony Q4, attendance mandatory; AML documentation incl. provisions specifically for 'entidades extranjeras' (confirms foreign winners contemplated); entity category 3-prior-editions bar. Corroborated by the official English awards page (deadline 'was May 25, 2026') and MAPFRE corporate press notes on the 2026 call (€160,000 total across four awards). NOTE: the EN page's summary phrase 'nominations' is loose — the legally binding Spanish bases explicitly permit self-candidature for the two org categories.",
+    "sources": [
+      "https://www.fundacionmapfre.org/media/premios-ayudas/premios/premios-fundacion-mapfre/bases-convocatoria-premios-sociales-es.pdf",
+      "https://www.fundacionmapfre.org/en/awards-aids/awards/awards-fundacion-mapfre/",
+      "https://www.mapfre.com.pe/notas-de-prensa/fundacion-mapfre-abre-nueva-convocatoria-de-sus-premios-sociales/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

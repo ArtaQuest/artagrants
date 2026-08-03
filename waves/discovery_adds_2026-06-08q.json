@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Manulife Community Investment Grants",
+    "funder": "Manulife",
+    "official_url": "https://www.manulife.ca/about-us/community-investment.html",
+    "country": "Canada (Manulife; priority to its operating communities)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "CAD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_notes": "Grant size NOT published as a fixed range (project / program-specific / general-operating support all possible). Applications accepted YEAR-ROUND via the Manulife Community Investment Grant Application form; review timelines vary with volume.",
+    "who_can_apply": "Registered Canadian charities whose mission is highly aligned with Manulife's focus areas: (1) FINANCIAL WELL-BEING — empowering Canadians to gain knowledge, skills and experience for long-term economic success (financial-literacy EDUCATION fits here); (2) healthy living / health & wellness. Priority to communities where Manulife operates in Canada (Toronto & Waterloo ON, Montreal QC, Halifax NS, Vancouver BC). ArtaQuest's angle: a financial-literacy / economic-skills education programme aligned to financial well-being.",
+    "application_process": "Submit the Manulife Community Investment Grant Application form (year-round) at manulife.ca/about-us/community-investment; demonstrate alignment to financial well-being or healthy living and (ideally) benefit to a Manulife operating community.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 1,
+    "overall_confidence": "high",
+    "red_flags": "PRIORITISES communities where Manulife operates (Toronto/Waterloo/Montreal/Halifax/Vancouver) — strongest fit if ArtaQuest is based in / serves one of these metros; requires mission alignment to FINANCIAL WELL-BEING or HEALTH (ArtaQuest must frame a financial-literacy/economic-skills course, not generic education); amount not published; competitive/strategic-alignment-driven.",
+    "verification_notes": "Verified 2026-06-08 via manulife.ca community-investment: registered Canadian charities, YEAR-ROUND open application form, focus on financial well-being (knowledge/skills for economic success) + healthy living, priority to Manulife operating communities (Toronto/Waterloo/Montreal/Halifax/Vancouver). NOT in `seen`. Added under expanded objective (financial-literacy education angle); fit 1 due to operating-community priority + mission-alignment. Broader geographic tie than the operations-tied skips (Enbridge 20km/CN rail) — major metros, satisfiable for a metro-based charity.",
+    "sources": [
+      "https://www.manulife.ca/about-us/community-investment.html",
+      "https://grantstation.com/grantmakers/manulife-community-investment-program"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

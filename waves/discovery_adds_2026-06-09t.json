@@ -1,0 +1,33 @@
+[
+  {
+    "program": "TD Friends of the Environment Foundation (FEF) Grant",
+    "funder": "TD Friends of the Environment Foundation (TD FEF)",
+    "official_url": "https://www.td.com/ca/en/about-td/ready-commitment/funding/fef-grant",
+    "country": "Canada (TD Friends of the Environment Foundation; Canada-wide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "fixed",
+    "next_deadline": "2026-07-15",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "CAD",
+    "amount_min": "2000",
+    "amount_max": "8000",
+    "amount_notes": "Needs-based, no set min/max — but the MAJORITY of TD FEF grants are CA$2,000-8,000. TWO intakes yearly: winter (deadline 15 January, notification April) and summer (deadline 15 JULY, notification October). Online application.",
+    "who_can_apply": "Registered Canadian charities (with a CRN), educational institutions (primary/secondary/post-secondary), municipalities, and Indigenous groups/communities — Canada-wide. Funds ENVIRONMENTAL EDUCATION and green-space programs; environmental-education projects must focus on LOCAL environmental issues and explain why public education matters (school projects need a hands-on component/workshop). ArtaQuest's angle: an environmental-education / climate-awareness course or workshop tied to local environmental issues.",
+    "application_process": "Apply online via td.com (Ready Commitment → FEF Grant) before the 15 Jan or 15 Jul intake; frame an environmental-education project on local issues with a public-education / hands-on component.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 1,
+    "overall_confidence": "high",
+    "red_flags": "ENVIRONMENTAL-education-specific — project must centre LOCAL environmental issues + public education (a hands-on/workshop component for school projects); small grants (typically CA$2,000-8,000); DISTINCT foundation from TD's 'Ready Commitment' general giving (already in catalogue) — apply to the right programme.",
+    "verification_notes": "Verified 2026-06-09 via td.com FEF + corroborating Canadian grant directories: registered Canadian charities + educational institutions/municipalities/Indigenous eligible, Canada-wide, funds environmental EDUCATION + green space, most grants CA$2-8k, two intakes (15 Jan / 15 Jul). NOT in `seen` — distinct from 'TD Bank Group / TD Ready Commitment' (separate registered foundation, own application/focus). Added under expanded objective (environmental-education angle).",
+    "sources": [
+      "https://www.td.com/ca/en/about-td/ready-commitment/funding/fef-grant",
+      "https://hellodarwin.com/business-aid/programs/td-friends-of-the-environment-foundation-grant"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

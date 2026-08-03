@@ -1,0 +1,34 @@
+[
+  {
+    "program": "King Hamad Bin Isa Al-Khalifa Prize for the Use of ICT in Education",
+    "funder": "UNESCO",
+    "official_url": "https://www.unesco.org/en/prizes/ict-education",
+    "country": "France (UNESCO HQ; global)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_fixed",
+    "next_deadline": "2027-05-29",
+    "deadline_confidence": "estimated",
+    "amount_currency": "USD",
+    "amount_min": "25000",
+    "amount_max": "25000",
+    "amount_notes": "US$25,000 to each of two winning projects annually, plus a medal/diploma at a UNESCO Paris ceremony. The 2026 round closed 29 May 2026; the call opens each March, so the next deadline is ~late May 2027 (estimated). 2026 theme: 'Reimagining creativity and critical thinking with artificial intelligence'.",
+    "who_can_apply": "Individuals, institutions, NGOs or other entities running an established, ongoing ICT-in-education project operational for at least one year. ArtaQuest's free AI-assisted, multilingual open-learning platform (i18n mesh, question-first pedagogy) is a strong thematic fit, especially under AI-in-education themes.",
+    "application_process": "Submission must be NOMINATED by a UNESCO Member State National Commission or an NGO in official partnership with UNESCO — self-nominations are NOT accepted. Online submission via the UNESCO prize portal; contact ictprize@unesco.org.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 4,
+    "overall_confidence": "high",
+    "red_flags": "Recognition prize (US$25k), not project funding. Requires nomination by the Canadian National Commission for UNESCO or a UNESCO-partner NGO; self-nomination not accepted. Annual theme varies — fit depends on that year's theme.",
+    "verification_notes": "Verified 2026-06-05 via unesco.org/en/prizes/ict-education + 2026 guidelines PDF + call-for-nominations: US$25,000 x2 annually, intl NGO/institution-eligible, call launches March, deadline 29 May 2026 (closed) → next ~May 2027 (estimated). Nomination-by-National-Commission/partner-NGO requirement confirmed.",
+    "sources": [
+      "https://www.unesco.org/en/prizes/ict-education",
+      "https://www.unesco.org/sites/default/files/medias/fichiers/2026/04/ICT-in-education-prize-guidelines-en_0.pdf",
+      "https://www.unesco.org/en/articles/unesco-ict-education-prize-call-nominations-open-projects-supporting-learners-expand-creativity"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

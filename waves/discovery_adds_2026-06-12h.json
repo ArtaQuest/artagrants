@@ -1,0 +1,33 @@
+[
+  {
+    "program": "International Grants Program",
+    "funder": "Taiwan Foundation for Democracy (TFD) — 臺灣民主基金會, Taipei",
+    "official_url": "https://www.tfd.org.tw/en/grants",
+    "country": "Taiwan",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": true,
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_fixed",
+    "next_deadline": "2026-08-15",
+    "deadline_confidence": "medium",
+    "estimated": true,
+    "amount_currency": "USD",
+    "amount_min": 3000,
+    "amount_max": 100000,
+    "amount_notes": "Official funding rules: 'the Foundation is not permitted to award grants exceeding US$100,000. The majority of grants awarded by the Foundation fall within a range between US$3,000 and US$20,000, and the average grant size is approximately US$5,000.' TFD normally does NOT provide full funding — co-funding from other sources should be shown on the application. Direct project costs only: no capital expenditures, no salaries/honorariums/per-diems, no overhead. Projects must complete within a single calendar year (TFD's fiscal year); no multi-year commitments.",
+    "who_can_apply": "Non-profit organisations based OUTSIDE Taiwan: 'International non-governmental organizations, academic institutions, think tanks, and other related organizations are eligible to apply.' No country restriction — a Canadian registered charity is an eligible applicant. Open application (not invitation or nomination). Strategic priorities: projects leveraging Taiwan's experience in democracy and human-rights development; projects addressing challenges to democracy and human rights raised by China; projects strengthening democracy and human rights in East Asia (Northeast + Southeast Asia). Funded categories explicitly include 'Educational programs: Enhancing knowledge of democratic and human rights systems, such as through capacity-building and training programs', plus advocacy, research, conferences, and publications 'through print or visual media, for example, through books, articles, and films'. ArtaQuest angle: produce open course series + awareness campaign on democracy and human rights (e.g. Taiwan's democratisation, civic/critical-thinking education for East Asia) — question-first pedagogy is itself democratic capacity-building.",
+    "application_process": "Three funding rounds per project year (application may be submitted in an earlier round but not a later one). Schedule for 2026 projects (official table): Round 1 deadline 15 Aug 2025 (notify Nov 2025, projects may start 1 Jan); Round 2 deadline 15 Dec 2025 (notify Mar 2026, start 1 Apr); Round 3 deadline 15 Apr 2026 (notify Jul 2026, start 1 Aug). The same Aug 15 / Dec 15 / Apr 15 cadence recurs annually — next expected deadline 15 Aug 2026 = Round 1 for 2027 projects (2027 table not yet posted; date estimated from the published recurring schedule). Submit at least 4 months before project start. Application Form must arrive in HARD COPY by post with the original signature of the head of the organisation; all other documents (project plan, separate budget, proof of registration, latest annual report or financial statement) by email to grants@tfd.org.tw in PDF, total ≤10 MB. Late or incomplete applications are not reviewed (postmark not sufficient). Independent expert review; contract signed on approval; final narrative + financial report (original receipts) within 30 days of completion.",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Average grant is small (~US$5,000); co-funding expected (no full funding); direct project costs only — NO salaries, honorariums, equipment, or overhead; strategic priorities centre on Taiwan's experience, China-related challenges, and East Asia, so a generic global ed-platform pitch is weak — the proposal must be a concrete democracy/human-rights education project aligned to those priorities; hard-copy application form must physically reach Taipei by the deadline (allow weeks for post); single-calendar-year projects only.",
+    "verification_notes": "Verified 2026-06-12 directly from the official site's content API (www.tfd.org.tw — the public site is a JS SPA; sections 'Introduction', 'When to Apply', 'How To Apply', 'Funding Rules', 'After Project Completion' under International Grants). Eligibility quote: 'The TFD's international grants program is designed to assist non-profit organizations based outside of Taiwan to carry out projects to promote democracy and human rights.' Educational programs are an explicitly funded category. Amounts and the US$100k statutory cap quoted verbatim from Funding Rules. 2026-project schedule table quoted verbatim; the page still says 'Applications are now open for projects to be implemented in 2026' with all three 2026-project rounds now closed (Apr 15 2026 last) — next_deadline 2026-08-15 is the estimated Round-1 deadline for 2027 projects per the unchanged annual cadence; re-verify when TFD posts the 2027 table. Regranting/bursaries: not permitted in practice — funding is restricted to direct project costs ('not for institutional support of grantees'; no payments to personnel), so allows_bursaries_regranting=no. In scope per the 2026-06-08 objective expansion (democracy/civic education funds qualify when org-eligible + Canada-eligible + education/awareness + open + real cash).",
+    "sources": [
+      "https://www.tfd.org.tw/en/grants",
+      "https://www.tfd.org.tw/api/v1/grant/item/application?lang=en&preview=0",
+      "https://www2.fundsforngos.org/latest-funds-for-ngos/taiwan-foundation-for-democracy-international-grants-program/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

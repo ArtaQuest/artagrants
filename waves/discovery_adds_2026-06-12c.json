@@ -1,0 +1,31 @@
+[
+  {
+    "program": "Project Grants (Education / Health & Wellness / Environment / Civic Engagement and Democratic Institutions)",
+    "funder": "Max Bell Foundation",
+    "official_url": "https://www.maxbell.org/apply-for-funding/",
+    "country": "Canada",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "Rolling — no set deadlines: 'The Foundation accepts Letters of Intent on an ongoing basis.' LOIs are reviewed regularly throughout the year; proposals reaching the Board have typically begun with an LOI received at least 4 months before a board meeting, so apply ~4-6 months ahead of when funds are needed. Development Grant requests receive a response within ~4 weeks.",
+    "deadline_confidence": "high",
+    "amount_currency": "CAD",
+    "amount_min": 10000,
+    "amount_max": 200000,
+    "amount_notes": "Project Grants typically CAD $10,000–$200,000 over 1–3 years. A smaller Development Grants stream (CAD $3,000–$6,000 per month) helps develop a project idea ahead of a full proposal. The Foundation generally funds 30–60% of a project's cost, so co-funding from other sources is expected.",
+    "who_can_apply": "Only Canadian registered charities or qualified donees may apply (non-profits without charitable status must partner with a registered charity). Projects must take place in Canada and be undertaken by Canadian organizations — ArtaQuest Foundation, as a Canadian registered charity, is directly eligible.",
+    "application_process": "Direct self-application via the Foundation's online application portal (no mail/email submissions). Two-stage for Project Grants: submit a Letter of Intent at any time (rolling, ongoing review); if invited, submit a full proposal for a board decision. Development Grants are single-stage with a response in ~4 weeks.",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Every funded proposal must be DESIGNED TO INFORM PUBLIC POLICY — Max Bell funds 'generating good ideas and moving them into public policy', not service delivery, so ArtaQuest would frame a policy-shaping project (e.g. evidence + public engagement on free, open digital learning access in Canadian education policy) rather than platform operations. No general operating support, no capital projects, no endowments/scholarships/fellowships, no grants to individuals. Co-funding expected (Foundation generally covers 30–60% of project cost). Projects must take place in Canada.",
+    "verification_notes": "Verified 2026-06-12 on the official Max Bell Foundation funding guide (maxbell.org/apply-for-funding): 'Only Canadian registered charities or qualified donees may apply'; four priority areas including Education; 'Max Bell Foundation only funds projects that take place in Canada that are undertaken by Canadian organizations'; 'The Foundation accepts Letters of Intent on an ongoing basis' (no set deadlines); Project Grants $10,000–$200,000 over 1–3 years; proposals supported by the Foundation 'are designed to inform public policy'.",
+    "sources": [
+      "https://www.maxbell.org/apply-for-funding/",
+      "https://www.maxbell.org/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

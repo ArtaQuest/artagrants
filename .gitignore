@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# The operator machine keeps a running copy of this repo at ~/.artaquest-dev/grants. These are
+# artefacts of RUNNING the cycle there, not of the research, and they must never reach a clone:
+# the log records production infrastructure, and the watchdog is machine-specific automation.
+LOG.md
+watchdog.sh
+watchdog.log
+com.artaquest.grants-watchdog.plist
+SESSION_LOOP.md
+store.json.bak-*

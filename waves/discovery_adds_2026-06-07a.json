@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Tech for Good Impact Awards",
+    "funder": "Zendesk Foundation",
+    "official_url": "https://techforgood.zendesk.com/hc/en-us",
+    "country": "United States (Zendesk Foundation; funds nonprofits globally)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "fixed_date",
+    "next_deadline": "2026-07-15",
+    "deadline_confidence": "high",
+    "amount_currency": "USD",
+    "amount_min": "5000",
+    "amount_max": "50000",
+    "amount_notes": "US$5,000-50,000 cash PLUS in-kind access to Zendesk's AI-powered customer-service (Resolution) platform. Annual; 2026 applications due 15 Jul 2026 (23:59 ET), decisions after 30 Aug 2026.",
+    "who_can_apply": "Registered nonprofits operating ANYWHERE in the world (Canada eligible; ~18 sanctioned countries excluded) that are NOT current Zendesk customers and have not had a prior Zendesk grant. Must map to one of three impact areas: Foster community, Promote resilience in crisis, or CREATE CAREER PATHWAYS INTO TECH (close the economic-opportunity gap). ArtaQuest fits via its free skills/learning-to-opportunity education and its learning community.",
+    "application_process": "Open online application (English) via the Zendesk Tech for Good Donation Application form; include proof of nonprofit status + how Zendesk's platform + the grant will scale impact. Notified after 30 Aug 2026.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Not education-specific — ArtaQuest must frame against an impact area (best: 'create career pathways into tech' / economic opportunity, or 'foster community'). Cash is modest ($5-50k); must NOT be a current Zendesk customer; no prior Zendesk grant.",
+    "verification_notes": "Verified 2026-06-07 via techforgood.zendesk.com + Opportunity Desk/fundsforNGOs: $5-50k cash + in-kind AI platform; nonprofits worldwide (Canada eligible, sanctioned-country exclusions); 3 impact areas; applications due 15 Jul 2026, decisions after 30 Aug.",
+    "sources": [
+      "https://techforgood.zendesk.com/hc/en-us/articles/24123851274765-Now-Accepting-Applications-for-2026-Tech-for-Good-Impact-Awards",
+      "https://opportunitydesk.org/2026/06/01/tech-for-good-impact-awards-2026/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

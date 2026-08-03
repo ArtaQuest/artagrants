@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Catapult Open Call",
+    "funder": "Catapult Canada (Rideau Hall Foundation)",
+    "official_url": "https://catapultcanada.ca/grants/",
+    "country": "Canada (Catapult Canada / Rideau Hall Foundation; national)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "approx. late 2026 (next Open Call; currently closed; estimated)",
+    "deadline_confidence": "estimated",
+    "amount_currency": "CAD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_corrected": "Varies — not published",
+    "amount_notes": "Grant size NOT published on the grants page. Catapult channels new resources to community programs via periodic OPEN CALLS — the current call is CLOSED; the next Open Call is expected toward the END OF 2026 (estimated).",
+    "who_can_apply": "Youth-serving organisations in Canada (philanthropic, non-government — Catapult is established by the Rideau Hall Foundation, an independent registered charity). Funds initiatives that help Canadian YOUTH meet their LEARNING goals, especially learners UNDERSERVED by the education system (newcomers, refugees, NEET youth, Indigenous and Black youth, LGBTQ2S+ youth, disabled youth, rural/northern). ArtaQuest's angle: a youth-learning programme on its platform targeting barrier-facing / underserved learners.",
+    "application_process": "Apply during a Catapult Open Call at catapultcanada.ca/grants (next expected ~late 2026); frame a youth-learning initiative for learners underserved by the education system, with design/build/scale/evaluate components.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "YOUTH-focused and centred on learners UNDERSERVED by the education system — ArtaQuest must target barrier-facing youth (newcomers/refugees/NEET/Indigenous/Black/LGBTQ2S+/disabled/rural), not generic all-ages learning; the Open Call is CURRENTLY CLOSED (next ~late 2026, estimated); grant amount not published.",
+    "verification_notes": "Verified 2026-06-09 via catapultcanada.ca/grants: national Canada, philanthropic (Rideau Hall Foundation registered charity, non-government), funds youth-serving orgs for learning goals of underserved learners; periodic Open Calls, current one CLOSED, next ~end 2026. NOT in `seen`. Amount/exact deadline not published (not fabricated); amount_corrected set for clean display. Added as a recurring Canadian education-equity funder (apply at next Open Call).",
+    "sources": [
+      "https://catapultcanada.ca/grants/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

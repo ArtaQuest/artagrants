@@ -1,0 +1,34 @@
+[
+  {
+    "program": "Language Legacies grant",
+    "funder": "The Endangered Language Fund (ELF) — US 501(c)(3) nonprofit, New Haven, Connecticut, founded 1996",
+    "official_url": "https://www.endangeredlanguagefund.org/language-legacies.html",
+    "country": "United States (grants made worldwide — applicants from any country eligible)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "2026-04-03",
+    "deadline_confidence": "medium",
+    "estimated": true,
+    "amount_currency": "USD",
+    "amount_min": null,
+    "amount_max": 4000,
+    "amount_notes": "ELF expects each Language Legacies grant to be under US$4,000, averaging about US$2,000, for a one-year period (extensions may be requested). Eligible expenses include consultant fees, equipment, and travel; for grants made to institutions, NO administrative (overhead / indirect) costs are covered. ~US$2,000 ≈ CAD 2,700; US$4,000 ≈ CAD 5,500.",
+    "who_can_apply": "Language activists and researchers from ANY country — there is no geographic restriction, so a Canadian organisation or individual is eligible. Awards can also be made to institutions/organisations (no overhead covered). The Fund supports DOCUMENTATION and REVITALIZATION of languages genuinely in danger of disappearing within a generation or two (some languages are covered by ELF's other programs and are not eligible here — check ELF's eligible/ineligible language listings). Priority goes to work that serves BOTH the native speaker community AND the field of linguistics. ArtaQuest angle: partner with an endangered-language speaker community to build a free, openly-licensed course that teaches and documents the language using the question-first method + peer discussion, extending the platform's 133-language translation mesh to that language — producing community-facing revitalization materials plus openly-archived documentation.",
+    "application_process": "Single annual round. Submit the proposal through ELF's online Grants Management System by the deadline (the 2026 round closed Friday 3 April 2026; recent deadlines have fallen mid-March to early April). A brief proposal describes the language, the community, the planned activities, the budget and the outcomes. Decisions are announced in May; grants run for one year, with extensions available on request.",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Small, project-specific grant (under US$4,000, ~US$2,000 average) — it funds a discrete endangered-language documentation/revitalization project, NOT platform operations or core costs, and covers no overhead/indirect for institutions. The 2026 deadline (3 April 2026) has already PASSED; the entry rolls forward to the next annual cycle (~early April 2027) and that 2027 date is an ESTIMATE until ELF posts it in late winter — confirm on the official page before relying on it. The language targeted must be genuinely endangered (disappearing within a generation or two) and not on ELF's separately-funded/ineligible list; proposals are most competitive when they serve both the speaker community and linguistics, so a community-partnership framing is expected. ELF's own website refused a direct fetch (ECONNREFUSED, http-only host); facts were confirmed from ELF's official 2026 RFP + Language Legacies page and an independent corroborating source.",
+    "verification_notes": "Verified 2026-06-13. ELF's official 2026 Request for Proposals (endangeredlanguagefund.org/uploads/.../ll_2026_instructions.pdf) and the official Language Legacies page state: open to 'community members and researchers from any country'; 'Awards can be made to institutions, but no administrative (overhead, indirect) costs are covered'; grants expected to be 'less than $4,000' averaging '$2,000'; one-year term; 2026 deadline Friday 3 April 2026 with decisions in May; supports documentation and revitalization worldwide. Independently corroborated on UCLA's linguistics funding page (aflang.humanities.ucla.edu/funding/endangered-language-fund-grants): same eligibility ('any country', institutions eligible, no overhead), same amounts (<$4,000, ~$2,000 average), annual deadline (~mid-March/early-April, decisions May), eligible expenses = consultant fees, equipment, travel. ELF's site refused a direct WebFetch (http-only), so the official facts were taken from the search engine's read of the official RFP/page plus the UCLA corroboration. The Endangered Language Fund (New Haven CT, 501(c)(3), founded 1996) is a genuine grantmaker; not present in the ArtaQuest store or EXCLUDED.md. Annual recurring — next cycle ~April 2027.",
+    "sources": [
+      "https://www.endangeredlanguagefund.org/language-legacies.html",
+      "http://www.endangeredlanguagefund.org/uploads/7/2/8/7/72876547/ll_2026_instructions.pdf",
+      "https://aflang.humanities.ucla.edu/funding/endangered-language-fund-grants",
+      "https://en.wikipedia.org/wiki/Endangered_Language_Fund"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

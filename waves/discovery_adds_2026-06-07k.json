@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Solve Global Challenges",
+    "funder": "MIT Solve",
+    "official_url": "https://solve.mit.edu/challenges",
+    "country": "United States (MIT Solve; open to organisations worldwide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "approx. 2026-09 (earlier-stage round) / mid-2027 (next full cycle; estimated)",
+    "deadline_confidence": "estimated",
+    "amount_currency": "USD",
+    "amount_min": "100000",
+    "amount_max": "150000",
+    "amount_notes": "Each of ~10 winners receives at least US$100,000 in UNRESTRICTED prize funding (use however needed); specialised prizes (AI for Humanity, E Ink Innovation, etc.) up to US$150,000. Plus mentorship, pro-bono legal, tech access. The 2026 10th-Anniversary main round closed 5 Jun 2026; an EARLIER-STAGE round is slated for ~September 2026, and Solve runs Global Challenges annually (next full cycle ~mid-2027).",
+    "who_can_apply": "Anyone worldwide aged 13+ — individuals, teams OR organisations (Canada eligible; NO US-501c3 or country requirement). Solutions should be growing/operating at scale (an earlier-stage round considers earlier solutions). Areas of impact include 'Learning for all — delivering measurable learning gains', economic opportunity, health, climate, Indigenous sovereignty. ArtaQuest fits the Learning-for-all area with its question-first platform.",
+    "application_process": "Apply free online at solve.mit.edu during an open Challenge window; submit the solution against a Challenge's area of impact. Winners (Solver teams) are announced at the Solve Challenge Finals in New York during the UN General Assembly (September).",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "The 2026 10th-Anniversary MAIN round deadline (5 Jun 2026) has just CLOSED; the ~September 2026 earlier-stage round date is not yet published (estimated). Highly competitive global challenge; education is one of several impact areas; winners must typically show scale/real results. Date estimated.",
+    "verification_notes": "Verified 2026-06-07 via solve.mit.edu/challenges/10-for-10-challenge: =$100k UNRESTRICTED per winner (up to $150k specialised), open to orgs worldwide incl. Canada with NO 501c3 requirement, education ('Learning for all') is an impact area. Main round opened 21 May, closed 5 Jun 2026 (just passed); earlier-stage round ~Sept 2026; Solve Challenges recur annually. Same round: Jacobs Foundation skipped (LEVANTE = longitudinal child-learning RESEARCH for PhD researchers at academic institutions; CIFAR fellowship = individual fellowship — both research/fellowship, out of scope).",
+    "sources": [
+      "https://solve.mit.edu/challenges/10-for-10-challenge",
+      "https://solve.mit.edu/how-to-apply"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

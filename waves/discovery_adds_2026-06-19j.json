@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Intercultural Achievement Award (IAA) — the annual award of Austria's Federal Ministry for European and International Affairs (BMEIA), which 'honours successful and innovative civil society projects in the field of intercultural and interreligious dialogue, both in Austria and on a global scale.' Each award category carries a EUR 6,000 prize, decided by an independent expert jury in Vienna. The category line-up is refreshed each year around a rotating set of themes (the 2026 round ran Sustainability, Recent Events, Technology, Innovation, Media and Religious Freedom), so the live categories should be read from the call when it reopens. The award is open worldwide to projects led and implemented by non-profit organisations (charitable NGOs, associations, foundations, social-education institutions, religious organisations) and private-sector organisations; government bodies, scientific/research institutions and intergovernmental ('international') institutions are not eligible to apply. ArtaQuest fit: ArtaQuest is exactly this kind of civil-society intercultural-dialogue project — a free, question-first learning platform whose 133-language translation mesh, globally open discussion boards and neutral courses on the world's faiths, cultures and ways of finding meaning bring learners from different cultures and religions into respectful exchange. A strong entry would document that cross-cultural, cross-faith dialogue under the Innovation, Technology, Media or that year's thematic category.",
+    "funder": "Federal Ministry for European and International Affairs of the Republic of Austria (Bundesministerium für europäische und internationale Angelegenheiten, BMEIA) — the foreign ministry of Austria, headquartered at Minoritenplatz 8, 1010 Vienna. Through its International Cultural Policy section the Ministry has, since 2014, organised the annual Intercultural Achievement Award (IAA) to recognise civil-society projects that strengthen intercultural and interreligious dialogue in Austria and around the world.",
+    "official_url": "https://www.bmeia.gv.at/en/european-foreign-policy/international-cultural-policy/intercultural-achievement-award/",
+    "country": "Austria (the award is global in scope — applicants and projects worldwide are eligible)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "annual_recurring",
+    "next_deadline": "~2027-03-31 estimated (the 2026 round closed 31 March 2026; the IAA is annual, with the call typically opening around January and closing in Q1, so the next deadline is expected near the same date in 2027 and must be confirmed when BMEIA publishes the 2027 call)",
+    "deadline_confidence": "low",
+    "estimated": true,
+    "amount_currency": "EUR",
+    "amount_min": null,
+    "amount_max": 6000,
+    "amount_notes": "EUR 6,000 per winning category (the 2026 round offered six categories). The prize is recognition cash to the winning organisation, not a project or operating grant, and is not intended for regranting.",
+    "who_can_apply": "Non-profit organisations worldwide — charitable NGOs, associations, foundations, social-education institutions and religious organisations — and private-sector organisations, for civil-society projects in intercultural and interreligious dialogue carried out in Austria or anywhere in the world (no country-of-registration restriction). Government bodies, scientific/research institutions and intergovernmental institutions are excluded; the Sustainability category additionally requires the applicant to have been active for at least two years. ArtaQuest Foundation, a non-profit global learning platform, is an eligible civil-society applicant.",
+    "application_process": "Download the BMEIA application form (Word document) from the official call-for-applications page and submit it by email to iaa@bmeia.gv.at during the annual call (opens around January, deadline in Q1). An independent jury in Vienna selects the winners — for the 2026 round, by 30 April 2026.",
+    "fit_score": 4,
+    "overall_confidence": "high",
+    "red_flags": "Prize is modest (EUR 6,000 per category) and is recognition cash, not a project grant, and not for regranting or bursaries. The 2026 round has already closed (deadline 31 March 2026); the next (2027) deadline is an estimate pending BMEIA's official 2027 call. The category line-up — including a rotating thematic category — changes year to year, so confirm the live categories and the exact deadline when the call reopens.",
+    "verification_notes": "Verified 2026-06-19 against the official BMEIA pages. The Intercultural Achievement Award overview page states it 'honours successful and innovative civil society projects in the field of intercultural and interreligious dialogue, both in Austria and on a global scale.' The Call for Applications page states eligibility is 'projects led and implemented by non-profit organizations (including charitable NGOs, associations, foundations, social education institutions, religious organizations) and/or private-sector organizations', that 'government, scientific/research, and international institutions are excluded', a prize of EUR 6,000 per category, a 31 March 2026 submission deadline for the 2026 round, and submission by email to iaa@bmeia.gv.at. The award has run annually since 2014. No country-of-registration restriction was found, and the explicit 'global scale' scope confirms worldwide applicants are eligible. The next (2027) deadline is estimated from the annual pattern and is not yet published.",
+    "category": "Intercultural & interreligious dialogue (civil-society award)",
+    "sources": [
+      "https://www.bmeia.gv.at/en/european-foreign-policy/international-cultural-policy/intercultural-achievement-award/",
+      "https://www.bmeia.gv.at/en/european-foreign-policy/international-cultural-policy/iaa/call-for-applications"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "program": "Garmin outdoor-recreation sponsorship & brand-partnership channel — recorded here as an INDUSTRY-SPONSOR prospect for ArtaQuest's outdoor-pursuits topic ('Outdoor pursuits' — a light, neutral self-identification of the outdoor activities and adventures a member loves, from hiking and climbing to cycling, water sports, fishing and stargazing). Garmin runs an official Corporate Sponsorships / 'Request for Sponsorship' programme through which an organisation can ask the company to support an initiative aligned with its core markets, of which Outdoor Recreation is one; ArtaQuest would approach it to sponsor the outdoor-pursuits competition, carrying a 'Sponsored by Garmin' attribution on the topic and helping fund its courses' prize pools.",
+    "funder": "Garmin Ltd. — the multinational technology company that designs, develops and manufactures GPS-enabled navigation, wearable, fitness, outdoor, aviation and marine products. Garmin Ltd. is incorporated in Switzerland with its registered office in Schaffhausen, and its largest operating subsidiary, Garmin International Inc., is headquartered in Olathe, Kansas, USA; the group was co-founded in 1989 by Gary Burrell and Dr. Min H. Kao (the name 'Garmin' combines their first names, Gar-y and Min), is listed on the New York Stock Exchange under the ticker GRMN, is led by president and chief executive Clifton Pemble, and employs roughly 23,000 people. Its Outdoor segment — the fenix and Instinct adventure watches, GPSMAP handhelds, inReach satellite communicators and Descent dive computers — is built precisely for outdoor pursuits such as hiking, climbing, skiing, fishing and back-country navigation, and its fitness ecosystem runs on the Garmin Connect platform.",
+    "official_url": "https://www.garmin.com/en-US/forms/sponsorship/",
+    "country": "Switzerland / USA / global. Garmin Ltd. is incorporated in Switzerland (registered office Schaffhausen) with operational headquarters in Olathe, Kansas, USA, is listed on the NYSE under the ticker GRMN, and sells its products worldwide.",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": null,
+    "deadline_confidence": "low",
+    "estimated": false,
+    "amount_currency": "USD",
+    "amount_min": null,
+    "amount_max": null,
+    "amount_notes": "NEGOTIATED; no figure invented. Garmin is a commercial technology manufacturer, not a grant-maker for external learning competitions, and publishes no set amount, currency or form for a sponsorship through its Request-for-Sponsorship programme; its support is typically in-kind / product / event-based rather than an unrestricted cash grant, so amount_min and amount_max are null because no figure is committed.",
+    "who_can_apply": "ArtaQuest Foundation itself is the RECIPIENT of the sponsorship, on behalf of its outdoor-pursuits competition. TOPIC IT MAPS TO (industry-sponsor map): the live ArtaQuest topic 'outdoor-pursuits' — 'Outdoor pursuits' (category 'landscapes'; house 'anthropology'; a multi-select, neutral self-identification whose options include hiking & trekking, camping, climbing & mountaineering, water sports, cycling, snow sports, fishing, birdwatching & wildlife and stargazing). The mapping is 1:1: Garmin's Outdoor product line (fenix/Instinct watches, GPSMAP handhelds, inReach communicators, Descent dive and marine devices) is made for exactly these activities, and 'Outdoor Recreation' is one of Garmin's own stated sponsorship focus areas — so a 'Sponsored by Garmin' attribution on the outdoor-pursuits topic, helping fund its courses' prize pools, is a clean, honest fit. The topic is currently unsponsored, distinct from the already-sponsored fitness-identity (Strava) and chronotype/sleep (Oura) topics.",
+    "application_process": "Not a grant application — an industry-sponsorship / brand-partnership approach. ArtaQuest Foundation would contact Garmin through its verified official channel: the Corporate Sponsorships / 'Request for Sponsorship' page at https://www.garmin.com/en-US/forms/sponsorship/ (linked from garmin.com's own site footer under 'FOR BUSINESS -> Corporate Sponsorships'), submitting a description of the outdoor-pursuits competition, the support requested and how it aligns with Garmin's Outdoor Recreation market. Any support is at Garmin's discretion and is typically in-kind / product / promotional rather than an unrestricted cash grant.",
+    "fit_score": 5,
+    "overall_confidence": "high",
+    "red_flags": "NEGOTIATED / commercial, not a grant-maker for third-party competitions — Garmin publishes no fixed amount, currency or form for sponsoring an external learning competition, so no cash is committed (amount_min and amount_max null) and its Request-for-Sponsorship programme leans to in-kind / product / event support. Recorded as a verified PROSPECT with a real official contact path, not a confirmed award.",
+    "verification_notes": "Verified 22 June 2026 against primary sources. (1) SPONSORSHIP CHANNEL: Garmin's own website footer (garmin.com, 'FOR BUSINESS' column) links 'Corporate Sponsorships' to https://www.garmin.com/en-US/forms/sponsorship/, and Garmin's official listing titles this page 'Garmin | Request for Sponsorship' — confirming a real, official, organisation-facing sponsorship-request channel (the form itself is JavaScript-rendered, so it was confirmed via the site footer link rather than by reading form fields). Outdoor Recreation is among Garmin's publicly described sponsorship focus areas. No unofficial 'outlook.com' address or third-party-aggregator detail was used. (2) CORPORATE FACTS: the Garmin Ltd. (GRMN) company profile confirmed incorporation in Switzerland (registered office Schaffhausen), the NYSE ticker GRMN, chief executive Clifton Pemble, roughly 23,000 employees, the Fitness/Outdoor/Aviation/Marine/Auto business segments and the Garmin Connect platform; the 1989 founding by Gary Burrell and Dr. Min H. Kao and the operational headquarters in Olathe, Kansas are long-documented public facts. (3) TOPIC: 'outdoor-pursuits' confirmed live and UNSPONSORED on artaquest.org via GET /topics, and verified against the store's existing industry-sponsor entries so as not to collide with fitness-identity (Strava) or chronotype (Oura).",
+    "category": "industry-sponsor",
+    "sources": [
+      "https://www.garmin.com/en-US/forms/sponsorship/",
+      "https://www.garmin.com/en-US/company/about/",
+      "https://stockanalysis.com/stocks/grmn/company/",
+      "https://www.garmin.com/en-US/ambassadors-and-affiliates/",
+      "https://artaquest.org/wp-json/aq/v1/topics"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

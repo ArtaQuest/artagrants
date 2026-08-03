@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Grants — Online Funding Inquiry",
+    "funder": "John Templeton Foundation (JTF)",
+    "official_url": "https://www.templeton.org/grants/apply-for-grant",
+    "country": "United States (John Templeton Foundation; funds charitable entities worldwide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_notes": "Grant size is NOT published as a fixed range (the Online Funding Inquiry asks the applicant to state a request amount); JTF is a very large funder (US$2.28B total giving to end-2023, US$4B endowment) and typically funds substantial, often multi-year projects. Process: ongoing Online Funding Inquiry (OFI), then Full Proposal BY INVITATION only; OFI reviews happen at set times per JTF's Grant Calendar.",
+    "who_can_apply": "Charitable entities (organisations) operating inside or outside the US — worldwide, Canada eligible. Individuals and for-profit companies are excluded (and told not to apply). The project must map to a JTF funding priority: Character Virtue Development (incl. intellectual humility, curiosity, open-mindedness), Public Engagement, Religion/Science & Society, Individual Freedom, or the sciences. ArtaQuest should frame a project around its question-first / truth-seeking pedagogy as cultivating intellectual humility and open inquiry (NOT as general education, which JTF does not broadly fund).",
+    "application_process": "Submit a brief Online Funding Inquiry (OFI) via the Templeton Portal (project title, request amount, dates, importance, activities, people/orgs). If invited, submit a Full Proposal. Check JTF's Grant Calendar for the OFI review window before submitting.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Thematic fit is conditional — JTF funds 'big questions' (character virtue, intellectual humility, science-religion, public engagement), NOT general education; ArtaQuest must frame a project to a specific priority. Two-stage + Full Proposal is invitation-only; highly competitive (3,037 applications in 2024). OFI reviewed only at set calendar times. Grant amount not published — do not assume a figure.",
+    "verification_notes": "Verified 2026-06-07 via templeton.org/grants/apply-for-grant: charitable orgs worldwide incl. Canada; individuals/for-profits excluded; ongoing OFI → invited Full Proposal, reviews at set Grant-Calendar times; areas incl. Character Virtue Development, Public Engagement, Religion/Science & Society. Distinct from Templeton WORLD Charity Foundation (TWCF, already in catalogue) — JTF is the separate, larger sister foundation. Grant range intentionally left blank (not published; not fabricated). Same round: TWCF, McConnell, Ontario Trillium, Inspirit all already in `seen` (not re-added).",
+    "sources": [
+      "https://www.templeton.org/grants/apply-for-grant",
+      "https://philanthropynewsdigest.org/rfps/rfp18025-john-templeton-foundation-invites-funding-inquiries"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

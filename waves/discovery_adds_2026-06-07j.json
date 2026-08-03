@@ -1,0 +1,33 @@
+[
+  {
+    "program": "QS Reimagine Education Awards 2026",
+    "funder": "QS (Quacquarelli Symonds) Reimagine Education",
+    "official_url": "https://www.reimagine-education.com/apply/",
+    "country": "United Kingdom (QS; global awards, London ceremony)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "fixed",
+    "next_deadline": "2026-07-31",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "25000",
+    "amount_notes": "Two Overall Awards: Global Education Award = US$25,000 CASH; Global EdTech Award = cloud credits valued at US$25,000 (in-kind). Category and regional Gold/Silver/Bronze winners receive formal recognition + global visibility (no cash). NO entry fee. Deadline 31 July 2026 (23:59 BST).",
+    "who_can_apply": "Education institutions and organisations worldwide (Canada eligible; no stated geographic restriction) advancing innovation in teaching/learning. The Global Education Award (cash) recognises higher-education institutions and academic organisations advancing teaching/research/institutional practice; the Global Enterprise/EdTech Award recognises organisations driving educational innovation through technology, partnerships and scalable solutions. ArtaQuest can enter as an education organisation; aim the submission at the cash Global Education Award track.",
+    "application_process": "Apply free online at reimagine-education.com/apply (QS portal) before 31 July 2026; include a 2-minute pitch/demo video (unweighted) in English. Shortlisted projects present at the in-person conference and feature in the Innovations Directory.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "The guaranteed CASH prize (US$25,000) is the Global Education Award, framed around higher-ed/academic organisations — ArtaQuest must position its pedagogy as academic teaching innovation to target it; the EdTech/Enterprise track pays in-kind cloud credits, not cash. Highly competitive global awards; most category wins are recognition-only (no cash).",
+    "verification_notes": "Verified 2026-06-07 via reimagine-education.com/apply (→ QS) + official Reimagine2026 FAQ: NO entry fee, deadline 31 Jul 2026 (23:59 BST), Global Education Award US$25,000 cash + Global EdTech Award $25k cloud credits, global participation. Same round: T4 World's Best School Prizes skipped (SCHOOLS only — KG/primary/secondary registered with a Ministry of Education; ArtaQuest is not a school; also closed 6 Mar 2026).",
+    "sources": [
+      "https://www.reimagine-education.com/apply/",
+      "https://qsrea.evessiocloud.com/Reimagine2026/en/page/frequently-asked-questions"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

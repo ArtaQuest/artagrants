@@ -1,0 +1,34 @@
+[
+  {
+    "program": "FLOSS/fund",
+    "funder": "Zerodha (Indian fintech company; corporate FOSS philanthropy run through its open-source initiative — 'FLOSS/fund is Indian, but its purview is global')",
+    "official_url": "https://floss.fund/",
+    "country": "India",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "Rolling/perpetual — 'Applications are perpetual, so all listings in the open directory are re-evaluated periodically'; the selection committee evaluates roughly quarterly; a fresh US$1M pool allocated for 2026.",
+    "deadline_confidence": "high",
+    "amount_currency": "USD",
+    "amount_min": 10000,
+    "amount_max": 100000,
+    "amount_notes": "'A minimum of $10,000 and up to $100,000 for a single recipient', from an annual US$1M pool (2025: US$970k allocated across 34 projects in two tranches — $325k×9 in May, $645k×25 in Oct; 'a fresh $1 million' committed for 2026). Payments are cross-border from India — recipients supply bank details + tax-residency documents (paperwork ≈4 weeks).",
+    "who_can_apply": "'Individuals, projects, groups, communities, or organisations can apply' — worldwide ('FLOSS/fund is Indian, but its purview is global'). The applicant's free/libre open-source project must be existing, widely used and impactful (new or minimal-usage projects are excluded). Domain-agnostic: the FOSS artifact itself is what gets funded, so an open-source education platform applies as such — ArtaQuest's angle: its free, open-source, 133-language learning platform. 2025 recipients include organisations KDE e.V. (DE), Blender (NL), OpenStreetMap (UK), F-Droid, and language-access tools LibreTranslate and Weblate.",
+    "application_process": "Direct self-application, no nomination: publish a public funding.json manifest (fundingjson.org standard) on the project's website or repository declaring financial needs and payment channels, then submit its URL to the open directory dir.floss.fund. The committee re-evaluates directory listings periodically (≈quarterly); decisions by email; on acceptance, bank + tax paperwork (~4 weeks). A formal GitHub Sponsors payment channel is pending regulatory approval (2026).",
+    "fit_score": 3,
+    "overall_confidence": "high",
+    "red_flags": "Funds the open-source SOFTWARE project itself, not education programmes or awareness campaigns — ArtaQuest qualifies via its open-source platform codebase, and the public repo/site must carry a funding.json manifest before applying. Competitive and discretionary: 2025 selections skewed to critical internet infrastructure (OpenSSL $100k, FFmpeg $100k, NTP $60k), though app-layer and language tools (F-Droid, Krita, LibreTranslate, Weblate) were also funded. New or low-usage projects explicitly excluded. Cross-border payment from India requires tax-residency paperwork.",
+    "verification_notes": "Verified 2026-06-12 on official floss.fund: /faq/ ('Individuals, projects, groups, communities, or organisations can apply'; existing/widely-used requirement; quarterly committee review; bank account + tax documents 'vary between jurisdictions' incl. tax-residency docs required by Indian law), /blog/announcing-floss-fund/ ('minimum of $10,000 and up to $100,000 for a single recipient, totaling $1 million per year'; funding.json manifest + dir.floss.fund indexing), /blog/second-tranche-2025-anniversary/ ('Allocate a fresh $1 million for 2026'; 'Applications are perpetual, so all listings in the open directory are re-evaluated periodically'; 'FLOSS/fund is Indian, but its purview is global'; GitHub Sponsors partnership at regulatory-approval stage), /projects/2025/ (full 2025 disbursement table — international organisation recipients KDE e.V., Blender, OpenStreetMap, F-Droid prove org + international eligibility).",
+    "sources": [
+      "https://floss.fund/",
+      "https://floss.fund/faq/",
+      "https://floss.fund/blog/announcing-floss-fund/",
+      "https://floss.fund/blog/second-tranche-2025-anniversary/",
+      "https://floss.fund/projects/2025/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

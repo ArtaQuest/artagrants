@@ -1,0 +1,33 @@
+[
+  {
+    "program": "IMPACT Grant for Nonprofits",
+    "funder": "Impact Funding Solutions",
+    "official_url": "https://impactfundingsolutions.com/impact-grant-application-for-nonprofit/",
+    "country": "United States / Canada (Impact Funding Solutions)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "1000",
+    "amount_notes": "US$1,000 per award. QUARTERLY open cycle (online portal); one nonprofit + one business recipient chosen each quarter, announced on the 15th of the following month, funds disbursed by month-end. Recurring/ongoing program.",
+    "who_can_apply": "Registered nonprofits in the USA (501c3) and Canada (CRA-registered charity) actively making measurable community/social impact, including innovation and collaboration projects. ArtaQuest (a CRA-registered charity) can apply with a concrete, measurable community-impact project (e.g. its question-first open-education programme).",
+    "application_process": "Apply each quarter via the online portal at impactfundingsolutions.com/impact-grant-application-for-nonprofit; state project goals, intended outcomes, and a clear plan for using the $1,000.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 1,
+    "overall_confidence": "medium",
+    "red_flags": "Very small (US$1,000); only ONE nonprofit recipient is chosen per quarter (highly competitive); Impact Funding Solutions is a small/lesser-known funder; the portal/application link was not directly visible on the page (apply via the named page or contact them). US+Canada only (not fully international).",
+    "verification_notes": "Verified 2026-06-07 via impactfundingsolutions.com/impact-grant-application-for-nonprofit: US$1,000, quarterly recurring, USA 501c3 + Canada CRA-registered charity eligible, community/social-impact incl. innovation. Same round: The Index Project Award probed (WebFetch timed out; biennale design PRIZE, deferred — not added). IMPACT Grant amount currency not explicitly stated; USD assumed for a US+Canada program.",
+    "sources": [
+      "https://impactfundingsolutions.com/impact-grant-application-for-nonprofit/",
+      "https://www2.fundsforngos.org/latest-funds-for-ngos/impact-grant-for-nonprofits-in-the-united-states-and-canada/"
+    ],
+    "final_confidence": "medium",
+    "verified": true
+  }
+]

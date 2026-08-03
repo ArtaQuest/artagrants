@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Honda Canada Foundation Grants",
+    "funder": "Honda Canada Foundation",
+    "official_url": "https://www.hondacanadafoundation.ca/en/apply-for-funding",
+    "country": "Canada (Honda Canada Foundation; nationwide)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "amount_currency": "CAD",
+    "amount_min": "",
+    "amount_max": "",
+    "amount_corrected": "Varies — not published",
+    "amount_notes": "Individual grant size NOT published; the Foundation donates CA$2M+ annually across Canada. Applications are submitted ONLINE and reviewed on an ongoing basis (no fixed public deadline stated on the homepage).",
+    "who_can_apply": "Registered Canadian non-profit charities, nationwide (no geographic restriction stated). Five pillars: EDUCATION, Environment, Mobility, Traffic Safety, Community. The EDUCATION pillar is STEM-focused — encouraging post-secondary education in ENGINEERING & TECHNOLOGY and hands-on programs that spark youth interest in SCIENCE, ENGINEERING and TECHNOLOGY. ArtaQuest's angle: build STEM / science / engineering / technology courses + a youth STEM-interest programme.",
+    "application_process": "Apply online via hondacanadafoundation.ca/en/apply-for-funding; align the project to a pillar (Education = STEM/engineering/tech).",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Education pillar is STEM / engineering / technology-specific (not general education) — ArtaQuest must frame a STEM/tech course or youth science-engagement programme, not generic learning; individual grant amount + deadline not published; competitive (≈$2M total/yr across all five pillars and all of Canada).",
+    "verification_notes": "Verified 2026-06-08 via hondacanadafoundation.ca: registered Canadian non-profit charities, nationwide (no geographic restriction), online ongoing application, EDUCATION pillar = STEM/engineering/technology + youth science interest, ~CA$2M/yr. NOT in `seen`. National corporate foundation with an (STEM-)education pillar — fits the productive Canadian-corporate-foundation vein. Amount/deadline left blank (not published; not fabricated); amount_corrected set for clean display.",
+    "sources": [
+      "https://www.hondacanadafoundation.ca/en",
+      "https://www.hondacanadafoundation.ca/en/apply-for-funding"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

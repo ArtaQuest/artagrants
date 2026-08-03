@@ -1,0 +1,33 @@
+[
+  {
+    "program": "Daily Seed Grants",
+    "funder": "The Pollination Project",
+    "official_url": "https://thepollinationproject.org/funding-eligibility/",
+    "country": "United States (The Pollination Project; funds applicants anywhere in the world)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "yes",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "",
+    "amount_max": "500",
+    "amount_notes": "Up to US$500 one-time seed grant. ROLLING — applications accepted year-round, no deadline (a prescreen quiz unlocks the full application). Disbursed by wire transfer.",
+    "who_can_apply": "Individuals, groups and STARTUP not-for-profit organisations anywhere in the world (Canada eligible) — provided the work is VOLUNTEER-LED with NO paid staff (occasional professional services like web design/accounting allowed), the organisation's annual budget is = US$50,000, and the project's total budget is under US$10,000. Must align with their impact areas (climate, equity, animal protection, community development); academic/research projects are excluded. ArtaQuest can pitch a small volunteer-led community-education initiative framed under equity/community development.",
+    "application_process": "Complete the prescreen eligibility quiz at thepollinationproject.org/apply; if it passes, you receive a link to the full online application. Rolling, no deadline.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 1,
+    "overall_confidence": "high",
+    "red_flags": "Very small (US$500); strict eligibility — must be VOLUNTEER-LED with NO paid staff, org annual budget =$50k, project budget <$10k; EXCLUDES academic/research; must map to their impact areas (equity/community-development angle needed). One-time seed grant for early-stage/startup work.",
+    "verification_notes": "Verified 2026-06-07 via thepollinationproject.org/funding-eligibility: up to US$500 (the older $1,000 figure is outdated), volunteer-led individuals/groups/startup-nonprofits worldwide incl. Canada, rolling/no-deadline, org annual budget =$50k + project <$10k, academic/research excluded. Same round: Wikimedia Rapid Fund skipped (only for Wikimedia-movement contributors organising Wikipedia/Commons work — not ArtaQuest's sector).",
+    "sources": [
+      "https://thepollinationproject.org/funding-eligibility/",
+      "https://thepollinationproject.org/apply/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]

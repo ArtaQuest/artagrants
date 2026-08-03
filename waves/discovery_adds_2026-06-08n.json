@@ -1,0 +1,32 @@
+[
+  {
+    "program": "Climate Change and Human Health Seed Grants",
+    "funder": "Burroughs Wellcome Fund (BWF)",
+    "official_url": "https://www.bwfund.org/grants/climate-change-and-human-health/climate-change-and-human-health-seed-grants/",
+    "country": "United States (Burroughs Wellcome Fund; US + Canada eligible)",
+    "eligibility_canadian_charity": "yes",
+    "eligibility_international": "no",
+    "funds_education": "yes",
+    "allows_bursaries_regranting": "no",
+    "deadline_type": "rolling",
+    "next_deadline": "2026-07-23",
+    "deadline_confidence": "confirmed",
+    "amount_currency": "USD",
+    "amount_min": "2500",
+    "amount_max": "50000",
+    "amount_notes": "US$2,500-50,000 seed grants. ROLLING with quarterly review cycles; remaining 2026 deadline is 23 July 2026 (programme runs through July 2026). Explicitly supports public outreach, climate communication and EDUCATION at the climate-health intersection.",
+    "who_can_apply": "US and CANADIAN organisations (the fund accepts .org/.edu/.ca applicants) — community organisations, science outreach centres, nonprofits, academic departments, public-health experts, etc. NOT limited to degree-granting institutions, so ArtaQuest (a Canadian charity) qualifies. ArtaQuest's angle: produce a course + awareness campaign on the intersection of CLIMATE CHANGE and HUMAN HEALTH.",
+    "application_process": "Apply via the BWF portal on a rolling basis (next deadline 23 Jul 2026); frame a climate-and-health public-outreach/education/communication project with measurable reach.",
+    "acceptance_rate": "",
+    "acceptance_rate_source": "",
+    "fit_score": 2,
+    "overall_confidence": "high",
+    "red_flags": "Theme must sit at the CLIMATE + HUMAN HEALTH intersection (not generic climate or generic education) — ArtaQuest must build a course/campaign specifically on how climate change affects health; small ($2.5-50k); US/Canada only (not fully international); programme currently runs through July 2026 (confirm continuation for later cycles).",
+    "verification_notes": "Verified 2026-06-08 via bwfund.org climate-change-and-human-health seed grants: US$2,500-50,000, rolling quarterly (next 23 Jul 2026), Canadian orgs eligible (.ca accepted), nonprofits/community orgs eligible (not just universities), explicitly funds public outreach/climate communication/education. ADDED under the expanded objective (ArtaQuest qualifies for thematic/humanitarian funds by creating courses + raising awareness). First add under that broadened scope.",
+    "sources": [
+      "https://www.bwfund.org/grants/climate-change-and-human-health/climate-change-and-human-health-seed-grants/"
+    ],
+    "final_confidence": "high",
+    "verified": true
+  }
+]
