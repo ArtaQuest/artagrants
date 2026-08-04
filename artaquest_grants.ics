@@ -8,82 +8,8 @@ X-WR-CALDESC:Year-round grant application deadlines & check-ins for ArtaQ
  uest Foundation
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-UID:aq-b2d42b3ad8e82a21@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20260803
-DTEND;VALUE=DATE:20260804
-SUMMARY:📅 Grant deadline: Einstein Foundation Award for Promoting Qual
- ity in Research — Institutional Award (Einstein Stiftung Berlin)
-DESCRIPTION:Funder: Einstein Stiftung Berlin  •  Program: Einstein Foun
- dation Award for Promoting Quality in Research — Institutional Award  
- •  Eligibility — Canadian charity: yes\; International: yes  •  Bu
- rsary regranting allowed: no  •  Amount: €100\,000 cash for the Inst
- itutional Award (the wider award pool is €350\,000 across three catego
- ries: Individual…  •  Acceptance rate: not published  •  Fit: 4/5 
-   Confidence: high  •  Deadline type: annual_recurring  •  Stated ti
- ming: No live deadline as of 2026-08-03 — the 2026 round closed 30 Apr
- il 2026 and submissions are shut. Next call opens January 2027 (stated o
- n the page)\; its closing date is not yet published. The 2026 cycle ran 
- January → 30 April\, so provisionally diarise a late-April 2027 close 
- and re-check the page in January 2027. Annual recurring.  •  Who can a
- pply: This is the one prize in the world aimed squarely at what ArtaQues
- t was rebuilt to do: it honours organisations 'that demonstrate exceptio
- nal leadership in advancing the rigor\, reliability\, robustness\, and t
- ransparency of research'. ArtaQuest's contribution is machine-checkable 
- rather than rhetorica  •  Process: Online nomination/application platf
- orm at award.einsteinfoundation.de\, opening January 2027. Two routes\, 
- and the second is the better one: (a) self-application by "A representat
- ive of the institution or organization" — for ArtaQuest\, the founder 
- signing as President — requiring a letter of applicati  •  ⚠ Flags
- : (1) CLOSED until January 2027 — 'Submissions for the 2026 award are 
- closed. The next call will open in January 2027.' (2) It is a jury PRIZE
- \, not a grant: unplannable\, one winner\, and 'Award funds must be used
-  solely for scientific purposes' — so it cannot be booked as general o
- perating support and   •  Apply: https://award.einsteinfoundation.de/f
- o
-URL:https://award.einsteinfoundation.de/for-applicants-nominators
-CATEGORIES:ArtaQuest Grants
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-60d: 📅 Grant deadline: Einstein Foundation Award for Pro
- moting Quality in Research — Institutional Award (Einstein Stiftung Be
- rlin)
-TRIGGER:-P60D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-30d: 📅 Grant deadline: Einstein Foundation Award for Pro
- moting Quality in Research — Institutional Award (Einstein Stiftung Be
- rlin)
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-14d: 📅 Grant deadline: Einstein Foundation Award for Pro
- moting Quality in Research — Institutional Award (Einstein Stiftung Be
- rlin)
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-7d: 📅 Grant deadline: Einstein Foundation Award for Prom
- oting Quality in Research — Institutional Award (Einstein Stiftung Ber
- lin)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1d: 📅 Grant deadline: Einstein Foundation Award for Prom
- oting Quality in Research — Institutional Award (Einstein Stiftung Ber
- lin)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:aq-308afd81538b4669@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:📅 Grant deadline: Scaling AI Safety for a Multi-Agent World ($
@@ -157,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-9e618805a449d972@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:📅≈ Grant deadline: International Grants Program (Taiwan Foun
@@ -228,7 +154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f7b0204c6a716c48@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:🔁 Grant check-in: Google for Nonprofits (Workspace for Nonprof
@@ -270,7 +196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1ab0773884e9e57d@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:🔁 Grant check-in: Kaggle Competitions Research Grants — priz
@@ -281,25 +207,25 @@ DESCRIPTION:Funder: Kaggle (Google LLC)  •  Program: Kaggle Competition
    Bursary regranting allowed: no  •  Amount: Prize funding support for
   a Kaggle-hosted competition\; no published figure. Cash toward prizes\,
   not to the Foundation.  •  Acceptance rate: not published  •  Fit: 
- 5/5   Confidence: medium  •  Deadline type: rolling  •  Stated timin
- g:   •  No fixed annual deadline (rolling / invitation / watch). This 
- is a periodic prompt to apply\, check status\, or build the relationship
- .  •  Who can apply: THE SINGLE BEST KAGGLE ROUTE FOUND\, and the only
-  one where money flows from Kaggle toward ArtaQuest. Kaggle runs a Resea
- rch Grant program with two tracks\; this is the one 'designed for resear
- ch teams looking to host an AI competition or hackathon on Kaggle who ne
- ed prize funding support'. Eligibilit  •  Process: Apply via https://w
- ww.kaggle.com/research-grants (alternate path https://www.kaggle.com/com
- petitions-research-grants). Open the page in a real browser — the term
- s and the form are not served in the HTML. Pitch the reproducibility che
- cklist\, the DOI-minted public corpus\, and the open-source publicati  
- •  ⚠ Flags: The competition would be hosted ON Kaggle and the money 
- is PRIZE funding for entrants — it does not fund the Foundation itself
-  and cannot be redirected to running costs. Kaggle requires the dataset 
- and evaluation metric up front\, which is work ArtaQuest must do before 
- applying. A Canadian charity di  •  Apply: https://www.kaggle.com/rese
- arch-grants  •  — Always confirm eligibility\, deadline & amount on 
- the funder's official page before applying.
+ 5/5   Confidence: high  •  Deadline type: rolling  •  Stated timing:
+    •  No fixed annual deadline (rolling / invitation / watch). This is
+  a periodic prompt to apply\, check status\, or build the relationship. 
+  •  Who can apply: THE ONLY KAGGLE ROUTE WHERE MONEY MOVES TOWARD ARTA
+ QUEST\, and the terms are now READ AT SOURCE (2026-08-03\, via a text pr
+ oxy — kaggle.com is client-rendered and returns only a title to a plai
+ n fetch). Kaggle runs a Research Grant program with two tracks\; this is
+  the one 'designed for research teams   •  Process: Apply via https://
+ www.kaggle.com/research-grants (alternate path https://www.kaggle.com/co
+ mpetitions-research-grants). Open the page in a real browser — the ter
+ ms and the form are not served in the HTML. Pitch the reproducibility ch
+ ecklist\, the DOI-minted public corpus\, and the open-source publicati  
+ •  ⚠ Flags: The competition is hosted ON Kaggle and the money is PRI
+ ZE funding for entrants — it does not fund the Foundation and cannot b
+ e redirected to running costs. A Canadian charity disbursing prize money
+  to global winners is a real charity-law question worth advice on. Selec
+ tion is competitive and judged  •  Apply: https://www.kaggle.com/resea
+ rch-grants  •  — Always confirm eligibility\, deadline & amount on t
+ he funder's official page before applying.
 URL:https://www.kaggle.com/research-grants
 CATEGORIES:ArtaQuest Grants
 TRANSP:TRANSPARENT
@@ -314,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-e3d73f8131b0f991@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:📅 Grant deadline: Eurofins Foundation project grants — open 
@@ -385,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-9df8b8c659118df7@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:📅≈ Grant deadline: Accelerator for Tech Nonprofits (Fast For
@@ -448,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-9740e19c7ca158bb@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:📅 Grant deadline: Catalyst & Partnership Grants (Arts & Cultur
@@ -519,7 +445,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-42b176757ba6be7f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:📅 Grant deadline: Safeguarding linguistic diversity in Europe 
@@ -625,7 +551,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-6ed62d1956ee2979@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:📅 Grant deadline: Digital and media literacy as drivers for de
@@ -736,7 +662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-8184421d474484cc@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:📅≈ Grant deadline: NED Grants — direct grant support for c
@@ -852,7 +778,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-fbd3b0f987037c60@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:📅≈ Grant deadline: The Japan World Exposition 1970 Commemora
@@ -1082,7 +1008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-de67c0d2e6f76b6f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:📅 Grant deadline: ELDP Documentation Grants — competitive gr
@@ -1270,7 +1196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-989d36c21bb40bb6@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:🔁 Grant check-in: Open Educational Resources (OER) — part of
@@ -1314,7 +1240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-48ffb7fea45b5db8@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:📅≈ Grant deadline: Learning Engineering Tools Competition (T
@@ -1383,7 +1309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-8d9682e2ed143429@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:📅≈ Grant deadline: AGFUND Development Project Funding — gr
@@ -1517,7 +1443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3e9a522acdcd6cc1@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:📅≈ Grant deadline: Commonwealth Foundation Grants Programme 
@@ -1662,7 +1588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-4a8812d939b1837c@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:📅≈ Grant deadline: Imminent Research Grants (Imminent — Tr
@@ -1722,7 +1648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-2f0e9525fccd7e56@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:📅 Grant deadline: Dudley T. Dougherty Foundation annual grants
@@ -1877,7 +1803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-7bf319a4f928786f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:🔁 Grant check-in: AI for Accessibility - Accessibility Innovat
@@ -1917,7 +1843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-0a37a48238f045af@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:🔁 Grant check-in: NGI Zero Commons Fund (NLnet Foundation)
@@ -1952,7 +1878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1f060c09dd8ad6be@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:📅 Grant deadline: NSERC Awards for Science Promotion (group aw
@@ -2026,7 +1952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-b45329bbff184328@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:🔁 Grant check-in: The Agency Fund — 'Open Window' (the fund'
@@ -2128,7 +2054,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-288d455ac20411e1@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:📅 Grant deadline: World Literacy Awards (biennial\, via the Wo
@@ -2201,7 +2127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-44e82e6049582775@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:📅≈ Grant deadline: Ockenden International Prizes — five an
@@ -2389,7 +2315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-360667cdcbc02028@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:📅≈ Grant deadline: Catapult Open Call (Catapult Canada (Ride
@@ -2454,7 +2380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-7a12e01fa53b48d7@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:📅≈ Grant deadline: Armenian Communities Project Grants (Calo
@@ -2589,7 +2515,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f7754a3a84418b42@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🔁 Grant check-in: DataCamp — DataCamp Donates\, the nonprofi
@@ -2633,7 +2559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-13f60ca5c8262271@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:📅 Grant deadline: The Conservation\, Food & Health Foundation 
@@ -2881,7 +2807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f0b251c9af06d759@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:📅 Grant deadline: FEL Grants Programme — the Foundation for 
@@ -3093,7 +3019,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-edfc13dca0f835a9@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:🔁 Grant check-in: DWF Foundation grants for charities working 
@@ -3161,7 +3087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-aa6cb82888df1b06@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📅≈ Grant deadline: Google.org Accelerator: Generative AI (Go
@@ -3222,7 +3148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-de783f6875e31e9c@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📅≈ Grant deadline: Co-operators Community Funds (underserved
@@ -3285,7 +3211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-ac2e6fe55c89713c@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:📅≈ Grant deadline: Asian Community Trust (ACT) — Grant for
@@ -3461,7 +3387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-468f1dcc26568e6c@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📅≈ Grant deadline: Tinker Foundation Institutional Grants 
@@ -3679,7 +3605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-e32fed6c3874d52c@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:📅≈ Grant deadline: Otto per Mille Grant of the Waldensian Ch
@@ -3819,7 +3745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-45e384e3b4c387a5@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:📅≈ Grant deadline: Dr. Scholl Foundation Grants — the foun
@@ -3989,7 +3915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-381c6fa5c03aee7f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:🔁 Grant check-in: OIF Fonds « La Francophonie avec Elles » 
@@ -4063,7 +3989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-49b08c7733fc7b85@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:🔁 Grant check-in: Microsoft for Nonprofits — donated Azure c
@@ -4106,7 +4032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-64469fdca7992796@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:📅≈ Grant deadline: UNDEF Project Grants — annual Call for 
@@ -4199,7 +4125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-c0cf78eddc2aa3ac@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:📅≈ Grant deadline: Small Grants Programme (Theirworld)
@@ -4259,7 +4185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-b22eb7345af72bb1@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:📅≈ Grant deadline: Theirworld Education Innovation Awards (T
@@ -4320,7 +4246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-12fcc580760a7ed8@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:📅≈ Grant deadline: Library of Congress Literacy Awards (Rube
@@ -4388,7 +4314,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3e2c20e3fb7c4f60@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:📅≈ Grant deadline: AMF Spring Grant & Small Grants Programme
@@ -4480,7 +4406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-004787599c45eca9@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:📅≈ Grant deadline: Community Foundation Grants (children & y
@@ -4542,7 +4468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-7304554f7899795f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:🔁 Grant check-in: Goodstack nonprofit verification (single ID 
@@ -4585,7 +4511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-88a991cd6a5d27e3@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:🔁 Grant check-in: Open Source in Science (Technology programme
@@ -4629,7 +4555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-0958d95d1bd2224c@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:📅≈ Grant deadline: RBC Barrier Buster Grants Program (Rick H
@@ -4688,7 +4614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-30fb567b9c881e7f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:📅≈ Grant deadline: Net Good Grants (CIRA (Canadian Internet 
@@ -4748,7 +4674,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-cf87e10b96b05375@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:📅≈ Grant deadline: WSIS Prizes (annual ICT-for-development c
@@ -4827,7 +4753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-148f7525c76fb852@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:📅≈ Grant deadline: Intercultural Achievement Award (IAA) —
@@ -5063,7 +4989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-12a351a876255885@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:📅≈ Grant deadline: Language Legacies grant (The Endangered L
@@ -5135,7 +5061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f64cd5bfb4ab319b@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:📅≈ Grant deadline: Community Board Funding (TELUS Friendly F
@@ -5196,7 +5122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-c74823313d968e35@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:📅≈ Grant deadline: Comenius EduMedia Awards (EduMedia Medal 
@@ -5270,7 +5196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-0150ca8100e4c583@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:📅≈ Grant deadline: Intercultural Innovation Hub (United Nati
@@ -5342,7 +5268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-989d9a9526db22ed@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:📅≈ Grant deadline: Local Grant Program for Japanese-Language
@@ -5595,7 +5521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-865f1c3815d5a1ac@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:📅≈ Grant deadline: Global Micro-Grants (American Women for I
@@ -5657,7 +5583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-52411bc613baa13f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:📅≈ Grant deadline: UNESCO-Japan Prize on Education for Susta
@@ -5736,7 +5662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-cf0da1075aa40e1e@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:📅≈ Grant deadline: Creativity Pioneers Fund (Moleskine Found
@@ -5798,7 +5724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-fefa3478a467be0b@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:📅≈ Grant deadline: Falling Walls Global Call for Science Bre
@@ -5873,7 +5799,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-b5300895834523ad@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:📅≈ Grant deadline: Rogers Youth Grants (Rogers Communication
@@ -5939,7 +5865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a7517e74e6ffcf63@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:📅≈ Grant deadline: HundrED Global Collection (currently open
@@ -6008,7 +5934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-fdd8fd13bd8429b3@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:🔁 Grant check-in: Exploratory Grantmaking in Technology — 'A
@@ -6053,7 +5979,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-0a3baaaf5c7547f3@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:🔁 Grant check-in: CIBC Foundation - Donations & Sponsorship (I
@@ -6099,7 +6025,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-8820e6940cdf7531@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:📅≈ Grant deadline: UN SDG Action Awards ('Heroes of Tomorrow
@@ -6161,7 +6087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-32fd755dc7667f5c@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:📅≈ Grant deadline: UNESCO Confucius Prize for Literacy (part
@@ -6241,7 +6167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-15f88a022f0e0bc8@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:📅≈ Grant deadline: UNESCO King Sejong Literacy Prize (part o
@@ -6322,7 +6248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3fe4c793a660aee7@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:📅≈ Grant deadline: Solve Global Challenges (annual Solver Ch
@@ -6397,7 +6323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-475eb2a11165838d@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:📅≈ Grant deadline: Research Grant Program (also: Community-C
@@ -6468,7 +6394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-182490be2c4960ab@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:📅≈ Grant deadline: Premios Sociales Fundación MAPFRE / Soci
@@ -6561,7 +6487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-17d911bf91848649@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:📅≈ Grant deadline: UNESCO Prize for Girls' and Women's Educa
@@ -6833,7 +6759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-8f89d0ab8423c61d@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:📅 Grant deadline: King Hamad Bin Isa Al-Khalifa Prize for the 
@@ -6894,7 +6820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-cb1afc961015a70e@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:📅≈ Grant deadline: Grants (Civic Engagement for Social Chang
@@ -6957,7 +6883,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-cd8621bca982cb29@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:📅≈ Grant deadline: AWS Imagine Grant for Nonprofits (Canada 
@@ -7025,7 +6951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3697a75e953d85e7@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:📅 Grant deadline: F5 STEM & AI Education Impact Grants — F5'
@@ -7249,7 +7175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a388f05e48799560@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:📅≈ Grant deadline: Research Software Maintenance Fund (RSMF)
@@ -7324,7 +7250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-2a92a8ccfa7b4a5b@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:📅≈ Grant deadline: Open Education Awards for Excellence (OEA
@@ -7384,7 +7310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-dc1ad29487eecf93@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:📅≈ Grant deadline: WSA Global Contest - Learning & Education
@@ -7457,7 +7383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-6f6b0b8cd388a2c4@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:📅≈ Grant deadline: Global Seed Grants (Lisle International (
@@ -7521,7 +7447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-edb22a4d5a169def@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:📅≈ Grant deadline: UNESCO-Madanjeet Singh Prize for the Prom
@@ -7607,7 +7533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f4e6782958549d2d@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:📅≈ Grant deadline: Girls' Education and Empowerment Program 
@@ -7693,7 +7619,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3c8bc544cfb15be8@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:📅≈ Grant deadline: TD Ready Commitment - Corporate Donations
@@ -7762,7 +7688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-75dca34d853be6cb@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:📅≈ Grant deadline: Global Pluralism Award (2027 edition) (Gl
@@ -7826,7 +7752,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-37e84cf4f988e50f@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:📅≈ Grant deadline: Tech for Good Impact Awards (Zendesk Foun
@@ -7888,7 +7814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-754ffaf46f33a0ac@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:🔁 Grant check-in: GlobalGiving Accelerator (virtual fundraisin
@@ -7934,7 +7860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-267a1c619f42523b@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:📅≈ Grant deadline: QS Reimagine Education Awards 2026 (Reima
@@ -8013,10 +7939,226 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:aq-e56ed2dbd272d1c7@artaquest.org
-DTSTAMP:20260803T000000Z
+UID:aq-b2d42b3ad8e82a21@artaquest.org
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20270803
 DTEND;VALUE=DATE:20270804
+SUMMARY:📅≈ Grant deadline: Einstein Foundation Award for Promoting Q
+ uality in Research — Institutional Award (Einstein Stiftung Berlin)
+DESCRIPTION:Funder: Einstein Stiftung Berlin  •  Program: Einstein Foun
+ dation Award for Promoting Quality in Research — Institutional Award  
+ •  Eligibility — Canadian charity: yes\; International: yes  •  Bu
+ rsary regranting allowed: no  •  Amount: €100\,000 cash for the Inst
+ itutional Award (the wider award pool is €350\,000 across three catego
+ ries: Individual…  •  Acceptance rate: not published  •  Fit: 4/5 
+   Confidence: high  •  Deadline type: annual_recurring  •  Stated ti
+ ming: No live deadline as of 2026-08-03 — the 2026 round closed 30 Apr
+ il 2026 and submissions are shut. Next call opens January 2027 (stated o
+ n the page)\; its closing date is not yet published. The 2026 cycle ran 
+ January → 30 April\, so provisionally diarise a late-April 2027 close 
+ and re-check the page in January 2027. Annual recurring.  •  ⚠ DATE 
+ IS ESTIMATED from prior cycles — confirm the exact date on the officia
+ l site.  •  Who can apply: This is the one prize in the world aimed sq
+ uarely at what ArtaQuest was rebuilt to do: it honours organisations 'th
+ at demonstrate exceptional leadership in advancing the rigor\, reliabili
+ ty\, robustness\, and transparency of research'. ArtaQuest's contributio
+ n is machine-checkable rather than rhetorica  •  Process: Online nomin
+ ation/application platform at award.einsteinfoundation.de\, opening Janu
+ ary 2027. Two routes\, and the second is the better one: (a) self-applic
+ ation by "A representative of the institution or organization" — for A
+ rtaQuest\, the founder signing as President — requiring a letter of ap
+ plicati  •  ⚠ Flags: (1) CLOSED until January 2027 — 'Submissions 
+ for the 2026 award are closed. The next call will open in January 2027.'
+  (2) It is a jury PRIZE\, not a grant: unplannable\, one winner\, and 'A
+ ward funds must be used solely for scientific purposes' — so it cannot
+  be b
+URL:https://award.einsteinfoundation.de/for-applicants-nominators
+CATEGORIES:ArtaQuest Grants
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-60d: 📅≈ Grant deadline: Einstein Foundation Award for 
+ Promoting Quality in Research — Institutional Award (Einstein Stiftung
+  Berlin)
+TRIGGER:-P60D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-30d: 📅≈ Grant deadline: Einstein Foundation Award for 
+ Promoting Quality in Research — Institutional Award (Einstein Stiftung
+  Berlin)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-14d: 📅≈ Grant deadline: Einstein Foundation Award for 
+ Promoting Quality in Research — Institutional Award (Einstein Stiftung
+  Berlin)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-7d: 📅≈ Grant deadline: Einstein Foundation Award for P
+ romoting Quality in Research — Institutional Award (Einstein Stiftung 
+ Berlin)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1d: 📅≈ Grant deadline: Einstein Foundation Award for P
+ romoting Quality in Research — Institutional Award (Einstein Stiftung 
+ Berlin)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aq-070aeb43b3bf3e97@artaquest.org
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:📅≈ Grant deadline: ELFA (Encrypted Local-First Architecture)
+  — open call for R&D grants (Stichting NLnet)
+DESCRIPTION:Funder: Stichting NLnet  •  Program: ELFA (Encrypted Local-
+ First Architecture) — open call for R&D grants  •  Eligibility — C
+ anadian charity: yes\; International: yes  •  Bursary regranting allow
+ ed: no  •  Amount: Cash R&D grant. Main page: "between 5.000 and 50.00
+ 0 €" per proposal\, from a €300\,000 open-call reserve (10% of the
+ …  •  Acceptance rate: not published  •  Fit: 3/5   Confidence: hi
+ gh  •  Deadline type: unknown  •  Stated timing: No ELFA-specific de
+ adline is published — the pitch's "(none stated)" is correct. Governin
+ g dates as of 2026-08-03: NLnet's proposal form states "New calls for se
+ veral funds will open up September 3rd 2026 with a deadline of November 
+ 3rd 2026 12:00 CEST (noon)"\; elfaconsortium.eu states subgranting "open
+ s on 1st September". ELFA is NOT named in NLnet's September list\, so tr
+ eat its inclusion as expected but unconfirmed. Thereafter roughly bi-mon
+ thly rolling calls until the budget is exhausted (expected early 2027). 
+ Both dates are future-dated.  •  ⚠ DATE IS ESTIMATED from prior cycl
+ es — confirm the exact date on the official site.  •  Who can apply:
+  ELFA funds a free and open-source\, collaborative\, decentralised platf
+ orm — private workspaces plus 'healthy social networking' — built lo
+ cal-first\, i.e. it works offline on the device and gains features when 
+ connected. ArtaQuest already is a social feed (X-style\, hearts only\, n
+ o downvotes) whose rea  •  Process: https://nlnet.nl/propose/ — but 
+ NOT usable today: the page reads "There are currently no calls open" and
+  ELFA is not a selectable fund. Action: watch https://nlnet.nl/ELFA/ and
+  https://nlnet.nl/propose/ from 1–3 September 2026 and file before the
+  3 November 2026 12:00 CEST deadline if ELFA appears.   •  ⚠ Flags: 
+ (1) No call is open yet and no date is published for ELFA specifically 
+ — 
+URL:https://nlnet.nl/ELFA/
+CATEGORIES:ArtaQuest Grants
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-60d: 📅≈ Grant deadline: ELFA (Encrypted Local-First Ar
+ chitecture) — open call for R&D grants (Stichting NLnet)
+TRIGGER:-P60D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-30d: 📅≈ Grant deadline: ELFA (Encrypted Local-First Ar
+ chitecture) — open call for R&D grants (Stichting NLnet)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-14d: 📅≈ Grant deadline: ELFA (Encrypted Local-First Ar
+ chitecture) — open call for R&D grants (Stichting NLnet)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-7d: 📅≈ Grant deadline: ELFA (Encrypted Local-First Arc
+ hitecture) — open call for R&D grants (Stichting NLnet)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1d: 📅≈ Grant deadline: ELFA (Encrypted Local-First Arc
+ hitecture) — open call for R&D grants (Stichting NLnet)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aq-33c1ad898327360e@artaquest.org
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:📅≈ Grant deadline: CodeSupply — open call for grants on so
+ ftware supply chain security and packaging metadata (Stichting NLnet)
+DESCRIPTION:Funder: Stichting NLnet  •  Program: CodeSupply — open ca
+ ll for grants on software supply chain security and packaging metadata  
+ •  Eligibility — Canadian charity: unclear\; International: yes  •
+   Bursary regranting allowed: no  •  Amount: Cash\, paid as a Dutch-AN
+ BI charitable donation — a Canadian registered charity is an eligible 
+ recipient…  •  Acceptance rate: not published  •  Fit: 2/5   Confi
+ dence: high  •  Deadline type: unknown  •  Stated timing: Not submit
+ table as of 2026-08-03. NLnet-wide: calls reopen 2026-09-03 with a deadl
+ ine of 2026-11-03 12:00 CEST (noon) — but /propose/ says "several fund
+ s" and does not name CodeSupply\, so treat CodeSupply's first-call date 
+ as ANNOUNCED-BUT-UNDATED. CodeSupply itself promises "continuous open ca
+ lls" on a stated bimonthly cycle until its 400k is allocated (expected e
+ arly 2027)\; programme runs 2026-06-01 to 2029-05-30. Action: re-check h
+ ttps://nlnet.nl/codesupply/ on/after 2026-09-03.  •  ⚠ DATE IS ESTIM
+ ATED from prior cycles — confirm the exact date on the official site. 
+  •  Who can apply: CodeSupply pays for aggregating and curating softwa
+ re metadata across ecosystems so a consumer can tell what a piece of sof
+ tware is actually built from. ArtaQuest's Kernel checklist does the rese
+ arch-artifact version of that job: for a submitted public Kaggle noteboo
+ k it resolves every dataSource (d  •  Process: https://nlnet.nl/propos
+ e/ — correct as given\, but currently disabled ("you cannot submit a p
+ roposal right now"). Before applying\, read the two pages the brief miss
+ ed: https://nlnet.nl/codesupply/eligibility/ and https://nlnet.nl/codesu
+ pply/guideforapplicants/. Prerequisite\, not optional: line up a n  • 
+  ⚠ Flags: WEAKEST of the three and listed only for completeness: CodeS
+ upply is aimed at packaging-ecosystem metadata (npm/PyPI-sty
+URL:https://nlnet.nl/codesupply/
+CATEGORIES:ArtaQuest Grants
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-60d: 📅≈ Grant deadline: CodeSupply — open call for g
+ rants on software supply chain security and packaging metadata (Stichtin
+ g NLnet)
+TRIGGER:-P60D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-30d: 📅≈ Grant deadline: CodeSupply — open call for g
+ rants on software supply chain security and packaging metadata (Stichtin
+ g NLnet)
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-14d: 📅≈ Grant deadline: CodeSupply — open call for g
+ rants on software supply chain security and packaging metadata (Stichtin
+ g NLnet)
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-7d: 📅≈ Grant deadline: CodeSupply — open call for gr
+ ants on software supply chain security and packaging metadata (Stichting
+  NLnet)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1d: 📅≈ Grant deadline: CodeSupply — open call for gr
+ ants on software supply chain security and packaging metadata (Stichting
+  NLnet)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aq-e56ed2dbd272d1c7@artaquest.org
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
 SUMMARY:🔁 Grant check-in: Open Calls (large-scale philanthropic compet
  itions\, e.g. 100&Change\, Emerging Climate Champions Award\, Action for
   Women's Health\, Build a World of Play) (Lever for Change (independent 
@@ -8063,9 +8205,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-4cb287c104f873c5@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270810
-DTEND;VALUE=DATE:20270811
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
 SUMMARY:🔁 Grant check-in: Overseas Grants for NGOs/NPOs (disability su
  pport\, education\, socially vulnerable) (The Nippon Foundation)
 DESCRIPTION:Funder: The Nippon Foundation  •  Program: Overseas Grants 
@@ -8104,9 +8246,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-41abaec80d6bafea@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270817
-DTEND;VALUE=DATE:20270818
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
 SUMMARY:🔁 Grant check-in: SNF Grants - Education priority area (Stavro
  s Niarchos Foundation (SNF))
 DESCRIPTION:Funder: Stavros Niarchos Foundation (SNF)  •  Program: SNF 
@@ -8141,9 +8283,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-2929a63367c0376f@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270824
-DTEND;VALUE=DATE:20270825
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
 SUMMARY:🔁 Grant check-in: Project Funding (Education\, Society & Cultu
  re\; AI for the common good) (Robert Bosch Stiftung)
 DESCRIPTION:Funder: Robert Bosch Stiftung  •  Program: Project Funding 
@@ -8181,9 +8323,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-2c9071c3a22b4f98@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
 SUMMARY:🔁 Grant check-in: Kyndryl Foundation Grants (Cybersecurity & A
  I Skills) (Kyndryl Foundation)
 DESCRIPTION:Funder: Kyndryl Foundation  •  Program: Kyndryl Foundation 
@@ -8221,9 +8363,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a67a800e1ad83bdf@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270907
-DTEND;VALUE=DATE:20270908
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
 SUMMARY:🔁 Grant check-in: Catalyst Fund (The Roddenberry Foundation)
 DESCRIPTION:Funder: The Roddenberry Foundation  •  Program: Catalyst Fu
  nd  •  Eligibility — Canadian charity: yes\; International: yes  •
@@ -8256,9 +8398,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-326b0014ce0e8b52@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
 SUMMARY:🔁 Grant check-in: WISE Prize for Education 2026-2027 (WISE - W
  orld Innovation Summit for Education (Qatar Foundation))
 DESCRIPTION:Funder: WISE - World Innovation Summit for Education (Qatar F
@@ -8298,9 +8440,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-54e31eaf1333791f@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270922
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
 SUMMARY:🔁 Grant check-in: Project Grants (Education / Health & Wellnes
  s / Environment / Civic Engagement and Democratic Institutions) (Max Bel
  l Foundation)
@@ -8344,9 +8486,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-799328f7dcc99c76@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20270928
-DTEND;VALUE=DATE:20270929
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
 SUMMARY:🔁 Grant check-in: Sweden and International project support (Sv
  enska Postkodlotteriets Stiftelse (Swedish Postcode Lottery Foundation\;
   until 2025 known as the Swedish Postcode Foundation / Svenska Postkodst
@@ -8393,9 +8535,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-2cd803c3c07d4051@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271005
-DTEND;VALUE=DATE:20271006
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
 SUMMARY:🔁 Grant check-in: FLOSS/fund (Zerodha (Indian fintech company\
  ; corporate FOSS philanthropy run through its open-source initiative —
   'FLOSS/fund is Indian\, but its purview is global'))
@@ -8440,9 +8582,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a335ac6304c9ecc2@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271012
-DTEND;VALUE=DATE:20271013
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
 SUMMARY:🔁 Grant check-in: D-Prize Global Competition (Distribution Cha
  llenges) (D-Prize (US-based philanthropic competition seeding new distri
  bution ventures\; co-founded by Nicholas Fusso and Andrew Youn of One Ac
@@ -8487,9 +8629,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f04559e8a577e655@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271019
-DTEND;VALUE=DATE:20271020
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
 SUMMARY:🔁 Grant check-in: World Development Grants — Education theme
   (Main Grants & Small Grants for improving access to high-quality educat
  ion in the least economically developed countries) (The Waterloo Foundat
@@ -8541,9 +8683,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3535d9bb80a3b95e@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271026
-DTEND;VALUE=DATE:20271027
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
 SUMMARY:🔁 Grant check-in: Global Grants — Basic Education and Litera
  cy (The Rotary Foundation (the charitable arm of Rotary International\; 
  Evanston\, Illinois\, USA — a worldwide service organisation of ~1.4 m
@@ -8589,9 +8731,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-c4fb5a47d9d704c4@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271102
-DTEND;VALUE=DATE:20271103
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
 SUMMARY:🔁 Grant check-in: Educate A Child (EAC) — Become a Partner (
  open\, rolling Expression of Interest) (Education Above All Foundation (
  EAA) — a global education foundation founded in 2012 by Her Highness S
@@ -8644,9 +8786,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-ff2e85e37124d0e4@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271109
-DTEND;VALUE=DATE:20271110
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
 SUMMARY:🔁 Grant check-in: OPEC Fund Grant Program — grants for techn
  ical assistance\, capacity building\, knowledge production & disseminati
  on\, training and advocacy/outreach\, and special (global/regional) deve
@@ -8717,9 +8859,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f0f43be4fc8bcfce@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271116
-DTEND;VALUE=DATE:20271117
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
 SUMMARY:🔁 Grant check-in: AJA Foundation Grants — Education — gran
  ts to non-profit organisations running programmes that widen access to q
  uality education for financially disadvantaged and first-generation lear
@@ -8793,9 +8935,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1eb857e9ecc3a11a@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271123
-DTEND;VALUE=DATE:20271124
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
 SUMMARY:🔁 Grant check-in: Brutten Family Foundation Grant — the foun
  dation's single\, year-round (ROLLING) grants programme\, awarding proje
  ct-directed grants to non-profit organisations across its three core pil
@@ -8877,9 +9019,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-94b90608446a7804@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271130
-DTEND;VALUE=DATE:20271201
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
 SUMMARY:🔁 Grant check-in: Roma Education Fund (REF) — project grants
   awarded through REF's PERIODIC Calls for Proposals\, which select PARTN
  ER ORGANISATIONS to implement Roma-education projects aligned with REF's
@@ -8983,9 +9125,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-5093621213571733@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271207
-DTEND;VALUE=DATE:20271208
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
 SUMMARY:🔁 Grant check-in: Canva — Canva for Nonprofits (free Canva P
  ro plus team tools\, up to 50 users) (Canva Inc. (Delaware parent of Can
  va Australia Holdings))
@@ -9028,9 +9170,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-c89ff9b2442561e2@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271214
-DTEND;VALUE=DATE:20271215
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
 SUMMARY:🔁 Grant check-in: Wolfram Research — hackathon/event sponsor
  -request form (in-kind licences only) (Wolfram Research\, Inc.)
 DESCRIPTION:Funder: Wolfram Research\, Inc.  •  Program: Wolfram Resear
@@ -9072,9 +9214,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-41e1cbf0e5f0aede@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271221
-DTEND;VALUE=DATE:20271222
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
 SUMMARY:🔁 Grant check-in: Garmin Ltd. — Corporate Sponsorships 'Requ
  est for Sponsorship' form (en-CA) (Garmin Ltd.)
 DESCRIPTION:Funder: Garmin Ltd.  •  Program: Garmin Ltd. — Corporate 
@@ -9115,9 +9257,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1e160d57c0ab6e5f@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
 SUMMARY:🔁 Grant check-in: TechSoup Canada donated-product catalogue (v
  alidation gateway) (TechSoup Canada)
 DESCRIPTION:Funder: TechSoup Canada  •  Program: TechSoup Canada donate
@@ -9158,9 +9300,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-705f196eaea81aaa@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280104
-DTEND;VALUE=DATE:20280105
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
 SUMMARY:🔁 Grant check-in: Claude for Nonprofits (Anthropic PBC)
 DESCRIPTION:Funder: Anthropic PBC  •  Program: Claude for Nonprofits  
  •  Eligibility — Canadian charity: yes\; International: yes  •  Bu
@@ -9199,9 +9341,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-c6431f883c2c3031@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280111
-DTEND;VALUE=DATE:20280112
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280118
+DTEND;VALUE=DATE:20280119
 SUMMARY:🔁 Grant check-in: Fastly Fast Forward (Fastly\, Inc.)
 DESCRIPTION:Funder: Fastly\, Inc.  •  Program: Fastly Fast Forward  •
    Eligibility — Canadian charity: unclear\; International: yes  •  B
@@ -9240,9 +9382,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-45bd2e3ea314472d@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280118
-DTEND;VALUE=DATE:20280119
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
 SUMMARY:🔁 Grant check-in: Twilio Impact Access Program (Twilio Inc.)
 DESCRIPTION:Funder: Twilio Inc.  •  Program: Twilio Impact Access Progr
  am  •  Eligibility — Canadian charity: unclear\; International: yes 
@@ -9283,9 +9425,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a8d01fb04cc52eda@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280125
-DTEND;VALUE=DATE:20280126
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
 SUMMARY:🔁 Grant check-in: Kaggle Benchmarks Resource Grant — compute
   and infrastructure for novel benchmarks (Kaggle (Google LLC))
 DESCRIPTION:Funder: Kaggle (Google LLC)  •  Program: Kaggle Benchmarks 
@@ -9293,24 +9435,24 @@ DESCRIPTION:Funder: Kaggle (Google LLC)  •  Program: Kaggle Benchmarks
   Eligibility — Canadian charity: yes\; International: unclear  •  Bu
  rsary regranting allowed: no  •  Amount: Compute power and infrastruct
  ure for benchmark research\; no published figure. In-kind\, not cash.  
- •  Acceptance rate: not published  •  Fit: 3/5   Confidence: medium 
-  •  Deadline type: rolling  •  Stated timing:   •  No fixed annual
-  deadline (rolling / invitation / watch). This is a periodic prompt to a
- pply\, check status\, or build the relationship.  •  Who can apply: Th
- e second track of the Kaggle Research Grant program\, 'designed for rese
- archers building novel benchmarks who need compute power and infrastruct
- ure'. Same eligibility limb: a research institution\, university\, lab o
- r non-profit. Relevant to ArtaQuest only if it publishes a benchmark rat
- her than a co  •  Process: Via the Kaggle Research Grant program page\
- , https://www.kaggle.com/research-grants — browser required.  •  ⚠
-  Flags: Narrower than the competitions track: it funds benchmark constru
- ction\, not a platform or a prize pool. Weaker fit unless ArtaQuest fram
- es a specific benchmark. TERMS NOT READABLE WITHOUT A BROWSER: kaggle.co
- m is fully client-rendered — the server returns only the title 'AI Com
- petitions and Hackathon  •  Apply: https://www.kaggle.com/blog/introdu
- cing-the-benchmarks-resource-grant-program  •  — Always confirm elig
- ibility\, deadline & amount on the funder's official page before applyin
- g.
+ •  Acceptance rate: not published  •  Fit: 3/5   Confidence: high  
+ •  Deadline type: rolling  •  Stated timing:   •  No fixed annual 
+ deadline (rolling / invitation / watch). This is a periodic prompt to ap
+ ply\, check status\, or build the relationship.  •  Who can apply: Sec
+ ond track of the Kaggle Research Grant program\, read at source 2026-08-
+ 03: 'Designed for researchers building novel benchmarks who need compute
+  power and infrastructure.' What is received: 'Complimentary compute quo
+ ta'\, 'Infrastructure support'\, and 'Direct access to Kaggle's product/
+ engineering   •  Process: Via the Kaggle Research Grant program page\,
+  https://www.kaggle.com/research-grants — browser required.  •  ⚠ 
+ Flags: Narrower than the competitions track: it funds benchmark construc
+ tion\, not a platform or a prize pool. Weaker fit unless ArtaQuest frame
+ s a specific benchmark. TERMS NOT READABLE WITHOUT A BROWSER: kaggle.com
+  is fully client-rendered — the server returns only the title 'AI Comp
+ etitions and Hackathon  •  Apply: https://www.kaggle.com/blog/introduc
+ ing-the-benchmarks-resource-grant-program  •  — Always confirm eligi
+ bility\, deadline & amount on the funder's official page before applying
+ .
 URL:https://www.kaggle.com/blog/introducing-the-benchmarks-resource-grant
  -program
 CATEGORIES:ArtaQuest Grants
@@ -9326,9 +9468,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-8df9293f2abf1937@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280201
-DTEND;VALUE=DATE:20280202
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280208
+DTEND;VALUE=DATE:20280209
 SUMMARY:🔁 Grant check-in: SFF Funding Rolling Application (Speculation
   Grants + S-Process Grant Rounds) (Survival and Flourishing Fund\; the S
  -Process recommendation round is run in collaboration…)
@@ -9372,9 +9514,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a3aae0676ab92a96@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280208
-DTEND;VALUE=DATE:20280209
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
 SUMMARY:🔁 Grant check-in: Nebius Research Grants Program (GPU cloud cr
  edits + Token Factory tokens + Tavily credits) (Nebius)
 DESCRIPTION:Funder: Nebius  •  Program: Nebius Research Grants Program 
@@ -9416,9 +9558,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-ebd554b0b211f556@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280215
-DTEND;VALUE=DATE:20280216
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20280222
+DTEND;VALUE=DATE:20280223
 SUMMARY:🔁 Grant check-in: Google Cloud Research Credits (research gran
  ts for faculty and nonprofit research institutions) (Google LLC)
 DESCRIPTION:Funder: Google LLC  •  Program: Google Cloud Research Credi
@@ -9460,52 +9602,8 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:aq-070aeb43b3bf3e97@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20280222
-DTEND;VALUE=DATE:20280223
-SUMMARY:🔁 Grant check-in: ELFA (Encrypted Local-First Architecture) 
- — open call for R&D grants (Stichting NLnet)
-DESCRIPTION:Funder: Stichting NLnet  •  Program: ELFA (Encrypted Local-
- First Architecture) — open call for R&D grants  •  Eligibility — C
- anadian charity: yes\; International: yes  •  Bursary regranting allow
- ed: no  •  Amount: Cash R&D grant. Main page: "between 5.000 and 50.00
- 0 €" per proposal\, from a €300\,000 open-call reserve (10% of the
- …  •  Acceptance rate: not published  •  Fit: 3/5   Confidence: hi
- gh  •  Deadline type: unknown  •  Stated timing: No ELFA-specific de
- adline is published — the pitch's "(none stated)" is correct. Governin
- g dates as of 2026-08-03: NLnet's proposal form states "New calls for se
- veral funds will open up September 3rd 2026 with a deadline of November 
- 3rd 2026 12:00 CEST (noon)"\; elfaconsortium.eu states subgranting "open
- s on 1st September". ELFA is NOT named in NLnet's September list\, so tr
- eat its inclusion as expected but unconfirmed. Thereafter roughly bi-mon
- thly rolling calls until the budget is exhausted (expected early 2027). 
- Both dates are future-dated.  •  No fixed annual deadline (rolling / i
- nvitation / watch). This is a periodic prompt to apply\, check status\, 
- or build the relationship.  •  Who can apply: ELFA funds a free and op
- en-source\, collaborative\, decentralised platform — private workspace
- s plus 'healthy social networking' — built local-first\, i.e. it works
-  offline on the device and gains features when connected. ArtaQuest alre
- ady is a social feed (X-style\, hearts only\, no downvotes) whose rea  
- •  Process: https://nlnet.nl/propose/ — but NOT usable today: the pa
- ge reads "There are currently no calls open" and ELFA is not a selectabl
- e fund. Action: watch https://nlnet.nl/ELFA/ and https://nlnet.nl/propos
- e/ from 1–3 September 2026 and file before the 3 November 2026 12:00 C
- EST deadline if ELFA appears.   •  ⚠ Flags: (1) No call is open yet 
-URL:https://nlnet.nl/ELFA/
-CATEGORIES:ArtaQuest Grants
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-3d: 🔁 Grant check-in: ELFA (Encrypted Local-First Archit
- ecture) — open call for R&D grants (Stichting NLnet)
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:aq-360cb3e7a3c131e9@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280229
 DTEND;VALUE=DATE:20280301
 SUMMARY:🔁 Grant check-in: The Pizzigati Prize for Software in the Publ
@@ -9552,7 +9650,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3501751ca1d9b5fc@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280307
 DTEND;VALUE=DATE:20280308
 SUMMARY:🔁 Grant check-in: RBC Future Launch (Strategic Grants) (RBC Fo
@@ -9591,7 +9689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-98026182662fdc7b@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280314
 DTEND;VALUE=DATE:20280315
 SUMMARY:🔁 Grant check-in: ScotiaRISE Community Investment Grants (Scot
@@ -9630,7 +9728,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-23a5d4b4738c523e@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280321
 DTEND;VALUE=DATE:20280322
 SUMMARY:🔁 Grant check-in: Funding — Communities focus area (J.W. McC
@@ -9672,7 +9770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a4174d42eb610092@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280328
 DTEND;VALUE=DATE:20280329
 SUMMARY:🔁 Grant check-in: Cisco Global Impact Cash Grants (Cisco Found
@@ -9717,7 +9815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-dfee604c8fb1e53e@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
 SUMMARY:📅≈ Grant deadline: Mohammed bin Rashid Al Maktoum Knowledge 
@@ -9791,7 +9889,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-9e7f60cf31be18ed@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280404
 DTEND;VALUE=DATE:20280405
 SUMMARY:🔁 Grant check-in: Catalyst Fund (Roddenberry Foundation)
@@ -9834,7 +9932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-cea3d7cb8873fa24@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280411
 DTEND;VALUE=DATE:20280412
 SUMMARY:🔁 Grant check-in: Global Innovation Fund (core tiered financin
@@ -9879,7 +9977,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-cd719ff196619963@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280418
 DTEND;VALUE=DATE:20280419
 SUMMARY:🔁 Grant check-in: Awesome Foundation Micro-Grant ($1\,000 mont
@@ -9928,7 +10026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-97fb73ffd71b5a21@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280425
 DTEND;VALUE=DATE:20280426
 SUMMARY:🔁 Grant check-in: NGI Zero Commons Fund (NLnet Foundation (Sti
@@ -9974,7 +10072,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a144d629f3d88a59@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280502
 DTEND;VALUE=DATE:20280503
 SUMMARY:🔁 Grant check-in: Mada Innovation Award & Program (Direct Gran
@@ -10013,7 +10111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-dae1f577861ca6e7@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280509
 DTEND;VALUE=DATE:20280510
 SUMMARY:🔁 Grant check-in: GoodSpark Fund (community projects) (Desjard
@@ -10055,7 +10153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a4130804ffc451e9@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280516
 DTEND;VALUE=DATE:20280517
 SUMMARY:🔁 Grant check-in: Awesome Foundation Micro-Grants (The Awesome
@@ -10093,7 +10191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-c57086782c4c622a@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280523
 DTEND;VALUE=DATE:20280524
 SUMMARY:🔁 Grant check-in: QS Reimagine Education Awards 2026 (QS (Quac
@@ -10133,7 +10231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-eb864097ae868fac@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280530
 DTEND;VALUE=DATE:20280531
 SUMMARY:🔁 Grant check-in: Grants — Online Funding Inquiry (John Temp
@@ -10174,7 +10272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-89df5b424816c004@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280606
 DTEND;VALUE=DATE:20280607
 SUMMARY:🔁 Grant check-in: Climate Change and Human Health Seed Grants 
@@ -10215,7 +10313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-eb7d602d189a6039@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280613
 DTEND;VALUE=DATE:20280614
 SUMMARY:🔁 Grant check-in: BMO Gives — Community Giving Grants (BMO F
@@ -10256,7 +10354,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-696fc5727713c8cc@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280620
 DTEND;VALUE=DATE:20280621
 SUMMARY:🔁 Grant check-in: Stronger Communities Together — Community 
@@ -10296,7 +10394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a6130018811e6133@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280627
 DTEND;VALUE=DATE:20280628
 SUMMARY:🔁 Grant check-in: Honda Canada Foundation Grants (Honda Canada
@@ -10335,7 +10433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-8664b36a46557774@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280704
 DTEND;VALUE=DATE:20280705
 SUMMARY:🔁 Grant check-in: Drosos Foundation — project funding via th
@@ -10443,7 +10541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-4244b3f3ca0cbef0@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280711
 DTEND;VALUE=DATE:20280712
 SUMMARY:🔁 Grant check-in: JetBrains s.r.o. — Community Support Progr
@@ -10486,7 +10584,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-fc42904ec9484a09@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280718
 DTEND;VALUE=DATE:20280719
 SUMMARY:🔁 Grant check-in: GEF Small Grants Programme (SGP) — communi
@@ -10595,7 +10693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-28047df17c2be872@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280725
 DTEND;VALUE=DATE:20280726
 SUMMARY:🔁 Grant check-in: Hugging Face — Community GPU Grant\, reque
@@ -10638,7 +10736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-134113eb36e142dd@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280801
 DTEND;VALUE=DATE:20280802
 SUMMARY:🔁 Grant check-in: Esri Nonprofit Organization Program (Esri)
@@ -10679,7 +10777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1fb9b70bd92d67d0@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280808
 DTEND;VALUE=DATE:20280809
 SUMMARY:🔁 Grant check-in: Localazy for Nonprofits (free basic accounts
@@ -10722,7 +10820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-001de038c37b812e@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280815
 DTEND;VALUE=DATE:20280816
 SUMMARY:🔁 Grant check-in: Zoho for Nonprofits — one-time wallet cred
@@ -10767,7 +10865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a3a7ee6db16bf3b2@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280822
 DTEND;VALUE=DATE:20280823
 SUMMARY:🔁 Grant check-in: Google Ad Grants (Google LLC)
@@ -10807,7 +10905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-5f816d5e73711f85@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280829
 DTEND;VALUE=DATE:20280830
 SUMMARY:🔁 Grant check-in: Project Galileo (Cloudflare\, Inc.)
@@ -10848,7 +10946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-a5381a7e21f234a0@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280905
 DTEND;VALUE=DATE:20280906
 SUMMARY:🔁 Grant check-in: Algolia for Open Source (AOS) — free plan 
@@ -10892,7 +10990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-989df4032217942b@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280912
 DTEND;VALUE=DATE:20280913
 SUMMARY:🔁 Grant check-in: GitHub Secure Open Source Fund (GitHub\, Inc
@@ -10936,7 +11034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1fd8a08dbfdced4e@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280919
 DTEND;VALUE=DATE:20280920
 SUMMARY:🔁 Grant check-in: Vercel Open Source Program (OSS Program) (Ve
@@ -10980,7 +11078,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1c194d2f3baeb127@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20280926
 DTEND;VALUE=DATE:20280927
 SUMMARY:🔁 Grant check-in: Netlify Open Source Plan (Netlify\, Inc.)
@@ -11024,7 +11122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-29b29226795eae63@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20281003
 DTEND;VALUE=DATE:20281004
 SUMMARY:🔁 Grant check-in: TPU Research Cloud (TRC) (Google LLC)
@@ -11067,7 +11165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-3234870d7e9bf427@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20281010
 DTEND;VALUE=DATE:20281011
 SUMMARY:🔁 Grant check-in: Tailscale "Community on GitHub" plan — fre
@@ -11111,7 +11209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-988ada6a11c38024@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20281017
 DTEND;VALUE=DATE:20281018
 SUMMARY:🔁 Grant check-in: FUTO Grants — Microgrants and Legendary Gr
@@ -11156,7 +11254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-d2c602a8c5d0a0ce@artaquest.org
-DTSTAMP:20260803T000000Z
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20281024
 DTEND;VALUE=DATE:20281025
 SUMMARY:🔁 Grant check-in: Zulip Cloud Standard sponsorship (free plan 
@@ -11199,55 +11297,10 @@ TRIGGER:-P3D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:aq-33c1ad898327360e@artaquest.org
-DTSTAMP:20260803T000000Z
+UID:aq-1419efac34da11eb@artaquest.org
+DTSTAMP:20260804T000000Z
 DTSTART;VALUE=DATE:20281031
 DTEND;VALUE=DATE:20281101
-SUMMARY:🔁 Grant check-in: CodeSupply — open call for grants on softw
- are supply chain security and packaging metadata (Stichting NLnet)
-DESCRIPTION:Funder: Stichting NLnet  •  Program: CodeSupply — open ca
- ll for grants on software supply chain security and packaging metadata  
- •  Eligibility — Canadian charity: unclear\; International: yes  •
-   Bursary regranting allowed: no  •  Amount: Cash\, paid as a Dutch-AN
- BI charitable donation — a Canadian registered charity is an eligible 
- recipient…  •  Acceptance rate: not published  •  Fit: 2/5   Confi
- dence: high  •  Deadline type: unknown  •  Stated timing: Not submit
- table as of 2026-08-03. NLnet-wide: calls reopen 2026-09-03 with a deadl
- ine of 2026-11-03 12:00 CEST (noon) — but /propose/ says "several fund
- s" and does not name CodeSupply\, so treat CodeSupply's first-call date 
- as ANNOUNCED-BUT-UNDATED. CodeSupply itself promises "continuous open ca
- lls" on a stated bimonthly cycle until its 400k is allocated (expected e
- arly 2027)\; programme runs 2026-06-01 to 2029-05-30. Action: re-check h
- ttps://nlnet.nl/codesupply/ on/after 2026-09-03.  •  No fixed annual d
- eadline (rolling / invitation / watch). This is a periodic prompt to app
- ly\, check status\, or build the relationship.  •  Who can apply: Code
- Supply pays for aggregating and curating software metadata across ecosys
- tems so a consumer can tell what a piece of software is actually built f
- rom. ArtaQuest's Kernel checklist does the research-artifact version of 
- that job: for a submitted public Kaggle notebook it resolves every dataS
- ource (d  •  Process: https://nlnet.nl/propose/ — correct as given\,
-  but currently disabled ("you cannot submit a proposal right now"). Befo
- re applying\, read the two pages the brief missed: https://nlnet.nl/code
- supply/eligibility/ and https://nlnet.nl/codesupply/guideforapplicants/.
-  Prerequisite\, not optional: line up a n  •  ⚠ Flags: WEAKEST of th
- e three and listed only for completeness: CodeSupply is ai
-URL:https://nlnet.nl/codesupply/
-CATEGORIES:ArtaQuest Grants
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-3d: 🔁 Grant check-in: CodeSupply — open call for grant
- s on software supply chain security and packaging metadata (Stichting NL
- net)
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:aq-1419efac34da11eb@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281107
-DTEND;VALUE=DATE:20281108
 SUMMARY:🔁 Grant check-in: .ORG Impact Awards (Public Interest Registry
  \, the non-profit operator of the .ORG top-level domain\, Reston…)
 DESCRIPTION:Funder: Public Interest Registry\, the non-profit operator of
@@ -11291,9 +11344,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-37c793b65e501101@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281114
-DTEND;VALUE=DATE:20281115
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
 SUMMARY:🔁 Grant check-in: Small and Medium Organizations for Impact an
  d Innovation — Development Impact Window (Global Affairs Canada (Partn
  erships for Development Innovation Branch))
@@ -11338,9 +11391,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-aea891edd3065010@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281121
-DTEND;VALUE=DATE:20281122
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281114
+DTEND;VALUE=DATE:20281115
 SUMMARY:🔁 Grant check-in: Fund for Innovation and Transformation (FIT)
   (Inter-Council Network (ICN)\, administered by Manitoba Council for Int
  ernational Cooperation (MCIC)\, funded by Global Affairs Canada)
@@ -11384,9 +11437,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-7051e33d6d39708b@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281128
-DTEND;VALUE=DATE:20281129
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281121
+DTEND;VALUE=DATE:20281122
 SUMMARY:🔁 Grant check-in: Grand Challenges (open calls / Requests for 
  Proposals) (Bill & Melinda Gates Foundation)
 DESCRIPTION:Funder: Bill & Melinda Gates Foundation  •  Program: Grand 
@@ -11424,9 +11477,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-69d708e5f9f4ed18@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281205
-DTEND;VALUE=DATE:20281206
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281128
+DTEND;VALUE=DATE:20281129
 SUMMARY:🔁 Grant check-in: 100&Change (Round Three concluded\; competit
  ion managed by Lever for Change) (John D. and Catherine T. MacArthur Fou
  ndation / Lever for Change)
@@ -11470,9 +11523,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-585f38bd239eb95f@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281212
-DTEND;VALUE=DATE:20281213
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281205
+DTEND;VALUE=DATE:20281206
 SUMMARY:🔁 Grant check-in: Education Cannot Wait — Acceleration Facil
  ity (global public goods\, thematic Calls for Proposals) (Education Cann
  ot Wait (ECW)\, the UN global fund for education in emergencies\, hosted
@@ -11518,9 +11571,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-6b9f9a850a02eb9d@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281219
-DTEND;VALUE=DATE:20281220
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281212
+DTEND;VALUE=DATE:20281213
 SUMMARY:🔁 Grant check-in: First UNESCO-UNEVOC Global OER Grant Program
  me (UNESCO-UNEVOC International Centre (UNESCO International Centre for 
  Technical and Vocational Education and Training))
@@ -11565,9 +11618,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-302973582473e20a@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20281226
-DTEND;VALUE=DATE:20281227
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281219
+DTEND;VALUE=DATE:20281220
 SUMMARY:🔁 Grant check-in: Google.org Impact Challenge (AI for Science 
  / AI for Government Innovation 2026 cycles) (Google.org (Google's philan
  thropic arm))
@@ -11610,9 +11663,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-33d00c49e3734281@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290102
-DTEND;VALUE=DATE:20290103
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
 SUMMARY:🔁 Grant check-in: Wikimedia Alliances Fund (Wikimedia Foundati
  on)
 DESCRIPTION:Funder: Wikimedia Foundation  •  Program: Wikimedia Allianc
@@ -11654,9 +11707,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-59eb550a8fc7a158@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290109
-DTEND;VALUE=DATE:20290110
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290102
+DTEND;VALUE=DATE:20290103
 SUMMARY:🔁 Grant check-in: The Daily Grant (micro-grant program) (The P
  ollination Project)
 DESCRIPTION:Funder: The Pollination Project  •  Program: The Daily Gran
@@ -11693,9 +11746,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-fd9dbf742cd6f7c0@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290116
-DTEND;VALUE=DATE:20290117
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290109
+DTEND;VALUE=DATE:20290110
 SUMMARY:🔁 Grant check-in: Zero Project Award (Call for Nominations 202
  7 / #ZeroCall27) (Essl Foundation (Zero Project))
 DESCRIPTION:Funder: Essl Foundation (Zero Project)  •  Program: Zero Pr
@@ -11733,9 +11786,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-bfd2ce8f8324604a@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290123
-DTEND;VALUE=DATE:20290124
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290116
+DTEND;VALUE=DATE:20290117
 SUMMARY:🔁 Grant check-in: IMPACT Grant for Nonprofits (Impact Funding 
  Solutions)
 DESCRIPTION:Funder: Impact Funding Solutions  •  Program: IMPACT Grant 
@@ -11774,9 +11827,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-38a3314f5c1cf0ae@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290130
-DTEND;VALUE=DATE:20290131
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290123
+DTEND;VALUE=DATE:20290124
 SUMMARY:🔁 Grant check-in: Daily Seed Grants (The Pollination Project)
 DESCRIPTION:Funder: The Pollination Project  •  Program: Daily Seed Gra
  nts  •  Eligibility — Canadian charity: yes\; International: yes  
@@ -11812,9 +11865,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-2a98526863a94f6c@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290206
-DTEND;VALUE=DATE:20290207
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290130
+DTEND;VALUE=DATE:20290131
 SUMMARY:🔁 Grant check-in: Manulife Community Investment Grants (Manuli
  fe)
 DESCRIPTION:Funder: Manulife  •  Program: Manulife Community Investment
@@ -11852,9 +11905,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-da69d8f5cdeba88c@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290213
-DTEND;VALUE=DATE:20290214
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290206
+DTEND;VALUE=DATE:20290207
 SUMMARY:🔁 Grant check-in: Community Donations (National Bank of Canada
  )
 DESCRIPTION:Funder: National Bank of Canada  •  Program: Community Dona
@@ -11889,9 +11942,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-1fc05797df357463@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290220
-DTEND;VALUE=DATE:20290221
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
 SUMMARY:🔁 Grant check-in: TD Friends of the Environment Foundation (FE
  F) Grant (TD Friends of the Environment Foundation (TD FEF))
 DESCRIPTION:Funder: TD Friends of the Environment Foundation (TD FEF)  
@@ -11930,9 +11983,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-877d4b21dce0e77f@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290227
-DTEND;VALUE=DATE:20290228
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290220
+DTEND;VALUE=DATE:20290221
 SUMMARY:🔁 Grant check-in: Grants — Letter of Intent (year-round) (Th
  e Counselling Foundation of Canada)
 DESCRIPTION:Funder: The Counselling Foundation of Canada  •  Program: G
@@ -11970,9 +12023,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-e4c16f38250a5c8b@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290306
-DTEND;VALUE=DATE:20290307
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
 SUMMARY:🔁 Grant check-in: Periodic open calls (e.g. Fit4Future) - digi
  tal/AI for young people (Fondation Botnar)
 DESCRIPTION:Funder: Fondation Botnar  •  Program: Periodic open calls (
@@ -12009,9 +12062,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-b24a7d36f7824aec@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290313
-DTEND;VALUE=DATE:20290314
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290306
+DTEND;VALUE=DATE:20290307
 SUMMARY:🔁 Grant check-in: The MathWorks\, Inc. — Community Grant Pro
  gram (US$200-5\,000) plus student-competition software support (The Math
  Works\, Inc.)
@@ -12056,9 +12109,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-cd8be71a4af0c7ac@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290320
-DTEND;VALUE=DATE:20290321
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290313
+DTEND;VALUE=DATE:20290314
 SUMMARY:🔁 Grant check-in: AWS Nonprofit Credit Program (Amazon Web Ser
  vices\, Inc.)
 DESCRIPTION:Funder: Amazon Web Services\, Inc.  •  Program: AWS Nonprof
@@ -12100,9 +12153,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-f19225d5fec7fe4c@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290327
-DTEND;VALUE=DATE:20290328
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290320
+DTEND;VALUE=DATE:20290321
 SUMMARY:🔁 Grant check-in: GitHub for Nonprofits (GitHub\, Inc.)
 DESCRIPTION:Funder: GitHub\, Inc.  •  Program: GitHub for Nonprofits  
  •  Eligibility — Canadian charity: unclear\; International: unclear 
@@ -12141,9 +12194,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-ff7b3c45643e8da7@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290403
-DTEND;VALUE=DATE:20290404
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290327
+DTEND;VALUE=DATE:20290328
 SUMMARY:🔁 Grant check-in: Sentry Open-Source Sponsorship (plus "Sentry
   for Good" for nonprofits) (Functional Software\, Inc.\, d/b/a Sentry)
 DESCRIPTION:Funder: Functional Software\, Inc.\, d/b/a Sentry  •  Progr
@@ -12185,9 +12238,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-e3050a5e756333bd@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290410
-DTEND;VALUE=DATE:20290411
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290403
+DTEND;VALUE=DATE:20290404
 SUMMARY:🔁 Grant check-in: Mapbox Community / nonprofit support program
  me (Mapbox\, Inc.)
 DESCRIPTION:Funder: Mapbox\, Inc.  •  Program: Mapbox Community / nonpr
@@ -12228,9 +12281,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aq-dd006b2392445165@artaquest.org
-DTSTAMP:20260803T000000Z
-DTSTART;VALUE=DATE:20290417
-DTEND;VALUE=DATE:20290418
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20290410
+DTEND;VALUE=DATE:20290411
 SUMMARY:🔁 Grant check-in: Nonprofit licensing — free weather data an
  d weather API access for qualifying nonprofit organisations (Visual Cros
  sing Corporation)

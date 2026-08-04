@@ -9495,7 +9495,7 @@
   "eligibility_canadian_charity": "yes",
   "eligibility_international": "unclear",
   "allows_bursaries_regranting": "no",
-  "final_confidence": "medium",
+  "final_confidence": "high",
   "verified": true,
   "_source": "sponsor-triple-check-2026-08-02",
   "program": "Kaggle Competitions Research Grants — prize funding to host a competition or hackathon",
@@ -9504,10 +9504,10 @@
   "category": "industry-sponsor",
   "fit_score": 5,
   "amount_notes": "Prize funding support for a Kaggle-hosted competition; no published figure. Cash toward prizes, not to the Foundation.",
-  "who_can_apply": "THE SINGLE BEST KAGGLE ROUTE FOUND, and the only one where money flows from Kaggle toward ArtaQuest. Kaggle runs a Research Grant program with two tracks; this is the one 'designed for research teams looking to host an AI competition or hackathon on Kaggle who need prize funding support'. Eligibility is stated as: 'you must belong to a research institution, university, lab or non-profit organization' — ArtaQuest Foundation is a Canadian registered charity and qualifies on the non-profit limb. The stated conditions map almost exactly onto what ArtaQuest already does: a data licensing agreement allowing open/academic use, a clear problem statement, a competition topic and dataset ready for review with an evaluation metric, and — critically — 'allowing the winners of your competition to publish their solutions under an open-source license'. ArtaQuest's entire model is public Kaggle notebooks published openly with a DOI crediting the Kaggle author, so that last condition is not a concession, it is the product. This route was MISSED by the first discovery pass, which checked /sponsorship, /ambassadors, /kaggledays, /partners and /host (all 404 or sell-side) and concluded no route existed.",
+  "who_can_apply": "THE ONLY KAGGLE ROUTE WHERE MONEY MOVES TOWARD ARTAQUEST, and the terms are now READ AT SOURCE (2026-08-03, via a text proxy — kaggle.com is client-rendered and returns only a title to a plain fetch). Kaggle runs a Research Grant program with two tracks; this is the one 'designed for research teams looking to host an AI competition or hackathon on Kaggle who need prize funding support'. ELIGIBILITY, verbatim from the criteria table: 'Belong to a research institution, university, lab or non-profit organization' — ArtaQuest Foundation qualifies on the non-profit limb. REQUIREMENTS for the competitions track: a data licensing agreement allowing open/any/academic use; a clear problem statement; a competition topic and dataset WITH the full dataset ready for review and an evaluation metric available; and 'Allow the winners of your competition to publish their solutions under an open-source license'. THE HACKATHON FORMAT IS THE OPENING: the table marks 'Have a competition topic and dataset' as NA for hackathons, so the heaviest requirement — shipping a reviewable dataset and metric up front — does not apply. SELECTION is judged on benefit to the Kaggle community, impact on the broader ML industry, dissemination of ML knowledge, novelty of the topic and complexity. ArtaQuest's pitch writes itself against those five: it already publishes every entry as a public Kaggle notebook with a DOI crediting the Kaggle author, which is dissemination and community benefit by construction, and the open-source-publication condition is not a concession but the product.",
   "application_process": "Apply via https://www.kaggle.com/research-grants (alternate path https://www.kaggle.com/competitions-research-grants). Open the page in a real browser — the terms and the form are not served in the HTML. Pitch the reproducibility checklist, the DOI-minted public corpus, and the open-source publication condition ArtaQuest already satisfies by construction.",
-  "red_flags": "The competition would be hosted ON Kaggle and the money is PRIZE funding for entrants — it does not fund the Foundation itself and cannot be redirected to running costs. Kaggle requires the dataset and evaluation metric up front, which is work ArtaQuest must do before applying. A Canadian charity disbursing prize money to global winners is a real charity-law question worth advice on: Kaggle states hosts are responsible for distributing prizes and complying with tax rules. TERMS NOT READABLE WITHOUT A BROWSER: kaggle.com is fully client-rendered — the server returns only the title 'AI Competitions and Hackathons | Kaggle' with no body, verified by direct fetch on 2026-08-02. The eligibility wording above comes from the search-engine index of the rendered page, corroborated across two independent queries. Confirm the amount, cycle and application form in a real browser before relying on any figure.",
-  "verification_notes": "Found 2026-08-02 by follow-up search after the discovery agent reported no Kaggle route existed; existence and eligibility wording confirmed from the search index, page body unreadable (client-rendered)."
+  "red_flags": "The competition is hosted ON Kaggle and the money is PRIZE funding for entrants — it does not fund the Foundation and cannot be redirected to running costs. A Canadian charity disbursing prize money to global winners is a real charity-law question worth advice on. Selection is competitive and judged partly on 'complexity', where a small platform competes with academic labs. Terms were read through a text proxy rather than a browser; the figures Kaggle attaches to a grant are NOT published anywhere on the page, so no amount should be assumed.",
+  "verification_notes": "Terms READ AT SOURCE 2026-08-03 (eligibility + requirements + selection tables) after the first pass could only reach the search index. Hackathon format confirmed to waive the dataset/metric requirement."
  },
  {
   "country": "United States (Kaggle is a Google LLC subsidiary); programme open to research institutions, labs and non-profits",
@@ -9517,7 +9517,7 @@
   "eligibility_canadian_charity": "yes",
   "eligibility_international": "unclear",
   "allows_bursaries_regranting": "no",
-  "final_confidence": "medium",
+  "final_confidence": "high",
   "verified": true,
   "_source": "sponsor-triple-check-2026-08-02",
   "program": "Kaggle Benchmarks Resource Grant — compute and infrastructure for novel benchmarks",
@@ -9526,10 +9526,10 @@
   "category": "nonprofit-tech-credit",
   "fit_score": 3,
   "amount_notes": "Compute power and infrastructure for benchmark research; no published figure. In-kind, not cash.",
-  "who_can_apply": "The second track of the Kaggle Research Grant program, 'designed for researchers building novel benchmarks who need compute power and infrastructure'. Same eligibility limb: a research institution, university, lab or non-profit. Relevant to ArtaQuest only if it publishes a benchmark rather than a competition — its reproducibility checklist over public Kaggle kernels is arguably one.",
+  "who_can_apply": "Second track of the Kaggle Research Grant program, read at source 2026-08-03: 'Designed for researchers building novel benchmarks who need compute power and infrastructure.' What is received: 'Complimentary compute quota', 'Infrastructure support', and 'Direct access to Kaggle's product/engineering teams'. Same eligibility limb — 'a research institution, university, lab or non-profit organization'. Additional requirement unique to this track: 'Willing to implement your benchmark with the Kaggle Benchmarks SDK.' Relevant to ArtaQuest only if it frames its reproducibility checklist over public Kaggle kernels as a benchmark, which would be a real piece of work, not a repackaging.",
   "application_process": "Via the Kaggle Research Grant program page, https://www.kaggle.com/research-grants — browser required.",
   "red_flags": "Narrower than the competitions track: it funds benchmark construction, not a platform or a prize pool. Weaker fit unless ArtaQuest frames a specific benchmark. TERMS NOT READABLE WITHOUT A BROWSER: kaggle.com is fully client-rendered — the server returns only the title 'AI Competitions and Hackathons | Kaggle' with no body, verified by direct fetch on 2026-08-02. The eligibility wording above comes from the search-engine index of the rendered page, corroborated across two independent queries. Confirm the amount, cycle and application form in a real browser before relying on any figure.",
-  "verification_notes": "Found 2026-08-02 alongside the competitions track; announcement blog post located, page body unreadable (client-rendered)."
+  "verification_notes": "Terms read at source 2026-08-03 via text proxy; Benchmarks SDK requirement confirmed."
  },
  {
   "program": "Open Source in Science (Technology programme)",

@@ -1083,3 +1083,36 @@ actually deploy on them while production sits on WordPress.com Atomic.
 - **SCOSS** (SCOSS Expression of Interest — annual call for open science ) — The quoted sentences are real and the eligibility text is genuinely favourable to a Canadian charity — but the call is CLOSED and its cycle is already spent, and ArtaQuest independently fails a basic qualification. Test 1 — quotes verbatim: PASS. Both sentences appear word-for-word on the EOI page, as does the €7.4M figure. Test 2 — Canadian charity eligible: PASS on the text. "Have a non-profit status in the…
 - **NLnet Foundation** (Restack — open call for small/medium R&D grants towards the ) — Rejected on route and cycle, not on eligibility — and on dedupe. (1) THE CALL IS NOT OPEN AND HAS NO PUBLISHED DATE. https://nlnet.nl/restack/ states "This fund is currently being set up" and shows "Coming soon" in place of a submit button. Neither /restack/ nor /restack/eligibility publishes ANY opening date or deadline. https://nlnet.nl/propose/ states "At the moment it is not possible to submit proposals to NLnet…
 - **ElevenLabs** (ElevenLabs Impact Program (free nonprofit licences — educati) — Killed by the hard filter on test 2: the binding Impact Program Terms of Service require IRS 501(c)(3) recognition, and the eligibility list is explicitly conjunctive. Tests 1, 3, 4, 5 and 6 all PASS — both quoted sentences appear verbatim on https://elevenlabs.io/impact; the offer is to organisations, not an individual fellowship; it is a genuine in-kind donation ("Approved nonprofits receive 12 months of free Pro…
+
+
+### 🔭 CORRECTION to the Open Source for Science Fund watch item — eligibility READ AT SOURCE 2026-08-03
+
+The first pass reported this fund on the strength of one eligibility sentence and recommended it as
+the single best action available. Having now read the full RFA through a text proxy
+(os4science.org 403s a plain fetch), that recommendation needs qualifying — **two of its criteria
+point away from ArtaQuest, and one of them may not be specific to the life-sciences call**:
+
+- **Scholarly infrastructure is excluded, in terms:** *"Proposals to fund scholarly infrastructure
+  (such as repositories or databases for sharing data and other resources) are out of scope for
+  this call."* A DOI-minting publication platform with a Library of published files is arguably
+  exactly that. The clause says "this call", so it may not survive into a domain-general one — but
+  it is a signal about the fund's posture, not a technicality.
+- **Adoption is the bar, and it is domain-specific:** *"The software project(s) must have a mature
+  codebase and demonstrated traction and adoption in the life sciences. Early-stage prototypes or
+  planned software projects lacking evidence of adoption are not in scope."* ArtaQuest is a
+  one-year-old platform; even in a general call, "demonstrated traction and adoption" is the test
+  it is furthest from passing.
+- The PI **"must be a core maintainer or designated representative of the open source software
+  project(s) proposed"** — ArtaQuest satisfies this trivially, being its own maintainer.
+
+CONFIRMED GOOD, at source: *"Applications may be submitted by domestic and foreign nonprofit and
+for-profit organizations…  Grants are not made to individuals, only to organizations."* and *"We
+welcome applications from any country"* (subject to OFAC / export-control / FCPA compliance).
+Tracks are **$250,000 over 2 years** (domain tools) and **$1,000,000 over 2 years** (foundational
+libraries). Cycle just run: LOI 11 May–8 Jun 2026, full proposals 23 Jun–21 Jul 2026, notifications
+October 2026 — so a next cycle, if there is one, is plausibly spring 2027.
+
+REVISED ACTION: still worth the email to info@os4science.org, but ask the sharper question — not
+"is a domain-general call planned" alone, but **"would a scholarly-publishing and reproducibility-
+verification platform be in scope, given the scholarly-infrastructure exclusion?"** A no costs one
+email; a yes is worth up to $1M. Do not build a plan around it.
