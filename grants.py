@@ -546,7 +546,11 @@ def eligible_with_slugs(store):
         slug = base or ("grant-" + str(len(out)))
         i = 2
         while slug in slugs:
-            slug = (base[:64] + "-" + str(i)); i += 1
+            # rstrip the hyphen before appending the counter. Without it a base that happens to be
+            # cut at a word boundary yields "...innovation--2", and WordPress's sanitize_title()
+            # collapses the double hyphen on import — so the slug in this file was never the slug
+            # in the database, and anything comparing the two saw a phantom mismatch.
+            slug = (base[:64].rstrip("-") + "-" + str(i)); i += 1
         slugs.add(slug)
         out.append((slug, p))
     return out
